@@ -1,0 +1,23 @@
+.Pagination-component {
+
+    .Container-pagination {
+        .MuiButtonBase-root {
+            border: none;
+            background-color: transparent;
+        }
+
+
+        .Mui-selected {
+            background-color: #0081A7 !important;
+            color: #f5f5f5 !important;
+        }
+
+        .MuiPaginationItem-page {
+            &:hover {
+                background-color: #52A5CF !important;
+                color: #f5f5f5 !important;
+            }
+
+        }
+    }
+}

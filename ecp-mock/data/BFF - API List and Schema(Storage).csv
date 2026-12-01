@@ -1,0 +1,1319 @@
+Module,Method,Endpoint,Description,Parameters,Response
+Storage,POST,/cinder/volumes,List Volumes,"{
+  ""page"": 1,
+  ""per_page"": 25,
+  ""sort"": ""created:desc"",
+  ""volume_id"": ""string"",
+  ""name"": ""string"",
+  ""status"": ""string"",
+  ""type"": ""string"",
+  ""az"": ""string"",
+  ""server_name"": ""string""
+}","{
+  ""data"": [
+    {
+      ""id"": ""2a6efa53-fa43-4669-9193-253b32e64cd7"",
+      ""name"": ""2a6efa53-fa43-4669-9193-253b32e64cd7"",
+      ""description"": ""-"",
+      ""size"": ""200 GiB"",
+      ""status"": ""In-use"",
+      ""group"": null,
+      ""type"": ""az1-stable2"",
+      ""attached_to"": ""raghul-test  on /dev/vda"",
+      ""availability_zone"": ""zone1"",
+      ""bootable"": ""Yes"",
+      ""encrypted"": ""No"",
+      ""snapshot"": ""No"",
+      ""attachments"": [
+        {
+          ""server_id"": ""f393886d-46c5-4e43-b807-b93e29928166"",
+          ""server_name"": ""raghul-trove"",
+          ""device"": ""/dev/vda""
+        }
+      ]
+    },
+    {
+      ""id"": ""4a18e6e7-31dd-4309-8f76-f66505298928"",
+      ""name"": ""raghul-test"",
+      ""description"": ""Do not delete volume"",
+      ""size"": ""200 GiB"",
+      ""status"": ""Available"",
+      ""group"": null,
+      ""type"": ""az1-stable2"",
+      ""attached_to"": ""-"",
+      ""availability_zone"": ""zone1"",
+      ""bootable"": ""Yes"",
+      ""encrypted"": ""No"",
+      ""snapshot"": ""Yes"",
+      ""attachments"": []
+    },
+    {
+      ""id"": ""d9e5e7b7-f25d-4d0d-8348-b383eaabc1a8"",
+      ""name"": ""test-vol"",
+      ""description"": ""-"",
+      ""size"": ""10 GiB"",
+      ""status"": ""Available"",
+      ""group"": {
+        ""id"": ""6f68709e-542e-407b-8a9d-96e58654a54c"",
+        ""name"": ""az2-test-vol-gp-1-clone""
+      },
+      ""type"": ""az2-stable1"",
+      ""attached_to"": ""-"",
+      ""availability_zone"": ""zone2"",
+      ""bootable"": ""No"",
+      ""encrypted"": ""No"",
+      ""snapshot"": ""No"",
+      ""attachments"": []
+    }......
+    ""page_sizes"": [+F1
+      25,
+      50,
+      100,
+      ""All""
+    ],
+    ""cache"": {
+      ""last_updated"": ""2025-10-16T07:36:20.595520+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volumes Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volumes/{volume_id},Volume Detail,volume_id (mandatory),"{
+  ""data"": {
+    ""name"": ""test"",
+    ""id"": ""56d8715d-762c-45e0-8c0c-4f05f2cc82e6"",
+    ""description"": ""-"",
+    ""project_id"": ""a6894f0d54a34a1f83ef866015e42aba"",
+    ""status"": ""Available"",
+    ""group"": {
+      ""id"": ""52d56781-3650-4328-a2b2-2a988d2f7608"",
+      ""name"": ""aswini-test""
+    },
+    ""specs"": {
+      ""size"": ""10 GiB"",
+      ""type"": ""az2-stable1"",
+      ""bootable"": ""No"",
+      ""encrypted"": ""No"",
+      ""created"": ""Nov. 4, 2025, 1:54 p.m.""
+    },
+    ""attachments"": [],
+    ""volume_source"": {
+      ""type"": ""-"",
+      ""id"": ""-""
+    },
+    ""metadata"": null,
+    ""snapshots"": [
+      {
+        ""id"": ""a162008a-6a3a-4a98-bfc8-30cc3a5c5c63"",
+        ""description"": ""aswini"",
+        ""name"": ""tetsing"",
+        ""status"": ""Available"",
+        ""size"": ""10 GiB"",
+        ""created"": ""Nov. 4, 2025, 1:54 p.m."",
+        ""group_snapshot_name"": ""tetsing"",
+        ""group_snapshot_id"": ""8158e1d9-cbc1-4e41-9b69-30503716ce37""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume Detail Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volume_type,List Volume Types,,"{
+  ""data"": [
+    {
+      ""id"": ""32e60d10-5c4f-4693-863d-e8978a33e54a"",
+      ""name"": ""az1-arbor-new""
+    },
+    {
+      ""id"": ""bc86353d-6299-4bfc-bae3-a59742f98a23"",
+      ""name"": ""test_zone""
+    },
+    {
+      ""id"": ""4890585b-7d51-42d3-a828-d56d5122d5ab"",
+      ""name"": ""az1-stable2-new""
+    },
+    {
+      ""id"": ""c8d7b768-752e-4d64-86dc-9f1b8e2f27aa"",
+      ""name"": ""stg-ent-storage""
+    },
+    {
+      ""id"": ""ca15cda4-847b-4cdc-9cf1-ac1cde573d6b"",
+      ""name"": ""az2-arbor""
+    },
+    {
+      ""id"": ""323118d4-387e-4d2b-80ad-b56a4d8f0067"",
+      ""name"": ""az2-stable1""
+    },
+    {
+      ""id"": ""f905892c-af0e-4d96-b38a-b6e11cdf92c2"",
+      ""name"": ""az2-stable2""
+    },
+    {
+      ""id"": ""faf52bd1-595c-46b5-a967-d1e982e1677c"",
+      ""name"": ""az1-stable2""
+    },
+    {
+      ""id"": ""316e3d26-1cfe-479a-a828-b462c0b51f8b"",
+      ""name"": ""az1-stable1""
+    },
+    {
+      ""id"": ""27545da7-1fb8-4c9a-ab52-c7e8a89fbf4e"",
+      ""name"": ""az1-arbor""
+    },
+    {
+      ""id"": ""208bd43f-07ee-4663-a733-356b99a674e7"",
+      ""name"": ""zone1""
+    }
+  ],
+  ""meta"": {
+    ""total"": 11,
+    ""cache"": {
+      ""last_updated"": ""2025-10-16T07:40:40.776818+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume Type Names Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/disk-formats,List Disk Formats,,"{
+  ""data"": [
+    {
+      ""value"": ""qcow2"",
+      ""label"": ""QCOW2 - QEMU Emulator""
+    },
+    {
+      ""value"": ""raw"",
+      ""label"": ""Raw""
+    },
+    {
+      ""value"": ""vdi"",
+      ""label"": ""VDI - Virtual Disk Image""
+    },
+    {
+      ""value"": ""vhd"",
+      ""label"": ""VHD - Virtual Hard Disk""
+    },
+    {
+      ""value"": ""vmdk"",
+      ""label"": ""VMDK - Virtual Machine Disk""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Disk formats fetched successfully""
+  }
+}"
+Storage,GET,/cinder/volume_summary,Volume Summary,,"{
+  ""data"": [
+    {
+      ""title"": ""Total Volume"",
+      ""max"": ""300"",
+      ""percent"": ""31%"",
+      ""current"": ""94"",
+      ""remaining"": ""206"",
+      ""subtitle"": ""Number of Volumes 94 of 300 Used""
+    },
+    {
+      ""title"": ""Total Volume Storage"",
+      ""max"": ""10000 GiB"",
+      ""percent"": ""84%"",
+      ""current"": ""8447 GiB"",
+      ""remaining"": ""1553 GiB"",
+      ""subtitle"": ""Total Gibibytes 8,447 of 10,000 GiB Used""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume Summary Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/snapshot_summary,Snapshot Summary,,"{
+  ""data"": [
+    {
+      ""title"": ""Total Snapshot Storage"",
+      ""max"": ""10000 GiB"",
+      ""percent"": ""84%"",
+      ""current"": ""8447 GiB"",
+      ""remaining"": ""1553 GiB"",
+      ""subtitle"": ""Total Gibibytes 8,447 of 10,000 GiB Used""
+    },
+    {
+      ""title"": ""Number of Snapshots"",
+      ""max"": ""100"",
+      ""percent"": ""4%"",
+      ""current"": ""4"",
+      ""remaining"": ""96"",
+      ""subtitle"": ""Number of Snapshots 4 of 100 Used""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot Summary Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/create_volume,Create Volume,"{
+  ""name"": ""string"",
+  ""size_gib"": 1,
+  ""description"": ""string"",
+  ""volume_type"": ""string"",
+  ""availability_zone"": ""string"",
+  ""metadata"": {
+    ""additionalProp1"": ""string"",
+    ""additionalProp2"": ""string"",
+    ""additionalProp3"": ""string""
+  },
+  ""group_id"": ""string"",
+  ""image_id"": ""string"",
+  ""source_volume_id"": ""string"",
+  ""snapshot_id"": ""string""
+}
+
+Example:
+From Image:
+{
+  ""name"": ""os-disk"",
+  ""description"": ""do not delete volume"",
+  ""size_gib"": 40,
+  ""image_id"": ""cfa37f1e-887a-4be1-941b-b95c5a7d891b"",
+  ""volume_type"": ""az2-stable1"",
+  ""availability_zone"": ""zone2"",
+  ""group_id"": ""05902ad9-a255-472c-8a96-f3963c732d9b"",
+  ""metadata"": {""bootable"":""true""}
+}
+No source:
+{
+  ""name"": ""my-blank-vol"",
+  ""description"": ""test-vol"",
+  ""size_gib"": 20,
+  ""volume_type"": ""az2-stable1"",
+  ""availability_zone"": ""zone1"",
+  ""metadata"": {""env"":""preprod""},
+  ""group_id"": ""05902ad9-a255-472c-8a96-f3963c732d9b""
+}
+From Snapshot:
+{
+  ""name"": ""restore-vol"",
+  ""snapshot_id"": ""734a87f6-52d7-4b16-979e-db0dd4904b36"",
+  ""size_gib"": 100,
+  ""metadata"": {""restore"":""yes""}
+}
+From Volume:
+{
+  ""name"": ""clone-of-volX"",
+  ""source_volume_id"": ""d9cac1d2-1cd7-4ba2-aef7-5071b3e5e130"",
+  ""metadata"": {""clone"":""true""}
+}","{
+  ""data"": [
+    {
+      ""id"": ""65613ce1-d65f-43d6-80d9-33905f916530"",
+      ""name"": ""os-disk"",
+      ""size"": ""40 GiB"",
+      ""status"": ""creating""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume Created Successfully (image)""
+  },
+  ""error"": null
+}
+"
+Storage,POST,/cinder/volumes/{volume_id}/edit,Edit Volume,"volume_id(mandatory)
+
+{
+  ""name"": ""aswini-test"",
+  ""description"": ""testing"",
+  ""bootable"": true
+}","{
+  ""data"": [
+    {
+      ""name"": ""aswini-test"",
+      ""description"": ""testing"",
+      ""bootable"": true
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume updated""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/extend,Extend Volume,"volume_id (mandatory)
+
+{
+  ""new_size"": 20
+}","{
+  ""data"": [
+    {
+      ""volume_id"": ""b4044e0d-7871-4b87-9e42-83146f231e04"",
+      ""new_size"": 20
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Extend initiated""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volumes/{volume_id}/attachments,Get Attachments,volume_id (mandatory),"{
+  ""data"": [
+    {
+      ""attachment_id"": ""a32ceeab-6c38-4f3a-a6e1-1b95be4f91aa"",
+      ""server_id"": ""a459582c-ef1f-413a-9e96-251fe7c13379"",
+      ""device"": ""/dev/vda""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Attachments fetched (1)""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/attachments,Attach Volume,"volume_id(mandatory)
+
+{
+  ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+}","{
+  ""data"": {
+    ""id"": ""f8512dc2-6f12-446b-a3cd-3af4fc7b0b9b"",
+    ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0"",
+    ""volume_id"": ""f8512dc2-6f12-446b-a3cd-3af4fc7b0b9b"",
+    ""device"": ""/dev/vdc""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume attach requested""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/volumes/{volume_id}/attachments,Detach Volume,"volume_id(mandatory)
+
+{
+  ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+}","{
+  ""data"": {
+    ""volume_id"": ""711dbeba-f1d9-41f2-9f47-73c2d31fc362"",
+    ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume detach requested""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volumes/{volume_id}/attachable-servers,"List servers for volume attach 
+(ACTIVE/SHUTOFF)",volume_id(mandatory),"{
+  ""data"": [
+    {
+      ""server_id"": ""ac6764ee-94da-4e5f-a590-7731ba82d703"",
+      ""server_name"": ""aswini-demo-2""
+    },
+    {
+      ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0"",
+      ""server_name"": ""aswini-test""
+    },
+    {
+      ""server_id"": ""d29aed0f-35a9-40f1-af2c-6fc5e910bf74"",
+      ""server_name"": ""test-ash""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Attachable servers fetched (3)""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/actions/create_snapshot,Create Snapshot,"volume_id(mandatory)
+
+{
+  ""name"": ""ash-snap"",
+  ""description"": """"
+}","{
+  ""data"": {
+    ""id"": ""0e68a4c4-811a-40f4-ba53-76a57d5837ac"",
+    ""name"": ""ash-snap""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot creation requested""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/actions/retype,Retype Volume,"volume_id(mandatory)
+
+{
+  ""new_type"": ""az1-stable1"",
+  ""migration_policy"": ""never""
+}","{
+  ""data"": {
+    ""volume_id"": ""00b65940-72e5-45b8-9a74-f6a24b6fa20b"",
+    ""new_type"": ""az1-stable1"",
+    ""migration_policy"": ""on-demand""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Retype requested""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/actions/upload_image,Upload Volume to Image,"volume_id(mandatory)
+
+{
+  ""image_name"": ""aswini-test-img"",
+  ""disk_format"": ""qcow2""
+}","{
+  ""data"": {
+    ""image_id"": ""a73505f2-7f31-4ace-b4bd-2aa85e254b46"",
+    ""image_name"": ""aswini-test-img""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Upload to image requested""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/{volume_id}/metadata,Update Metadata,"volume_id(mandatory)
+
+{
+  ""add"": {""test"":""env1"", ""test2"":""test1""},
+  ""update"": {},
+  ""remove"": [
+    ""aswini""
+  ]
+}","{
+  ""data"": {
+    ""test"": ""env1"",
+    ""test2"": ""test1""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Metadata updated successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/volumes/{volume_id},Delete Volume,volume_id(mandatory),"{
+  ""data"": {
+    ""volume_id"": ""d6445b80-e28b-44cc-93a3-1450cf74ae58"",
+    ""mode"": ""delete"",
+    ""cascade"": false
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Delete requested""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volumes/actions/bulk_delete,Delete Multiple Volume,"{
+  ""volume_ids"": [
+    ""2f52c68d-bc06-410d-8ff5-81df076b37af"",""bcdb817b-b4db-457c-a035-498f9b7e2a0a""
+  ]
+}","{
+  ""data"": [
+    {
+      ""volume_id"": ""2f52c68d-bc06-410d-8ff5-81df076b37af"",
+      ""ok"": true,
+      ""mode"": ""delete"",
+      ""error"": null
+    },
+    {
+      ""volume_id"": ""bcdb817b-b4db-457c-a035-498f9b7e2a0a"",
+      ""ok"": true,
+      ""mode"": ""delete"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Bulk delete requested""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volume_snapshots,List Snapshots,,"{
+  ""data"": [
+    {
+      ""id"": ""a162008a-6a3a-4a98-bfc8-30cc3a5c5c63"",
+      ""name"": ""tetsing"",
+      ""description"": ""aswini"",
+      ""size"": ""10 GB"",
+      ""status"": ""AVAILABLE"",
+      ""group_snapshot_id"": ""8158e1d9-cbc1-4e41-9b69-30503716ce37"",
+      ""group_snapshot_name"": ""tetsing"",
+      ""volume_name"": ""test""
+    },
+    {
+      ""id"": ""1fb6a0b5-6279-47da-810a-5b099fa02ee6"",
+      ""name"": ""tets-grp-snap"",
+      ""description"": ""-"",
+      ""size"": ""50 GB"",
+      ""status"": ""AVAILABLE"",
+      ""group_snapshot_id"": ""6bcfa2fc-1a35-45ab-aa5d-6cb25659f576"",
+      ""group_snapshot_name"": ""tets-grp-snap"",
+      ""volume_name"": ""840f796d-1be0-4ddc-aa9f-7d7915c6162e""
+    },
+    {
+      ""id"": ""3757ae73-9815-4a36-b699-2e1d50d13422"",
+      ""name"": ""snapshot for aswini-test"",
+      ""description"": ""-"",
+      ""size"": ""50 GB"",
+      ""status"": ""AVAILABLE"",
+      ""group_snapshot_id"": ""-"",
+      ""group_snapshot_name"": ""-"",
+      ""volume_name"": ""efb695f4-6e9f-4039-a095-cff635b1949b""
+    },
+    {
+      ""id"": ""174adb11-46af-40de-a998-3e58d3048c51"",
+      ""name"": ""snapshot for aswini-test"",
+      ""description"": ""-"",
+      ""size"": ""50 GB"",
+      ""status"": ""AVAILABLE"",
+      ""group_snapshot_id"": ""-"",
+      ""group_snapshot_name"": ""-"",
+      ""volume_name"": ""efb695f4-6e9f-4039-a095-cff635b1949b""
+    },
+    {
+      ""id"": ""3b7807c8-a0cc-4c43-a1cd-02d0d82fd79a"",
+      ""name"": ""aswini"",
+      ""description"": ""string"",
+      ""size"": ""50 GB"",
+      ""status"": ""AVAILABLE"",
+      ""group_snapshot_id"": ""-"",
+      ""group_snapshot_name"": ""-"",
+      ""volume_name"": ""840f796d-1be0-4ddc-aa9f-7d7915c6162e""
+    }
+  ],
+  ""meta"": {
+    ""total"": 5,
+    ""cache"": {
+      ""last_updated"": ""2025-11-04T16:47:36.249787+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume Snapshots Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/volume_snapshots/{snapshot_id},Snapshot Detail,snapshot_id (mandatory),"{
+  ""data"": {
+    ""name"": ""tetsing"",
+    ""id"": ""a162008a-6a3a-4a98-bfc8-30cc3a5c5c63"",
+    ""description"": ""aswini"",
+    ""project_id"": ""a6894f0d54a34a1f83ef866015e42aba"",
+    ""status"": ""Available"",
+    ""volume_id"": ""56d8715d-762c-45e0-8c0c-4f05f2cc82e6"",
+    ""volume_name"": ""test"",
+    ""group_snapshot_id"": ""8158e1d9-cbc1-4e41-9b69-30503716ce37"",
+    ""group_snapshot_name"": ""tetsing"",
+    ""size"": ""10 GiB"",
+    ""created"": ""2025-11-04T13:54:55.000000"",
+    ""metadata"": ""None""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot Detail Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/volume_snapshots/{snapshot_id},Delete Snapshot,snapshot_id (mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""42e97f50-8450-421a-b43f-66b36e01ca9a"",
+      ""status"": ""deleted""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot deleted""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volume_snapshots/{snapshot_id}/edit,Edit Snapshot,"snapshot_id (mandatory)
+
+{
+  ""name"": ""test"",
+  ""description"": ""testing desc""
+}","{
+  ""data"": [
+    {
+      ""id"": ""d23466a3-97a8-40a3-b1e3-c500920c67c6"",
+      ""name"": ""test"",
+      ""description"": ""testing desc""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot updated""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volume_snapshots/{snapshot_id}/metadata,Update Snapshot Metadata,"snapshot_id(mandatory)
+
+{
+  ""add"": {""env"":""prod""},
+  ""update"": {""test"":""testing""},
+  ""remove"": [
+    ""os""
+  ]
+}","{
+  ""data"": {
+    ""env"": ""prod"",
+    ""test"": ""testing""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Metadata updated successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/volume_snapshots/delete_snapshots,Delete Multiple Snapshot,"{
+  ""snapshot_ids"": [
+    ""2b499f85-2f3c-432f-9293-6319292c3d25"",""e37e80e5-90c8-4916-ae0e-0941011a1311""
+  ],
+  ""force"": false
+}","{
+  ""data"": [
+    {
+      ""requested"": 2,
+      ""deleted"": 0,
+      ""failed"": 2,
+      ""results"": [
+        {
+          ""id"": ""2b499f85-2f3c-432f-9293-6319292c3d25"",
+          ""status"": ""error"",
+          ""code"": 400
+        },
+        {
+          ""id"": ""e37e80e5-90c8-4916-ae0e-0941011a1311"",
+          ""status"": ""error"",
+          ""code"": 400
+        }
+      ]
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshots delete completed with some errors""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/containers,List Containers,,"{
+  ""data"": [
+    {
+      ""name"": ""aswini"",
+      ""object_count"": 2,
+      ""size_human"": ""4.00 MB"",
+      ""date_created"": ""Dec 3, 2024 04:42:16 PM"",
+      ""storage_policy"": ""default-placement"",
+      ""public_access_link"": ""https://radosgw2.tcsecp.com:443/swift/v1/AUTH_3ea98598593745f58de5fc60755bcdf2/aswini""
+    },
+    {
+      ""name"": ""test"",
+      ""object_count"": 1,
+      ""size_human"": ""5.83 KB"",
+      ""date_created"": ""Oct 25, 2025 01:51:22 PM"",
+      ""storage_policy"": ""default-placement"",
+      ""public_access_link"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Containers listed successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/containers/{container},Container Details,"container(mandatory)
+path
+Folder path to list (e.g. 'test' or 'test/sub1/sub2'). Omit for root.","{
+  ""data"": {
+    ""name"": ""aswini-bucket"",
+    ""object_count"": 4,
+    ""size_human"": ""11.66 KB"",
+    ""date_created"": ""Oct 28, 2025"",
+    ""storage_policy"": ""default-placement"",
+    ""public_access_link"": null,
+    ""objects"": [
+      {
+        ""name"": ""aswini.yaml"",
+        ""bytes"": 5968,
+        ""size_human"": ""5.83 KB"",
+        ""content_type"": ""binary/octet-stream"",
+        ""hash"": ""d7b96c5ccb210615bc378be1ce7a8be8"",
+        ""last_modified"": ""Nov 5, 2025 12:34:54 PM""
+      },
+      {
+        ""name"": ""test_multiple"",
+        ""bytes"": 0,
+        ""size_human"": ""Folder"",
+        ""content_type"": ""folder"",
+        ""hash"": null,
+        ""last_modified"": null
+      }
+    ],
+    ""cursor"": {
+      ""path"": ""test"",
+      ""prefix"": ""test/"",
+      ""delimiter"": ""/""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Container detail fetched successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/containers/{container},Delete Container,container(mandatory),"{
+  ""data"": [
+    {
+      ""container"": ""test""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Container deleted""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/container/create_container,Create Container,"{
+  ""container_name"": ""aswini-bucket"",
+  ""storage_policy"": ""default-placement"",
+  ""public_access"": false
+}","{
+  ""data"": [
+    {
+      ""container"": ""aswini-bucket""
+    }
+  ],
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Container created successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/folders,Create Folder,"container(mandatory)
+
+{
+  ""folder_name"": ""test""
+}
+
+inside folder:
+
+{
+  ""folder_name"": ""test/test_multiple""
+}","{
+  ""data"": [
+    {
+      ""folder"": ""test/""
+    }
+  ],
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Folder created successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/upload,Upload File,"container(mandatory)
+{
+""file"": ""@cinder.yaml"",
+ ""folder"": ""test/testing"",
+  ""file_name"": ""aswini""
+}","{
+  ""data"": [
+    {
+      ""file"": ""test/testing/aswini"",
+      ""bytes"": 5968
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""File uploaded successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/containers/{container}/objects/{name},Delete Objects,"container(mandatory)
+name(mandatory)
+
+example: multi level folder and objects delete
+
+Delete Folder
+{
+""container:""aswini"",
+""name"": ""aswini/policy/""
+}
+
+Delete Object 
+{
+""container:""aswini"",
+""name"": ""aswini/cinder.yaml""
+}","{
+  ""data"": [
+    {
+      ""deleted_prefix"": ""aswini/policy/"",
+      ""summary"": {
+        ""deleted"": 1,
+        ""bulk_result"": {
+          ""Number Deleted"": 1,
+          ""Number Not Found"": 0,
+          ""Response Body"": """",
+          ""Response Status"": ""200 OK"",
+          ""Errors"": []
+        }
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Folder deleted""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/objects:delete,Delete Multiple Objects,"container(mandatory)
+
+multiple files
+{
+  ""names"": [
+    ""cinder.yaml"", ""server.key""
+  ]
+}
+
+combined folder and file delete
+{
+  ""names"": [
+    ""test/testing/"",""test/cinder.yaml""
+  ]
+}
+
+","{
+  ""data"": [
+    {
+      ""Number Deleted"": 2,
+      ""Number Not Found"": 0,
+      ""Response Body"": """",
+      ""Response Status"": ""200 OK"",
+      ""Errors"": []
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Objects bulk-deleted""
+  },
+  ""error"": null
+}
+Object deletion
+{
+  ""data"": [
+    {
+      ""deleted"": ""aswini/cinder.yaml""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Object deleted""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/objects/{name}/edit,Edit File,"container(mandatory)
+name(mandatory)
+{
+""file"": ""@aswini.yaml""
+}
+
+example: inside folders
+""container"": ""aswini""
+""name"": ""test/cinder.yaml""","{
+  ""data"": [
+    {
+      ""edited"": ""aswini/test"",
+      ""bytes"": 5968
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""File updated successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/objects/{name}/copy,Copy File,"container(mandatory)
+name(mandatory)
+{
+  ""dst_container"": ""testing_copy"",
+  ""dst_name"": ""aswini""
+}
+
+Example:
+""container"": ""aswini""
+""name"" : ""test/cinder.yaml""","{
+  ""data"": [
+    {
+      ""copied"": {
+        ""from"": ""aswini/test/cinder.yaml"",
+        ""to"": ""testing_copy/aswini""
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Object copied""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/containers/{container}/objects/{name}/download,Download File,"container(mandatory)
+name(mandatory)
+
+Example:
+""container"": ""aswini""
+""name"" : ""test/cinder.yaml""",Download file
+Storage,GET,/cinder/object_store/summary,Object Store Summary,,"{
+  ""data"": {
+    ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+    ""container_count"": 3,
+    ""total_objects"": 5,
+    ""total_bytes"": 15523079,
+    ""total_size_human"": ""14.80 MB""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Object Store Summary Calculated Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/groups,List Groups,,"{
+  ""data"": [
+    {
+      ""id"": ""2b1ba8e3-6b0f-4cac-a0f3-71a1983cec50"",
+      ""name"": ""test-ash-grp"",
+      ""description"": ""-"",
+      ""status"": ""Available"",
+      ""availability_zone"": ""zone2"",
+      ""volume_type"": ""az2-stable1"",
+      ""has_snapshots"": ""Yes""
+    },
+    {
+      ""id"": ""a7b83e02-6535-4006-8aff-00cd2aca0d7e"",
+      ""name"": ""sample-test"",
+      ""description"": ""-"",
+      ""status"": ""Available"",
+      ""availability_zone"": ""zone2"",
+      ""volume_type"": ""az2-stable1"",
+      ""has_snapshots"": ""No""
+    }
+  ],
+  ""meta"": {
+    ""total"": 2,
+    ""cache"": {
+      ""last_updated"": ""2025-11-16T16:28:50.630606+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Groups fetched successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/groups/{group_id},Group Detail,group_id(mandatory),"{
+  ""data"": {
+    ""name"": ""test-ash-grp"",
+    ""id"": ""2b1ba8e3-6b0f-4cac-a0f3-71a1983cec50"",
+    ""description"": ""-"",
+    ""status"": ""Available"",
+    ""availability_zone"": ""zone2"",
+    ""group_type"": ""0faccd78-7868-426b-940b-3ad3153a1357"",
+    ""created"": ""Nov. 16, 2025, 2:04 p.m."",
+    ""replication_status"": ""disabled"",
+    ""volume_type"": ""az2-stable1"",
+    ""volumes"": [
+      {
+        ""id"": ""c06fd7e5-e3a0-4400-95a6-e70c8425e2fd"",
+        ""name"": ""vol-test""
+      },
+      {
+        ""id"": ""569a3929-5e94-43d6-a145-4b19aae4729c"",
+        ""name"": ""aswini-test""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group detail fetched successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/group_types,List Group Types,,"{
+  ""data"": [
+    {
+      ""id"": ""0faccd78-7868-426b-940b-3ad3153a1357"",
+      ""name"": ""az2-test-vol-gp-1""
+    },
+    {
+      ""id"": ""fc65d76e-0456-4ee5-8f32-2dbed3b9dab5"",
+      ""name"": ""default_cgsnapshot_type""
+    }
+  ],
+  ""meta"": {
+    ""total"": 2,
+    ""cache"": {
+      ""last_updated"": ""2025-11-12T06:33:51.769515+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Types fetched successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/groups/create_group,Create Group,"{
+  ""name"": ""string"",
+  ""group_type"": ""string"",
+  ""volume_types"": ""string"",
+  ""description"": ""string"",
+  ""availability_zone"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-test"",
+  ""group_type"": ""0faccd78-7868-426b-940b-3ad3153a1357"",
+  ""volume_types"": ""az2-stable1"",
+  ""description"": ""test"",
+  ""availability_zone"": ""zone2""
+}
+
+{
+  ""name"": ""aswini-test"",
+  ""group_type"": ""0faccd78-7868-426b-940b-3ad3153a1357"",
+  ""volume_types"": ""az2-stable1,az1-stable2"",
+  ""description"": ""test"",
+  ""availability_zone"": ""zone2""
+}","{
+  ""data"": {
+    ""id"": ""94f9a113-d15c-4899-b5da-de78fb98815a"",
+    ""name"": ""aswini-test"",
+    ""status"": ""Creating""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Created Successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/group_snapshots/{group_id}/create_group_snapshot,Create Group Snapshot,"group_id(mandatory)
+
+{
+
+  ""name"": ""test-aswini"",
+  ""description"": ""testing snap""
+}","{
+  ""data"": {
+    ""id"": ""dea2ab2a-726d-44ca-ba98-989d92d31242"",
+    ""name"": ""test-aswini"",
+    ""status"": ""Creating""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Snapshot Created Successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/groups/{group_id},Delete Group,"group_id(mandatory)
+delete_volumes(mandatory)","{
+  ""data"": [
+    {
+      ""deleted"": ""fc0767fd-4621-4a13-9999-b937c21b8535"",
+      ""delete_volumes"": false
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Group deletion initiated""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/groups/{group_id}/edit_group,Edit Group,"group_id(mandatory)
+
+{
+  ""name"": ""ash-test"",
+  ""description"": """"
+}","{
+  ""data"": {
+    ""id"": ""94f9a113-d15c-4899-b5da-de78fb98815a"",
+    ""name"": ""ash-test"",
+    ""status"": ""Available"",
+    ""description"": ""-""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Updated Successfully""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/groups/clone_group,Clone Group,"{
+  ""name"": ""clone-ash-test"",
+  ""description"": """",
+  ""source_group_id"": ""94f9a113-d15c-4899-b5da-de78fb98815a""
+}","{
+  ""data"": {
+    ""id"": ""b4c87e7b-34c1-4301-8a41-b01e7f824c6a"",
+    ""name"": ""clone-ash-test"",
+    ""status"": ""Creating""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Cloned""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/groups/{group_id}/manage_volumes,Manage Group Volumes,"group_id(mandatory)
+{
+  ""add_volumes"": [
+    ""string""
+  ],
+  ""remove_volumes"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""add_volumes"": [
+    ""04a5c368-6642-442d-9c27-26cc0d198441"",
+    ""387a7c2f-1c50-4c3c-8106-3c6018eaf503""
+  ],
+  ""remove_volumes"": [
+    ""2d479afa-28da-4797-bb17-0e2753d385de""
+  ]
+}","{
+  ""data"": [
+    {
+      ""group_id"": ""a08736ea-9875-4f5d-8ef6-b8bedee9d876"",
+      ""added_volumes"": [
+        ""04a5c368-6642-442d-9c27-26cc0d198441"",
+        ""387a7c2f-1c50-4c3c-8106-3c6018eaf503""
+      ],
+      ""removed_volumes"": [
+        ""2d479afa-28da-4797-bb17-0e2753d385de""
+      ],
+      ""add_count"": 2,
+      ""remove_count"": 1
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Group volumes update initiated""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/groups/{group_id}/remove_all_volumes,Remove All Volumes From Group,group_id(mandatory),"{
+  ""data"": [
+    {
+      ""group_id"": ""a08736ea-9875-4f5d-8ef6-b8bedee9d876"",
+      ""removed_volumes"": [
+        ""04a5c368-6642-442d-9c27-26cc0d198441"",
+        ""2d479afa-28da-4797-bb17-0e2753d385de"",
+        ""387a7c2f-1c50-4c3c-8106-3c6018eaf503""
+      ],
+      ""count"": 3
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""All volumes removal initiated""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/group_snapshots,List Group Snapshots,,"{
+  ""data"": [
+    {
+      ""id"": ""c7ffbc2c-a2ca-4c68-b3ed-05e14863cdae"",
+      ""name"": ""aswini-snap"",
+      ""description"": ""testing"",
+      ""status"": ""Available"",
+      ""group"": ""test-ash-grp"",
+      ""group_id"": ""2b1ba8e3-6b0f-4cac-a0f3-71a1983cec50""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-11-16T16:29:24.703026+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Snapshots Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,GET,/cinder/group_snapshots/{group_snapshot_id},Group Snapshot Detail,group_snapshot_id(mandatory),"{
+  ""data"": {
+    ""name"": ""aswini-snap"",
+    ""id"": ""c7ffbc2c-a2ca-4c68-b3ed-05e14863cdae"",
+    ""status"": ""Available"",
+    ""group"": ""test-ash-grp"",
+    ""group_id"": ""2b1ba8e3-6b0f-4cac-a0f3-71a1983cec50"",
+    ""group_type"": ""0faccd78-7868-426b-940b-3ad3153a1357"",
+    ""created"": ""Nov. 16, 2025, 2:09 p.m."",
+    ""snapshot_volume_type"": ""az2-stable1"",
+    ""snapshot_volumes"": [
+      {
+        ""id"": ""c06fd7e5-e3a0-4400-95a6-e70c8425e2fd"",
+        ""name"": ""vol-test""
+      },
+      {
+        ""id"": ""569a3929-5e94-43d6-a145-4b19aae4729c"",
+        ""name"": ""aswini-test""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Group Snapshot Detail Fetched Successfully""
+  },
+  ""error"": null
+}"
+Storage,DELETE,/cinder/group_snapshots/{group_snapshot_id},Delete Group Snapshot,group_snapshot_id(mandatory),"{
+  ""data"": [
+    {
+      ""deleted"": ""54a002ac-76a7-418f-8601-22f240a01887""
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Group snapshot deletion initiated""
+  },
+  ""error"": null
+}"
+Storage,POST,/cinder/group_snapshots/create_group,Create Group from Snapshot,"{
+  ""name"": ""string"",
+  ""description"": """",
+  ""group_snapshot_id"": ""string""
+}
+
+Example:
+
+{
+  ""name"": ""ash-grp"",
+  ""description"": ""testing"",
+  ""group_snapshot_id"": ""cb06a9fd-274b-43f8-94aa-a2ade10f454e""
+}
+","{
+  ""data"": {
+    ""id"": ""8861759d-d465-4fb6-8a53-8c221120d6a8"",
+    ""name"": ""ash-grp"",
+    ""status"": ""Creating"",
+    ""group_snapshot_id"": ""cb06a9fd-274b-43f8-94aa-a2ade10f454e""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Group creation from snapshot initiated""
+  },
+  ""error"": null
+}"

@@ -1,0 +1,125 @@
+.createShareCancelBtn {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #003560 !important;
+  border-color: #00356080;
+  width: 8.875rem;
+  height: 2.625rem
+}
+
+.createShareBtn {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #004b78;
+  border-color: #00356080;
+  font-weight: 600;
+  width: 8.875rem;
+  height: 2.625rem;
+}
+
+.createShareCancelBtn:hover {
+  border-color: #0076ce;
+  color: #0076ce;
+}
+
+.helpBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  height: 2.625rem;
+  font-weight: 600;
+  color: #0076ce;
+  gap: 1px;
+  width: 70px !important;
+
+  .MuiSvgIcon-root {
+    font-size: 20px;
+  }
+}
+
+.share-graphBar-wrap {
+  background-color: #fafafa;
+  padding: 12px 20px 0px 25px;
+
+  .share-graph-title {
+    font-size: 24px;
+    font-weight: 400;
+    padding-bottom: 17px;
+    padding-top: 6px;
+  }
+}
+
+.create-share-form-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top:32px;
+
+  .submit-btn {
+    width: 11.875rem;
+    height: 2.625rem;
+
+    &.enabled {
+      background-color: #0081A7;
+      color: #FFFFFF;
+
+      &:hover {
+        background-color: #006B91;
+      }
+    }
+
+    &.disabled {
+      background-color: #cccccc;
+      color: #FFFFFF;
+      cursor: not-allowed;
+
+      &:hover {
+        background-color: #cccccc;
+      }
+    }
+  }
+
+  .cancel-btn {
+    width: 11.875rem;
+      height: 2.625rem;
+    color: #003560;
+    border-color: #003560;
+  }
+}
+
+.text-field-width {
+  margin: 0px !important;
+  width: 100%;
+  min-width: 100%;
+
+  .MuiInputBase-root {
+    min-width: 100%;
+    width: 100% !important;
+  }
+}
+
+.mainContainer {
+  margin-top: 1rem;
+}
+
+.segmentaion-alert {
+  margin-top: 16px;
+}
+
+.meta-data {
+  margin-top: 16px;
+}
+
+.metadata-title {
+  font-size: 16;
+  font-weight: 600;
+  color: "text.primary"
+}
+
+.metadata-chip {
+  display: 'flex';
+  gap: '0.5rem'
+}

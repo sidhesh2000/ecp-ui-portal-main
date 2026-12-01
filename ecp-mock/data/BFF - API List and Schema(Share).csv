@@ -1,0 +1,1474 @@
+Module,Method,Endpoint,Description,Parameters,Response
+Share,GET,/shares,List Shares,,"{
+  ""data"": [
+    {
+      ""share_id"": ""5bd1fddc-c138-4d02-9720-84df2deea826"",
+      ""name"": ""aswini-share-grp"",
+      ""description"": ""-"",
+      ""metadata"": {},
+      ""size"": 1,
+      ""status"": ""available"",
+      ""protocol"": ""NFS"",
+      ""visibility"": ""Private"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_group"": ""aswini-share-group"",
+      ""share_group_id"": ""94dcb505-4903-47dd-861b-45e145030f2b""
+    },
+    {
+      ""share_id"": ""fa4329e9-7de3-42e8-aa1b-3e7a765a7a21"",
+      ""name"": ""aswini-test"",
+      ""description"": ""-"",
+      ""metadata"": {
+        ""env"": ""prod""
+      },
+      ""size"": 1,
+      ""status"": ""available"",
+      ""protocol"": ""NFS"",
+      ""visibility"": ""Private"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_group"": null,
+      ""share_group_id"": null
+    },
+    {
+      ""share_id"": ""ba62a570-4c1f-4d6e-9250-c25b3ad6baf0"",
+      ""name"": ""stg-adm-share-2"",
+      ""description"": ""-"",
+      ""metadata"": {},
+      ""size"": 1,
+      ""status"": ""available"",
+      ""protocol"": ""NFS"",
+      ""visibility"": ""Private"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_group"": null,
+      ""share_group_id"": null
+    }...
+  ],
+  ""meta"": {
+    ""total"": 26,
+    ""cache"": {
+      ""last_updated"": ""2025-12-22T06:54:07.803820+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Shares fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/{share_id},Get Share Detail,share_id(mandtaory),"{
+  ""data"": {
+    ""core"": {
+      ""name"": ""aswini-test"",
+      ""id"": ""fa4329e9-7de3-42e8-aa1b-3e7a765a7a21"",
+      ""description"": null,
+      ""status"": ""available"",
+      ""snapshot_id"": null,
+      ""visibility"": ""private"",
+      ""availability_zone"": ""nova"",
+      ""size"": ""1 GiB"",
+      ""protocol"": ""NFS"",
+      ""share_type_id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+      ""share_type_name"": ""stg-afs-prem-01"",
+      ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+      ""share_group_id"": null,
+      ""mount_snapshot_support"": false,
+      ""created_at"": ""December 20, 2025, 03:00 a.m."",
+      ""task_state"": ""None""
+    },
+    ""export_locations"": [
+      {
+        ""path"": ""172.16.38.11:/share_8e9db684_4a88_4378_a342_130e178bf44f"",
+        ""preferred"": true
+      },
+      {
+        ""path"": ""172.16.38.10:/share_8e9db684_4a88_4378_a342_130e178bf44f"",
+        ""preferred"": false
+      }
+    ],
+    ""access_rules"": [
+      {
+        ""id"": ""03f6b721-0e8c-487b-82bf-6c319435d4d7"",
+        ""access_type"": ""ip"",
+        ""access_to"": ""0.0.0.0"",
+        ""access_level"": ""rw"",
+        ""state"": ""active"",
+        ""access_key"": ""None"",
+        ""created_at"": ""December 21, 2025, 05:14 p.m."",
+        ""updated_at"": ""December 21, 2025, 05:14 p.m.""
+      }
+    ],
+    ""metadata"": {
+      ""env"": ""prod""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/{share_id}/rules,List Share Access Rules,share_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""03f6b721-0e8c-487b-82bf-6c319435d4d7"",
+      ""access_type"": ""ip"",
+      ""access_to"": ""0.0.0.0"",
+      ""access_level"": ""rw"",
+      ""status"": ""active"",
+      ""access_key"": ""None"",
+      ""created_at"": ""December 21, 2025, 05:14 p.m."",
+      ""updated_at"": ""December 21, 2025, 05:14 p.m.""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share access rules fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/snapshots/share_snapshots,List Share Snapshots,,"{
+  ""data"": [
+    {
+      ""id"": ""e0c2dfd6-4b09-4aaa-8182-1f775a1d0c09"",
+      ""name"": ""test"",
+      ""description"": ""-"",
+      ""size"": ""10 GiB"",
+      ""status"": ""creating"",
+      ""source_share"": ""test-radha-8"",
+      ""share_id"": ""b3a3bd7f-12ff-4107-8741-dc92f0e18643""
+    },
+    {
+      ""id"": ""156cf67e-4095-4fa6-9796-2ecefb7e6f19"",
+      ""name"": ""-"",
+      ""description"": ""-"",
+      ""size"": ""10 GiB"",
+      ""status"": ""available"",
+      ""source_share"": ""test-radha-10"",
+      ""share_id"": ""d51385e1-3028-45a5-b7d2-471ff237ae0c""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 7,
+    ""cache"": {
+      ""last_updated"": ""2025-12-18T08:03:00.215906+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share snapshots fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/snapshots/{snapshot_id},Get Share Snapshot Detail,snapshot_id(mandatory),"{
+  ""data"": {
+    ""core"": {
+      ""name"": ""test-share-radha-4-4msnap-1"",
+      ""id"": ""237677d5-bea9-461d-8912-622ca6ed2631"",
+      ""description"": ""test snap 2"",
+      ""status"": ""available"",
+      ""size"": ""1 GiB"",
+      ""created_at"": ""April 30, 2024, 09:53 p.m."",
+      ""source"": ""test-radha-4"",
+      ""source_share_id"": ""3c6c32f9-377f-4e7c-9cca-004bccbcc5d4""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share snapshot detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/networks/share_networks,List Share Networks,,"{
+  ""data"": [
+    {
+      ""share_network_id"": ""0746f865-11bd-4f74-9a42-668fdd3e7ced"",
+      ""name"": ""stg-afs-nw-cifs"",
+      ""neutron_net"": ""9122318f-8484-44ec-be18-40530b8fa259"",
+      ""neutron_net_name"": ""Netapp-admin-Net02"",
+      ""neutron_subnet"": ""cc3d6a55-5035-4d26-9ec9-73721faf84f8"",
+      ""ip_version"": 4,
+      ""network_type"": ""-"",
+      ""segmentation_id"": ""-""
+    },
+    {
+      ""share_network_id"": ""26d871b4-3f29-422c-9bc5-32ebed357e23"",
+      ""name"": ""stg-afs-admin-cifs-01"",
+      ""neutron_net"": ""9122318f-8484-44ec-be18-40530b8fa259"",
+      ""neutron_net_name"": ""Netapp-admin-Net02"",
+      ""neutron_subnet"": ""cc3d6a55-5035-4d26-9ec9-73721faf84f8"",
+      ""ip_version"": 4,
+      ""network_type"": ""-"",
+      ""segmentation_id"": ""-""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 10,
+    ""cache"": {
+      ""last_updated"": ""2025-12-18T08:14:39.960476+00:00""
+    }
+  },  
+""status"": {
+    ""code"": 200,
+    ""message"": ""Share networks fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/networks/{share_network_id},Get Share Network Detail,share_network_id(mandatory),"{
+  ""data"": {
+    ""core"": {
+      ""id"": ""0746f865-11bd-4f74-9a42-668fdd3e7ced"",
+      ""name"": ""stg-afs-nw-cifs"",
+      ""description"": ""-"",
+      ""neutron_net_id"": ""9122318f-8484-44ec-be18-40530b8fa259"",
+      ""neutron_net_name"": ""Netapp-admin-Net02"",
+      ""neutron_subnet_id"": ""cc3d6a55-5035-4d26-9ec9-73721faf84f8"",
+      ""neutron_subnet_name"": ""cc3d6a55-5035-4d26-9ec9-73721faf84f8""
+    },
+    ""security_services"": [
+      {
+        ""id"": ""d376b0cb-d666-4e23-8395-997243bb9bad"",
+        ""name"": ""sst-cifs-sec"",
+        ""type"": ""Active Directory""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share network detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/security/security_services,List Security Services,,"{
+  ""data"": [
+    {
+      ""security_service_id"": ""2a434d04-f26b-4dc5-aac8-27e57ee67e49"",
+      ""name"": ""sst-cifs-admin-security-01"",
+      ""dns_ip"": ""172.16.34.51"",
+      ""server"": ""172.16.34.51"",
+      ""domain"": ""adc.com"",
+      ""user"": ""manila-svc""
+    },
+    {
+      ""security_service_id"": ""2e044500-7faa-494e-82f5-bc5e33deaad6"",
+      ""name"": ""sst-adm-cifs-sec-01"",
+      ""dns_ip"": ""172.16.34.51"",
+      ""server"": ""-"",
+      ""domain"": ""adc.com"",
+      ""user"": ""manila-svc""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 6,
+    ""cache"": {
+      ""last_updated"": ""2025-12-18T08:19:37.249453+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Security services fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/security/{security_service_id},Get Security Service Detail,security_service_id(mandatory),"{
+  ""data"": {
+    ""core"": {
+      ""id"": ""2a434d04-f26b-4dc5-aac8-27e57ee67e49"",
+      ""name"": ""sst-cifs-admin-security-01"",
+      ""description"": ""-"",
+      ""service_type"": ""Active Directory"",
+      ""created_at"": ""June 04, 2024, 03:49 p.m."",
+      ""dns_ip"": ""172.16.34.51"",
+      ""server"": ""172.16.34.51"",
+      ""domain"": ""adc.com"",
+      ""user"": ""manila-svc""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Security service detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/groups/share_groups,List Share Groups,,"{
+  ""data"": [
+    {
+      ""id"": ""fae39618-e629-43a9-a31a-aff342c921ba"",
+      ""name"": ""ash-test"",
+      ""status"": ""available"",
+      ""availability_zone"": ""nova"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+      ""source_share_group_snapshot"": ""bb7fb774-4e8d-4498-9497-821500b9fe82""
+    },
+    {
+      ""id"": ""94dcb505-4903-47dd-861b-45e145030f2b"",
+      ""name"": ""aswini-share-group"",
+      ""status"": ""available"",
+      ""availability_zone"": ""nova"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+      ""source_share_group_snapshot"": ""-""
+    },
+    {
+      ""id"": ""65ad0c9e-f23a-421d-961b-81472fa1c984"",
+      ""name"": ""65ad0c9e-f23a-421d-961b-81472fa1c984"",
+      ""status"": ""available"",
+      ""availability_zone"": ""nova"",
+      ""share_network"": ""stg-netapp-admin-05"",
+      ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+      ""source_share_group_snapshot"": ""-""
+    }
+  ],
+  ""meta"": {
+    ""total"": 3,
+    ""cache"": {
+      ""last_updated"": ""2025-12-22T10:04:07.502601+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share groups fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/groups/share_groups/{share_group_id},Get Share Group Detail,share_group_id(mandatory),"{
+  ""data"": {
+    ""core"": {
+      ""id"": ""fae39618-e629-43a9-a31a-aff342c921ba"",
+      ""name"": ""ash-test"",
+      ""description"": ""-"",
+      ""status"": ""available"",
+      ""availability_zone"": ""nova"",
+      ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+      ""share_network_name"": ""stg-netapp-admin-05"",
+      ""consistent_snapshot_support"": true,
+      ""source_share_group_snapshot_id"": ""bb7fb774-4e8d-4498-9497-821500b9fe82"",
+      ""created_at"": ""December 22, 2025, 08:19 a.m.""
+    },
+    ""members"": [
+      {
+        ""share_id"": ""7f59a211-e32e-40c7-ba3f-d1d5de4fa397"",
+        ""share_name"": ""aswini-test"",
+        ""status"": ""available""
+      },
+      {
+        ""share_id"": ""92af5318-495c-4609-908f-2bf51d5627c8"",
+        ""share_name"": ""92af5318-495c-4609-908f-2bf51d5627c8"",
+        ""status"": ""available""
+      }
+    ],
+    ""share_types"": [
+      {
+        ""id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+        ""name"": ""stg-afs-prem-01"",
+        ""visibility"": ""Public"",
+        ""network_handling_enabled"": true
+      }
+    ],
+    ""share_group_type"": [
+      {
+        ""share_group_type_id"": ""95dde38f-6de6-4118-a947-7696c9992aa7"",
+        ""share_group_type_name"": ""stg-afs-sg-prem-st-01"",
+        ""share_group_type_specs"": {}
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/group_snapshots/share_group_snapshots,List Group Snapshots,,"{
+  ""data"": [
+    {
+      ""id"": ""bb7fb774-4e8d-4498-9497-821500b9fe82"",
+      ""name"": ""test"",
+      ""description"": ""-"",
+      ""created_at"": ""December 22, 2025, 08:19 a.m."",
+      ""status"": ""available"",
+      ""source_share_group_id"": ""94dcb505-4903-47dd-861b-45e145030f2b"",
+      ""share_group_name"": ""aswini-share-group""
+    },
+    {
+      ""id"": ""a0a6a831-006a-4346-8db9-9eb00699d72a"",
+      ""name"": ""aswini-share-grp-snap"",
+      ""description"": ""-"",
+      ""created_at"": ""December 20, 2025, 03:02 a.m."",
+      ""status"": ""available"",
+      ""source_share_group_id"": ""94dcb505-4903-47dd-861b-45e145030f2b"",
+      ""share_group_name"": ""aswini-share-group""
+    }
+  ],
+  ""meta"": {
+    ""total"": 2,
+    ""cache"": {
+      ""last_updated"": ""2025-12-22T11:43:02.499472+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group snapshots fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,"/shares/group_snapshots/share_group_snapshots/
+{snapshot_id}",Get Share Group Snapshot Detail,snapshot_id(mandatory),"{
+  ""data"": {
+    ""id"": ""bb7fb774-4e8d-4498-9497-821500b9fe82"",
+    ""name"": ""test"",
+    ""description"": ""-"",
+    ""status"": ""available"",
+    ""created_at"": ""December 22, 2025, 08:19 a.m."",
+    ""share_group_id"": ""94dcb505-4903-47dd-861b-45e145030f2b"",
+    ""share_group_name"": ""aswini-share-group""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group snapshot detail fetched successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares,Create Share,"
+{
+  ""name"": ""string"",
+  ""description"": """",
+  ""share_protocol"": ""string"",
+  ""size_gib"": 1,
+  ""share_type_id"": ""string"",
+  ""availability_zone"": ""string"",
+  ""share_group_id"": ""string"",
+  ""share_network_id"": ""string"",
+  ""metadata"": [
+    {
+      ""key"": ""string"",
+      ""value"": ""string""
+    }
+  ],
+  ""make_visible_for_all"": false,
+  ""share_source"": ""empty"",
+  ""snapshot_id"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-test-share"",
+  ""description"": """",
+  ""share_protocol"": ""nfs"",
+  ""size_gib"": 1,
+  ""share_type_id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+  ""availability_zone"": ""nova"",
+  ""share_group_id"": """",
+  ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+  ""metadata"": [
+    {
+      ""key"": ""aswini"",
+      ""value"": ""test""
+    }
+  ],
+  ""make_visible_for_all"": false,
+  ""share_source"": ""empty""
+}","{
+  ""data"": {
+    ""id"": ""cf186638-bc9b-4630-9aa0-8519b6e937ba"",
+    ""name"": ""aswini-share"",
+    ""description"": ""-"",
+    ""status"": ""creating"",
+    ""size"": ""1 GiB"",
+    ""protocol"": ""NFS"",
+    ""share_type_id"": ""7548eee6-3308-4d74-a31d-6cbefada5c72"",
+    ""share_network_id"": ""1ea80cd4-d2c5-4073-9492-5b18e2a5d1bc"",
+    ""share_group_id"": """",
+    ""availability_zone"": ""nova"",
+    ""visibility"": ""private"",
+    ""created_at"": ""December 17, 2025, 08:30 a.m.""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Share created successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/{share_id}/rules,Add Rule,"share_id(mandatory)
+
+{
+  ""access_type"": ""string"",
+  ""access_level"": ""string"",
+  ""access_to"": ""string""
+}
+
+Example:
+{
+  ""access_type"": ""ip"",
+  ""access_level"": ""rw"",
+  ""access_to"": ""127.0.0.1""
+}","{
+  ""data"": {
+    ""id"": ""9fed4458-7e3e-4d45-95a6-36604a38e962"",
+    ""access_type"": ""ip"",
+    ""access_to"": ""127.0.0.1"",
+    ""access_level"": ""rw"",
+    ""state"": ""queued_to_apply"",
+    ""access_key"": null,
+    ""created_at"": ""2025-12-26T16:12:39.155616"",
+    ""updated_at"": null
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share access rule created successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/{share_id}/rules/{rule_id},Delete Share Rule,"share_id(mandatory)
+rule_id(mandatory","{
+  ""data"": [
+    {
+      ""id"": ""b5d04eeb-75e3-462d-a567-984df9fc6a2f"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share access rule deleted successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/{share_id}/rules/delete,Delete Multiple Rules,"share_id(mandatory)
+{
+  ""rule_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""rule_ids"": [
+    ""34825b47-4c3d-4502-9887-b9d5b5b978b6"",""5a0e6aa6-7aa9-4580-a1fc-a8ec43fc9d91""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""34825b47-4c3d-4502-9887-b9d5b5b978b6"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""5a0e6aa6-7aa9-4580-a1fc-a8ec43fc9d91"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share access rules deleted successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/shares/availability_zones,List Availability Zone,,"{
+  ""data"": [
+    {
+      ""id"": ""c7189e3e-7d90-451a-bee0-67f275411773"",
+      ""name"": ""nova""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-12-29T07:33:22.778872+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share availability zones fetched successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/{share_id},Edit Share,"share_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string"",
+  ""visibility"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-test-share"",
+  ""description"": ""test"",
+  ""visibility"": """"
+}","{
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share updated successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/{share_id}/extend,Extend Share,"share_id(mandatory)
+
+{
+  ""new_size"": 1
+}","{
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Share extend requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/{share_id}/snapshots,Create Share Snapshot From Share,"share_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-share-snap"",
+  ""description"": ""snapshot""
+}","{
+  ""data"": {
+    ""id"": ""634daf9d-85a5-4b1a-a30b-bd1e9b5d2fe7"",
+    ""name"": ""aswini-share-snap"",
+    ""status"": ""creating""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Share snapshot creation requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/shares/{share_id}/metadata,Edit Share Metadata,"share_id(mandatory)
+
+{
+  ""metadata"": {
+    ""additionalProp1"": ""string"",
+    ""additionalProp2"": ""string"",
+    ""additionalProp3"": ""string""
+  }
+}
+
+Example:
+{
+  ""metadata"": {
+    ""test"": ""env"",
+    ""prod"": ""code"",
+    ""share"": ""snap""
+  }
+}","{
+  ""data"": {
+    ""metadata"": {
+      ""test"": ""env"",
+      ""prod"": ""code"",
+      ""share"": ""snap""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share metadata updated successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/{share_id},Delete Share,share_id(mandatory),"{
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Share delete requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/shares/delete,Delete Multiple Share,"
+{
+  ""share_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""share_ids"": [
+    ""564fb8b1-d1c1-44d6-868e-2d2dbffafd25"",""cd928816-303d-45af-8693-85643fc549de""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""564fb8b1-d1c1-44d6-868e-2d2dbffafd25"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""cd928816-303d-45af-8693-85643fc549de"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""All shares deleted successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/rules/choices,Get Share Rule Choices,,"{
+  ""data"": {
+    ""access_levels"": [
+      {
+        ""value"": ""rw"",
+        ""label"": ""Read / write""
+      },
+      {
+        ""value"": ""ro"",
+        ""label"": ""Read only""
+      }
+    ],
+    ""access_types"": [
+      {
+        ""value"": ""ip"",
+        ""label"": ""IP""
+      },
+      {
+        ""value"": ""cert"",
+        ""label"": ""Certificate""
+      },
+      {
+        ""value"": ""user"",
+        ""label"": ""User""
+      },
+      {
+        ""value"": ""cephx"",
+        ""label"": ""CephX""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share rule choices fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/shares/share_types,List Share Types,,"{
+  ""data"": [
+    {
+      ""id"": ""b920bbff-b8c3-44cb-9e62-cbf6cb3a95d5"",
+      ""name"": ""ganso1""
+    },
+    {
+      ""id"": ""b860177f-7ca7-4f5c-8468-16eafc139981"",
+      ""name"": ""ganso2""
+    },
+    {
+      ""id"": ""1e610c6a-9658-4668-95a1-e4975c72a074"",
+      ""name"": ""ganso3""
+    },
+    {
+      ""id"": ""faf212d4-04bb-411b-9f82-6dd9a6b3a371"",
+      ""name"": ""ganso4""
+    },
+    {
+      ""id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+      ""name"": ""stg-afs-prem-01""
+    },
+    {
+      ""id"": ""69b39700-1223-4a2d-a5a9-3a60c6b605e7"",
+      ""name"": ""stg-afs-std-01""
+    },
+    {
+      ""id"": ""7548eee6-3308-4d74-a31d-6cbefada5c72"",
+      ""name"": ""stg-afs-std-02""
+    }
+  ],
+  ""meta"": {
+    ""total"": 7
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share types fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/shares/protocols,Get Share Protocols Choices,,"{
+  ""data"": {
+    ""protocols"": [
+      {
+        ""value"": ""NFS"",
+        ""label"": ""NFS""
+      },
+      {
+        ""value"": ""CIFS"",
+        ""label"": ""CIFS""
+      },
+      {
+        ""value"": ""GlusterFS"",
+        ""label"": ""GlusterFS""
+      },
+      {
+        ""value"": ""HDFS"",
+        ""label"": ""HDFS""
+      },
+      {
+        ""value"": ""CephFS"",
+        ""label"": ""CephFS""
+      },
+      {
+        ""value"": ""MapRFS"",
+        ""label"": ""MapRFS""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share protocol choices fetched successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/snapshots/{snapshot_id}/edit,Edit Share Snapshot,snapshot_id(mandatory),"{
+  ""data"": {
+    ""id"": ""8a705358-19ac-4e4b-acd8-87488c4c7b31"",
+    ""name"": ""ash-snap"",
+    ""description"": ""testing""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share snapshot updated successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/snapshots/share_snapshots/create_share,Create Share From Snapshot,"{
+  ""snapshot_id"": ""string"",
+  ""name"": ""string"",
+  ""description"": """",
+  ""share_protocol"": ""string"",
+  ""size_gib"": 1,
+  ""share_type_id"": ""string"",
+  ""availability_zone"": ""string"",
+  ""share_group_id"": ""string"",
+  ""share_network_id"": ""string"",
+  ""metadata"": [
+    {
+      ""key"": ""string"",
+      ""value"": ""string""
+    }
+  ],
+  ""make_visible_for_all"": false
+}
+
+
+Example:
+{
+   ""snapshot_id"": ""7712c6d2-58e9-4d12-97be-c90dc7d04f81""
+  ""name"": ""aswini-share-snap"",
+  ""description"": """",
+  ""share_protocol"": ""nfs"",
+  ""size_gib"": 1,
+  ""share_type_id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+  ""availability_zone"": ""nova"",
+  ""share_group_id"": """",
+  ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+  ""metadata"": [
+    {
+      ""key"": ""aswini"",
+      ""value"": ""test""
+    }
+  ],
+  ""make_visible_for_all"": false
+}","{
+  ""data"": {
+    ""id"": ""21871e6a-604d-46c5-aa14-c79d364a38ec"",
+    ""name"": ""aswini-share-snap"",
+    ""description"": ""-"",
+    ""status"": ""creating"",
+    ""size"": ""1 GiB"",
+    ""protocol"": ""NFS"",
+    ""share_type_id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+    ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+    ""share_group_id"": """",
+    ""availability_zone"": ""nova"",
+    ""visibility"": ""private"",
+    ""created_at"": ""December 27, 2025, 09:02 a.m.""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Share created successfully from snapshot""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/snapshots/{snapshot_id},Delete Share Snapshot,snapshot_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""8a705358-19ac-4e4b-acd8-87488c4c7b31"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Share snapshot delete requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/snapshots/share_snapshots/delete,Delete Multiple Share Snapshots,"
+{
+  ""snapshot_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""snapshot_ids"": [
+    ""1febd586-81fe-4b0c-93ff-e538e4947e4a"",""634daf9d-85a5-4b1a-a30b-bd1e9b5d2fe7""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""1febd586-81fe-4b0c-93ff-e538e4947e4a"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""634daf9d-85a5-4b1a-a30b-bd1e9b5d2fe7"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Share snapshots delete requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/networks/share_networks,Create Share Network,"{
+  ""name"": ""string"",
+  ""description"": """",
+  ""neutron_net_id"": ""string"",
+  ""neutron_subnet_id"": ""string""
+}
+
+Example
+{
+  ""name"": ""aswini-test"",
+  ""description"": ""share-network-test"",
+  ""neutron_net_id"": ""503b6604-ae20-4272-b9b9-adcb79a229eb"",
+  ""neutron_subnet_id"": ""de23580d-4350-4473-b9de-4c0db46df9b8""
+}","{
+  ""data"": {
+    ""share_network_id"": ""de066ea4-3bc9-4384-ab0c-47b7512a33b9"",
+    ""name"": ""aswini-test"",
+    ""description"": ""share-network-test"",
+    ""neutron_net_id"": ""503b6604-ae20-4272-b9b9-adcb79a229eb"",
+    ""neutron_subnet_id"": ""de23580d-4350-4473-b9de-4c0db46df9b8""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Share network created successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/networks/share_networks/{share_network_id},Update Share Network,"share_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string"",
+  ""add_security_service_ids"": [
+    ""string""
+  ],
+  ""remove_security_service_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""name"": ""aswini-share-net"",
+  ""description"": ""testing"",
+  ""add_security_service_ids"": [
+    ""65ba0091-bb3e-45ef-af84-4b9257e799e0""
+  ],
+  ""remove_security_service_ids"": [
+    """"
+  ]
+}","{
+  ""data"": {
+    ""core"": {
+      ""id"": ""de066ea4-3bc9-4384-ab0c-47b7512a33b9"",
+      ""name"": ""aswini-share-net"",
+      ""description"": ""testing"",
+      ""neutron_net_id"": ""503b6604-ae20-4272-b9b9-adcb79a229eb"",
+      ""neutron_net_name"": ""Development_Network"",
+      ""neutron_subnet_id"": ""de23580d-4350-4473-b9de-4c0db46df9b8"",
+      ""neutron_subnet_name"": ""Development_Subnet_Network""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share network updated successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/networks/share_networks/{share_network_id},Delete Share Network,share_network_id(mandatory),"{
+  ""data"": {
+    ""id"": ""1ea80cd4-d2c5-4073-9492-5b18e2a5d1bc"",
+    ""deleted"": true
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share network deleted successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/networks/share_networks/delete,Delete Multiple Share Network,"{
+  ""ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""ids"": [
+    ""31335f23-c9d8-493d-bfa1-8fdae29e4102""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""31335f23-c9d8-493d-bfa1-8fdae29e4102"",
+      ""deleted"": true,
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Deleted 1/1 share networks""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/security/security_services,Create Security Service,"{
+  ""name"": ""string"",
+  ""dns_ip"": ""string"",
+  ""server"": ""string"",
+  ""domain"": ""string"",
+  ""user"": ""string"",
+  ""password"": ""string"",
+  ""confirm_password"": ""string"",
+  ""type"": ""string"",
+  ""description"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-sec-services"",
+  ""dns_ip"": ""172.16.34.51"",
+  ""server"": ""172.16.34.51"",
+  ""domain"": ""adc.com"",
+  ""user"": ""manila-svc"",
+  ""password"": ""Admin#1234"",
+  ""confirm_password"": ""Admin#1234"",
+  ""type"": ""active_directory"",
+  ""description"": """"
+}","{
+  ""data"": {
+    ""id"": ""99590a41-ee9f-48f1-9290-e2d5f6169d03"",
+    ""name"": ""aswini-sec-services"",
+    ""dns_ip"": ""172.16.34.51"",
+    ""server"": ""172.16.34.51"",
+    ""domain"": ""adc.com"",
+    ""user"": ""manila-svc""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Security service created successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/security/{security_service_id}/edit,Edit Security Service,"security_service_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string""
+}
+
+Example:
+{
+  ""name"": ""ash-security"",
+  ""description"": ""test""
+}","{
+  ""data"": {
+    ""id"": ""8c2932db-6ac2-43a0-994f-6e8bc8d23ba8"",
+    ""name"": ""ash-security"",
+    ""description"": ""test""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Security service updated successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/security/{security_service_id},Delete Security Service,security_service_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""8c2932db-6ac2-43a0-994f-6e8bc8d23ba8"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Security service delete requested successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/security/security_services/delete,Delete Multiple Security Services,"{
+  ""security_service_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""security_service_ids"": [
+    ""8918190d-3892-4477-8a76-7df6ef38b835"",""99590a41-ee9f-48f1-9290-e2d5f6169d03""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""8918190d-3892-4477-8a76-7df6ef38b835"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""99590a41-ee9f-48f1-9290-e2d5f6169d03"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Security services delete requested successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/security/security_services/types,Get Security Service Types,,"{
+  ""data"": {
+    ""types"": [
+      {
+        ""value"": ""ldap"",
+        ""label"": ""LDAP""
+      },
+      {
+        ""value"": ""kerberos"",
+        ""label"": ""Kerberos""
+      },
+      {
+        ""value"": ""active_directory"",
+        ""label"": ""Active Directory""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Security service type choices fetched successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/groups/share_groups,Create Share Group,"
+{
+  ""name"": ""string"",
+  ""description"": ""string"",
+  ""source_type"": ""empty"",
+  ""availability_zone"": ""string"",
+  ""share_group_type_id"": ""string"",
+  ""share_type_ids"": [
+    ""string""
+  ],
+  ""share_network_id"": ""string"",
+  ""share_group_snapshot_id"": ""string""
+}
+
+Example: (Source Empty)
+{
+  ""name"": ""ash-group"",
+  ""description"": ""test"",
+  ""source_type"": ""empty"",
+  ""availability_zone"": ""nova"",
+  ""share_group_type_id"": ""e3eb8fd7-a555-475c-a9bd-c5a5710d0645"",
+  ""share_type_ids"": [
+    ""b4ce9359-1cc2-4c69-971b-e0290508b487"",""69b39700-1223-4a2d-a5a9-3a60c6b605e7""
+  ],
+  ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771""
+}
+
+Snapshot:
+{
+  ""name"": ""ash-grp-snap"",
+  ""description"": ""testing"",
+  ""source_type"": ""snapshot"",
+  ""share_group_snapshot_id"": ""23969f5a-14df-4e86-b890-b726ddb64373""
+}","{
+  ""data"": {
+    ""id"": ""71abad80-baec-4c38-9851-cbdd152c5ca9"",
+    ""name"": ""ash-group"",
+    ""status"": ""creating""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Share group created successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/groups/share_group_types,List Share Group Types,,"{
+  ""data"": [
+    {
+      ""id"": ""e3eb8fd7-a555-475c-a9bd-c5a5710d0645"",
+      ""name"": ""stg-afs-sg-col-st-02"",
+      ""group_specs"": {},
+      ""consistent_snapshot_support"": null
+    },
+    {
+      ""id"": ""95dde38f-6de6-4118-a947-7696c9992aa7"",
+      ""name"": ""stg-afs-sg-prem-st-01"",
+      ""group_specs"": {},
+      ""consistent_snapshot_support"": null
+    },
+    {
+      ""id"": ""ed190ba5-2ee0-4aa6-8781-9683766e93f4"",
+      ""name"": ""stg-afs-sg-std-01"",
+      ""group_specs"": {
+        ""consistent_snapshot_support"": ""host""
+      },
+      ""consistent_snapshot_support"": true
+    },
+    {
+      ""id"": ""5ddf3002-e067-4401-bc19-3ca6a0244433"",
+      ""name"": ""stg-afs-sg-std-02"",
+      ""group_specs"": {},
+      ""consistent_snapshot_support"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group types fetched successfully""
+  },
+  ""error"": null
+}"
+Share,GET,/shares/groups/share_group_types/{share_group_type_id}/share_types,List Share Types for Group Type,share_group_type_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""b4ce9359-1cc2-4c69-971b-e0290508b487"",
+      ""name"": ""stg-afs-prem-01"",
+      ""visibility"": ""Private"",
+      ""network_handling_enabled"": null
+    },
+    {
+      ""id"": ""69b39700-1223-4a2d-a5a9-3a60c6b605e7"",
+      ""name"": ""stg-afs-std-01"",
+      ""visibility"": ""Private"",
+      ""network_handling_enabled"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share types for share group type fetched successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/group_snapshots/share_group_snapshots,Create Group Snapshot from Share,"{
+  ""name"": ""string"",
+  ""description"": ""string"",
+  ""share_group_id"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-grp-snap"",
+  ""description"": """",
+  ""share_group_id"": ""2abdf412-e0e1-49b0-afa0-05564ea9d079""
+}","{
+  ""data"": {
+    ""id"": ""65ec143a-c668-4523-b1d8-a3126caeef1d"",
+    ""name"": ""aswini-grp-snap"",
+    ""description"": ""-"",
+    ""status"": ""creating"",
+    ""created_at"": ""December 27, 2025, 06:47 a.m."",
+    ""share_group_id"": ""2abdf412-e0e1-49b0-afa0-05564ea9d079""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group snapshot created successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/groups/share_groups/{share_group_id},Update Group,"share_group_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string""
+}
+
+Example:
+{
+  ""name"": ""ash-test-share-grp"",
+  ""description"": """"
+}","{
+  ""data"": {
+    ""id"": ""2abdf412-e0e1-49b0-afa0-05564ea9d079"",
+    ""name"": ""ash-test-share-grp"",
+    ""description"": ""-"",
+    ""status"": ""available"",
+    ""availability_zone"": ""nova"",
+    ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+    ""share_network_name"": null,
+    ""source_share_group_snapshot_id"": null,
+    ""created_at"": ""December 27, 2025, 06:35 a.m."",
+    ""consistent_snapshot_support"": null
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group updated successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/groups/share_groups/{share_group_id},Delete Share Group,share_group_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""2abdf412-e0e1-49b0-afa0-05564ea9d079"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group deleted successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/share_groups/delete,Delete Multiple Share Groups,"
+{
+  ""ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""ids"": [
+    ""64db75d1-a7f0-4b8f-a4a4-1d871a090dea"",""75f97f5a-7858-40aa-a4c4-0302cb7f70b4""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""64db75d1-a7f0-4b8f-a4a4-1d871a090dea"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""75f97f5a-7858-40aa-a4c4-0302cb7f70b4"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""All share groups deleted successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/group_snapshots/share_group_snapshots/create_share_group,"Create Share Group From
+Share Group Snapshot","
+
+{
+  ""name"": ""string"",
+  ""description"": ""string"",
+  ""share_group_snapshot_id"": ""string""
+}
+
+Example:
+{
+  ""name"": ""ash-grp-from-sg-snap"",
+  ""description"": ""created from share group snapshot"",
+  ""share_group_snapshot_id"": ""3ad83640-c839-435c-9fd2-989ec8ae4bcb""
+}","{
+  ""data"": {
+    ""id"": ""45f3dff5-d331-48b4-b5e2-162a121a2839"",
+    ""name"": ""ash-grp-from-sg-snap"",
+    ""description"": ""created from share group snapshot"",
+    ""status"": ""creating"",
+    ""availability_zone"": ""nova"",
+    ""share_network_id"": ""9d7968fa-e11c-4946-b3df-8fdff3477771"",
+    ""share_network_name"": null,
+    ""source_share_group_snapshot_id"": ""3ad83640-c839-435c-9fd2-989ec8ae4bcb"",
+    ""created_at"": ""December 27, 2025, 07:31 a.m.""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group created successfully from snapshot""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/group_snapshots/share_group_snapshots/{snapshot_id},Update Group Snapshot,"snapshot_id(mandatory)
+
+{
+  ""name"": ""string"",
+  ""description"": ""string""
+}
+
+Example:
+{
+  ""name"": ""aswini-snap-grp"",
+  ""description"": """"
+}","{
+  ""data"": {
+    ""id"": ""3ad83640-c839-435c-9fd2-989ec8ae4bcb"",
+    ""name"": ""aswini-snap-grp"",
+    ""description"": ""-"",
+    ""status"": ""available"",
+    ""created_at"": ""December 27, 2025, 07:18 a.m."",
+    ""share_group_id"": ""8c0d38ee-827a-4a44-a9b6-187e7b9e1c21"",
+    ""share_group_name"": null
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group snapshot updated successfully""
+  },
+  ""error"": null
+}"
+Share,DELETE,/shares/group_snapshots/share_group_snapshots/{snapshot_id},Delete Group Snapshot,snapshot_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""3ad83640-c839-435c-9fd2-989ec8ae4bcb"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Share group snapshot deleted successfully""
+  },
+  ""error"": null
+}"
+Share,POST,/shares/share_group_snapshots/delete,Delete Multiple Group Snapshots,"{
+  ""ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""ids"": [
+    ""d408b1a3-31fc-485c-8f25-c24a290ad11f"",""1a9c5493-8375-459d-849a-ec788afa1f04""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""d408b1a3-31fc-485c-8f25-c24a290ad11f"",
+      ""status"": ""deleted"",
+      ""error"": null
+    },
+    {
+      ""id"": ""1a9c5493-8375-459d-849a-ec788afa1f04"",
+      ""status"": ""deleted"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""All share group snapshots deleted successfully""
+  },
+  ""error"": null
+}"

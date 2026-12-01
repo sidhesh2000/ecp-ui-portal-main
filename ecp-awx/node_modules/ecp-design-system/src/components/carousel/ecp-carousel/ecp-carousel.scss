@@ -1,0 +1,356 @@
+.ecp-carousel {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+
+  // Default styling with arrows outside
+  &.arrows-outside {
+    padding: 0 70px; // Add padding to ensure arrows are always visible
+
+    @media (max-width: 1400px) {
+      padding: 0 60px;
+    }
+
+    @media (max-width: 1200px) {
+      padding: 0 50px;
+    }
+
+    @media (max-width: 900px) {
+      padding: 0 40px;
+    }
+
+    @media (max-width: 768px) {
+      padding: 0 20px;
+    }
+  }
+
+  // Alternative styling with arrows inside
+  &.arrows-inside {
+    .ecp-carousel-container .ecp-carousel-arrow {
+      &.ecp-carousel-arrow-prev {
+        left: 10px;
+
+        @media (max-width: 768px) {
+          left: 5px;
+        }
+      }
+
+      &.ecp-carousel-arrow-next {
+        right: 10px;
+
+        @media (max-width: 768px) {
+          right: 5px;
+        }
+      }
+    }
+  }
+
+  .ecp-carousel-container {
+    position: relative;
+    width: 100%;
+    height: 150px;
+
+    .ecp-carousel-items {
+      display: flex;
+      width: 100%;
+
+      .ecp-carousel-item {
+        border-radius: 12px;
+        transition: all 0.3s ease-in-out;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+
+        &:hover:not(.disabled) {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        &.disabled {
+          cursor: default;
+          opacity: 0.6;
+
+          &:hover {
+            transform: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+          }
+        }
+
+        &.skeleton {
+          .MuiSkeleton-root {
+            animation: pulse 1.5s ease-in-out infinite;
+          }
+        }
+
+        .MuiCardMedia-root {
+          transition: transform 0.3s ease-in-out;
+        }
+
+        &:hover:not(.disabled) .MuiCardMedia-root {
+          transform: scale(1.05);
+        }
+
+        .MuiCardContent-root {
+          padding: 16px;
+
+          .MuiTypography-h6 {
+            font-weight: 600;
+            margin-bottom: 8px;
+            line-height: 1.3;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
+          .MuiTypography-subtitle2 {
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #666;
+          }
+
+          .MuiTypography-body2 {
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
+          .MuiTypography-button {
+            font-weight: 600;
+            cursor: pointer;
+            transition: color 0.2s ease-in-out;
+
+            &:hover {
+              color: #1565c0;
+            }
+          }
+
+          &:last-child {
+            padding-bottom: 0;
+          }
+        }
+      }
+    }
+
+    .ecp-carousel-arrow {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease-in-out;
+      z-index: 10;
+
+      &:hover:not(:disabled) {
+        background-color: #f5f5f5;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        transform: translateY(-50%) scale(1.1);
+      }
+
+      &:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+      }
+
+      .MuiSvgIcon-root {
+        font-size: 24px;
+        color: #333;
+      }
+
+      &.ecp-carousel-arrow-prev {
+        left: -60px;
+
+        @media (max-width: 1400px) {
+          left: -50px;
+        }
+
+        @media (max-width: 1200px) {
+          left: -40px;
+        }
+
+        @media (max-width: 900px) {
+          left: -30px;
+        }
+
+        @media (max-width: 768px) {
+          left: -10px;
+        }
+      }
+
+      &.ecp-carousel-arrow-next {
+        right: -60px;
+
+        @media (max-width: 1400px) {
+          right: -50px;
+        }
+
+        @media (max-width: 1200px) {
+          right: -40px;
+        }
+
+        @media (max-width: 900px) {
+          right: -30px;
+        }
+
+        @media (max-width: 768px) {
+          right: -10px;
+        }
+      }
+    }
+  }
+
+  .ecp-carousel-dots {
+    margin-top: 16px;
+    text-align: center;
+
+    .MuiIconButton-root {
+      padding: 4px;
+      margin: 0 4px;
+
+      .MuiSvgIcon-root {
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+
+        &:hover {
+          transform: scale(1.2);
+        }
+      }
+    }
+  }
+
+  // Responsive adjustments
+  @media (max-width: 768px) {
+    .ecp-carousel-container {
+      .ecp-carousel-arrow {
+        width: 36px;
+        height: 36px;
+
+        .MuiSvgIcon-root {
+          font-size: 20px;
+        }
+      }
+
+      .ecp-carousel-items .ecp-carousel-item {
+        .MuiCardContent-root {
+          padding: 12px;
+
+          .MuiTypography-h6 {
+            font-size: 1.1rem;
+          }
+
+          .MuiTypography-body2 {
+            font-size: 0.875rem;
+          }
+        }
+      }
+    }
+
+    .ecp-carousel-dots {
+      margin-top: 12px;
+
+      .MuiIconButton-root {
+        padding: 2px;
+        margin: 0 2px;
+
+        .MuiSvgIcon-root {
+          font-size: 10px;
+        }
+      }
+    }
+  }
+
+  // Animation for smooth transitions
+  .ecp-carousel-items {
+    &.fade-transition {
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    &.slide-transition {
+      transition: transform 0.3s ease-in-out;
+    }
+  }
+
+  // Loading skeleton animations
+  @keyframes pulse {
+    0% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.5;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  // Custom scrollbar for overflow content
+  .ecp-carousel-item .MuiCardContent-root {
+    &::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: #f8f9fa;
+      border-radius: 2px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: #dee2e6;
+      border-radius: 2px;
+
+      &:hover {
+        background-color: #adb5bd;
+      }
+    }
+  }
+
+  // Accessibility improvements
+  .ecp-carousel-arrow:focus-visible {
+    outline: 2px solid #1976d2;
+    outline-offset: 2px;
+  }
+
+  .ecp-carousel-dots .MuiIconButton-root:focus-visible {
+    outline: 2px solid #1976d2;
+    outline-offset: 2px;
+    border-radius: 50%;
+  }
+
+  // High contrast mode support
+  @media (prefers-contrast: high) {
+    .ecp-carousel-item {
+      border: 2px solid #000;
+    }
+
+    .ecp-carousel-arrow {
+      border: 2px solid #000;
+      background-color: #fff;
+
+      .MuiSvgIcon-root {
+        color: #000;
+      }
+    }
+  }
+
+  // Reduced motion support
+  @media (prefers-reduced-motion: reduce) {
+
+    .ecp-carousel-item,
+    .ecp-carousel-arrow,
+    .ecp-carousel-items,
+    .MuiCardMedia-root {
+      transition: none;
+    }
+
+    .ecp-carousel-item:hover {
+      transform: none;
+    }
+  }
+}

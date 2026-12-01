@@ -1,0 +1,62 @@
+.add-group-assignment{
+    & .MuiDialog-paper {
+      max-width: 900px;
+      width: 100%;
+      height: 600px;
+      max-height: 80vh;
+      overflow: hidden,
+    }
+
+    & .MuiDialogContent-root {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column,
+    }
+
+    & .MuiDialogActions-root {
+      padding: 12px 20px;
+    }
+    .assignment-body {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 24px;
+    }
+    .group-title{
+        font-weight: 500;
+        font-size: 20px;
+    }
+    .user-table {
+        max-height: 400px;
+        overflow-y: auto;
+        overflow-x: hidden
+    }
+    .add-group-buttons-wrap {
+        display: flex;
+        gap: 8px;
+        justify-content: end;
+        padding: 0 16px 16px;
+    
+    .group-close-btn {
+        background-color: white;
+      color: #003560;
+      font-weight: 500;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+    }
+    .group-add-users {
+        background-color: #0081a7;
+      color: #f5f5f5;
+      font-weight: 500;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      &:disabled, 
+        &.Mui-disabled {
+            background-color: #bdbdbd;
+            color: #ffffff;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+    }
+}
+}

@@ -1,0 +1,72 @@
+.manage-interface-container{
+    & .MuiPaper-root {
+    width: 444px;
+    max-width: 90vw;
+    border-radius: 8px;
+    padding-bottom: 4px;
+    .MuiDialogContent-root {
+      padding-bottom: 0;
+    }
+  }
+
+  .manage-interface-body-wrap{
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+
+    .text-type {
+    font-size: 14px;
+  }
+    .parent-tab-wrap{
+      border-bottom: 2px solid #e0e0e0;
+
+      & .MuiTabs-indicator{
+        background-color: #0081a7;
+      }
+
+      .tab-text{
+        &.Mui-selected{
+          color:#0081a7
+        }
+      }
+    }
+    .tab-context-wrap{
+        display: flex;
+        flex-direction: column;
+
+        .network-field-wrap{
+            display: flex;
+        flex-direction: column;
+        gap: 32px;
+        }
+    }
+  }
+
+  .button-wrap {
+    display: flex;
+    gap: 8px;
+    justify-content: end;
+    padding: 0 16px 16px;
+    .cancel-btn {
+      background-color: white;
+      color: #003560;
+      font-weight: 500;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+    }
+    .attach-interface-btn {
+      background-color: #0081a7;
+      color: #f5f5f5;
+      font-weight: 500;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      &:disabled,
+        &.Mui-disabled {
+          background-color: #bdbdbd; // greyed-out color
+          color: #ffffff;
+          cursor: not-allowed;
+          opacity: 0.7;
+        }
+    }
+  }
+}

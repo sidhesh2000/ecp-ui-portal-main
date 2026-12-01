@@ -1,0 +1,170 @@
+Module,Method,Endpoint,Description,Parameters,Response
+Identity,POST,/identity/change-password,Change Password,"{
+  ""current_password"": ""string"",
+  ""new_password"": ""string"",
+  ""confirm_password"": ""string""
+}","{
+  ""data"": {
+    ""changed"": true,
+    ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Password updated successfully""
+  },
+  ""error"": null
+}"
+Identity,GET,/identity/api-access,API Access,,"{
+  ""data"": {
+    ""region"": ""TCSPreprod"",
+    ""total"": 25,
+    ""endpoints"": [
+      {
+        ""service"": ""aodh"",
+        ""type"": ""alarming"",
+        ""endpoint"": ""https://aodh.tcsecp.com:8042""
+      },
+      {
+        ""service"": ""barbican"",
+        ""type"": ""key-manager"",
+        ""endpoint"": ""https://barbican.tcsecp.com:9311""
+      },
+      {
+        ""service"": ""cinderv2"",
+        ""type"": ""volumev2"",
+        ""endpoint"": ""https://cinder.tcsecp.com:8776/v2/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""cinderv3"",
+        ""type"": ""volumev3"",
+        ""endpoint"": ""https://cinder.tcsecp.com:8776/v3/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""designate"",
+        ""type"": ""dns"",
+        ""endpoint"": ""https://designate.tcsecp.com:9001""
+      },
+      {
+        ""service"": ""dmapi"",
+        ""type"": ""datamover"",
+        ""endpoint"": ""http://172.31.248.79:8784/v2""
+      },
+      {
+        ""service"": ""glance"",
+        ""type"": ""image"",
+        ""endpoint"": ""https://glance.tcsecp.com:9292""
+      },
+      {
+        ""service"": ""gnocchi"",
+        ""type"": ""metric"",
+        ""endpoint"": ""https://gnocchi.tcsecp.com:8041""
+      },
+      {
+        ""service"": ""heat"",
+        ""type"": ""orchestration"",
+        ""endpoint"": ""https://heat.tcsecp.com:8004/v1/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""heat-cfn"",
+        ""type"": ""cloudformation"",
+        ""endpoint"": ""https://heat.tcsecp.com:8000/v1""
+      },
+      {
+        ""service"": ""image-stream"",
+        ""type"": ""product-streams"",
+        ""endpoint"": ""https://radosgw2.tcsecp.com:443/swift/v1/AUTH_2815f61d907a424d86503e5e94f2d27b/simplestreams/data""
+      },
+      {
+        ""service"": ""ironic"",
+        ""type"": ""baremetal"",
+        ""endpoint"": ""https://ironic.tcsecp.com:6385""
+      },
+      {
+        ""service"": ""keystone"",
+        ""type"": ""identity"",
+        ""endpoint"": ""https://keystone.tcsecp.com:5000/v3""
+      },
+      {
+        ""service"": ""magnum"",
+        ""type"": ""container-infra"",
+        ""endpoint"": ""https://magnum.tcsecp.com:9511/v1""
+      },
+      {
+        ""service"": ""manila"",
+        ""type"": ""share"",
+        ""endpoint"": ""https://manila.tcsecp.com:8786/v1/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""manilav2"",
+        ""type"": ""sharev2"",
+        ""endpoint"": ""https://manila.tcsecp.com:8786/v2/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""masakari"",
+        ""type"": ""instance-ha"",
+        ""endpoint"": ""https://masakari.tcsecp.com:15868/v1/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""neutron"",
+        ""type"": ""network"",
+        ""endpoint"": ""https://neutron.tcsecp.com:9696""
+      },
+      {
+        ""service"": ""nova"",
+        ""type"": ""compute"",
+        ""endpoint"": ""https://nova.tcsecp.com:8774/v2.1""
+      },
+      {
+        ""service"": ""octavia"",
+        ""type"": ""load-balancer"",
+        ""endpoint"": ""https://octavia.tcsecp.com:9876""
+      },
+      {
+        ""service"": ""placement"",
+        ""type"": ""placement"",
+        ""endpoint"": ""https://placement.tcsecp.com:8778""
+      },
+      {
+        ""service"": ""s3"",
+        ""type"": ""s3"",
+        ""endpoint"": ""https://radosgw2.tcsecp.com:443/""
+      },
+      {
+        ""service"": ""swift"",
+        ""type"": ""object-store"",
+        ""endpoint"": ""https://radosgw2.tcsecp.com:443/swift/v1/AUTH_3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""trove"",
+        ""type"": ""database"",
+        ""endpoint"": ""https://trove.tcsecp.com:8779/v1.0/3ea98598593745f58de5fc60755bcdf2""
+      },
+      {
+        ""service"": ""workloadmgr"",
+        ""type"": ""workloads"",
+        ""endpoint"": ""http://172.31.248.89:8780/v1/3ea98598593745f58de5fc60755bcdf2""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""API access endpoints fetched successfully""
+  },
+  ""error"": null
+}"
+Identity,GET,/identity/rc-file,Download RC File,,Download file
+Identity,GET,/identity/credentials,Get Identity Credentials,,"{
+  ""data"": {
+    ""user_name"": ""1404562"",
+    ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9"",
+    ""project_name"": ""development"",
+    ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+    ""auth_url"": ""https://keystone.tcsecp.com:5000/v3""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Identity credentials fetched successfully""
+  },
+  ""error"": null
+}"
+Identity,GET,/identity/clouds-yaml,Download Cloud Yaml,,Download file

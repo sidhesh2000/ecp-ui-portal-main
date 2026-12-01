@@ -1,0 +1,206 @@
+@import '@fontsource/poppins/index.css';
+
+
+/* User icon on header right side */
+.user-icon-white {
+    color: #fff !important;
+}
+
+/* Submenu flex container for right-aligned star icon */
+.submenu-flex {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.submenu-icon {
+    margin-right: 8px;
+}
+
+// .submenu-label {
+//     /* Option label styling if needed */
+// }
+
+.submenu-star {
+    color: #FFD700;
+    margin-left: auto;
+}
+
+.header-container {
+    background: #003560;
+    height: 80px;
+    z-index: 99;
+    position: fixed;
+    display: flex;
+    padding: 12px 32px 12px 24px;
+    align-items: center;
+    gap: 80px;
+    flex-shrink: 0;
+
+    ul {
+        li {
+            .menu-style {
+                display: flex;
+                flex-direction: column;
+                color: #fff;
+                gap: 0;
+                text-align: center;
+                font-family: "Poppins", sans-serif;
+                font-size: 10px;
+
+                .icon-size {
+                    width: 24px;
+                    height: 24px;
+                    flex-shrink: 0;
+                    text-align: center;
+                }
+
+            }
+        }
+
+        .no-border {
+            border: none;
+            outline: none;
+            box-shadow: none;
+        }
+
+        .select-box {
+            margin-right: 24px;
+
+            /* Add gap between project select and search box */
+            .css-ytlejw-MuiFormControl-root {
+                background: none;
+                border: 0;
+                border-bottom: 1px solid #ffff;
+                outline: 0;
+                border-radius: 0;
+                width: 170px;
+                color: #fff;
+                top: -6px;
+
+                &:hover {
+                    background-color: transparent;
+                }
+
+                select,
+                .MuiSelect-select,
+                .MuiOutlinedInput-notchedOutline {
+                    border: none !important;
+                    outline: none !important;
+                    box-shadow: none !important;
+                }
+
+                .css-19qnlrw-MuiFormLabel-root-MuiInputLabel-root,
+                .css-18jp67o-MuiNativeSelect-root-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input,
+                .css-113d811-MuiFormLabel-root-MuiInputLabel-root,
+                .css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input,
+                .css-19qnlrw-MuiFormLabel-root-MuiInputLabel-root {
+                    color: #fff;
+                }
+
+                .css-19qnlrw-MuiFormLabel-root-MuiInputLabel-root {
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .css-69n1rc-JoyListItemButton-root:not(.Mui-selected, [aria-selected="true"]):hover,
+    .css-69n1rc-JoyListItemButton-root:not(.Mui-selected, [aria-selected="true"]):active {
+        background-color: transparent !important;
+        color: #fff !important;
+    }
+
+    .app-logo {
+        width: 57px;
+        height: 56px;
+        flex-shrink: 0;
+    }
+
+
+    .search-box {
+        background-color: #fff;
+        border-radius: 5px;
+        margin-right: 24px;
+        /* Add gap between search and user icon */
+
+        .MuiInputBase-root,
+        .MuiOutlinedInput-root,
+        .MuiOutlinedInput-notchedOutline {
+            border: none !important;
+            outline: none !important;
+            box-shadow: none !important;
+            color: #8C8C8C !important;
+
+            height: 50px;
+        }
+
+        input {
+            color: #8C8C8C !important;
+
+        }
+
+        label,
+        .MuiInputLabel-root {
+            color: #8C8C8C !important;
+        }
+    }
+
+
+    .app-logo {
+        width: 57px;
+        height: 56px;
+        flex-shrink: 0;
+        aspect-ratio: 57/56;
+    }
+
+    .header-icons {
+        display: flex;
+        width: 71px;
+        height: 24px;
+        align-items: center;
+        flex-direction: column;
+        flex-shrink: 0;
+    }
+
+    .icon-label {
+        width: 71px;
+        text-align: center;
+        white-space: pre-line;
+        line-height: 1.1;
+    }
+
+
+
+
+}
+
+.region-label {
+    color: #505050 !important;
+
+    /* OVERLINE */
+    font-family: Poppins;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.15px;
+    text-transform: uppercase;
+}
+
+.css-xencr8-MuiButtonBase-root-MuiButton-root {
+    text-transform: none !important;
+}
+
+.menu-flex.active {
+  color: #8FD3EF !important;
+}
+.menu-flex.active svg {
+  color: #8FD3EF !important;
+}
+.menu-flex.active img {
+  filter: brightness(0) saturate(100%) invert(78%) sepia(20%) saturate(900%) hue-rotate(160deg);
+}
+.menu-flex:hover {
+  color: #8FD3EF !important;
+}

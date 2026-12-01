@@ -1,0 +1,43 @@
+{
+  "name": "ecp-analytics-ui",
+  "version": "1.0.9",
+  "description": "React UI for ECP Pulse dashboards",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "deploy": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "analytics",
+    "ecp",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@emotion/react": "^11.12.0",
+    "@emotion/styled": "^11.12.0",
+    "@mui/icons-material": "^5.14.11",
+    "@mui/material": "^5.14.11",
+    "@types/react": "^19.2.9",
+    "@types/react-dom": "^19.2.3",
+    "axios": "^1.5.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.12.0",
+    "recharts": "^3.7.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "@vitejs/plugin-react": "^5.1.2",
+    "terser": "^5.46.0",
+    "vite": "^7.3.1",
+    "vite-plugin-compression": "^0.5.1"
+  }
+}

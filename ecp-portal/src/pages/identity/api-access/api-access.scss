@@ -1,0 +1,55 @@
+.action-btn {
+  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: unset;
+  white-space: nowrap;
+}
+
+
+.btn-content {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+
+.btn-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+
+.btn-kebab {
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+}
+
+.menu-item-icon {
+  color: #9B9B9D;
+  font-size: 18px;
+}
+
+.menu-item-text {
+  font-size: 14px;
+  color: #111827;
+}
+
+.copy-icon {
+  color: #9B9B9D;
+  cursor: pointer;
+  //text-align: right;
+  float: right;
+}

@@ -1,0 +1,40 @@
+.session-timeout-modal-container{
+    & .MuiPaper-root {
+    width: 240px;
+    border-radius: 8px;
+    background-color: #003560;
+    color: white;
+    font-family: Poppins;
+    .MuiDialogContent-root {
+      padding-bottom: 0;
+    }
+
+    & .MuiDialogActions-root{
+      justify-content: center;
+    }
+  }
+
+  .session-timeout-modal-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .session-timeout-modal-title{
+      font-size: 14px;
+    }
+    .timer-size{
+      font-size: 48px;
+      margin: 8px 0;
+    }
+    .helper-conitue-text{
+      font-size: 14px;
+    }
+
+  }
+ .ok-btn{
+  background-color: #069B53;
+  color: white;
+ }
+
+}

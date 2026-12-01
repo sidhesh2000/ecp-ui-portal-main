@@ -1,0 +1,38 @@
+ .revert-share-container {
+     .button-wrap {
+         display: flex;
+         gap: 8px;
+         justify-content: flex-end;
+         padding: 16px 0 0 0;
+
+         .cancel-btn {
+             border-color: #003560;
+             color: #003560;
+         }
+
+         .save-btn {
+             background-color: #0081A7;
+             color: white;
+
+             &:hover {
+                 background-color: #006B91;
+             }
+
+
+             &.disabled {
+                 background-color: #cccccc;
+                 color: #FFFFFF;
+                 cursor: not-allowed;
+
+                 &:hover {
+                     background-color: #cccccc;
+                 }
+             }
+         }
+     }
+
+     .revert-margin {
+         margin-top: 10px !important;
+         margin-bottom: 16px !important;
+     }
+ }

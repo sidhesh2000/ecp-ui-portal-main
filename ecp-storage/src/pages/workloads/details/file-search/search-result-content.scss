@@ -1,0 +1,28 @@
+.content-container{
+    padding-top: 16px;
+    .field-value{
+        color: #8C8C8C;
+        .field-label{
+            color: black;
+        }
+    }
+    .btn-container{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: flex-start;
+        gap: 16px;
+        .view-snapshot-btn{
+            width: 170px;
+            font-weight: 500;
+            border: 1px solid #00356080;
+            color: #003560;
+        }
+        .mount-snapshot-btn{
+            width: 170px;
+            font-weight: 500;
+            background: #0081A7;
+            color: #FFFFFF;
+        }
+    }
+}

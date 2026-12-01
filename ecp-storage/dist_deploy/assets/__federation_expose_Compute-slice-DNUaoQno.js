@@ -1,0 +1,1 @@
+import{a as e}from"./redux-toolkit.modern-B0-dh1K5.js";const t=e({name:"storageCounter",initialState:{value:0},reducers:{increment:e=>{e.value+=1},decrement:e=>{e.value-=1},incrementByAmount:(e,t)=>{e.value+=t.payload}}}),{increment:n,decrement:r,incrementByAmount:a}=t.actions,o=t.reducer;export{t as counterSlice,r as decrement,o as default,n as increment,a as incrementByAmount};

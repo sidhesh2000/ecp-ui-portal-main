@@ -1,0 +1,15 @@
+Mock vs Swagger Comparison Report
+=================================
+
+Mocked APIs: 227
+Swagger endpoints: 228
+Matches: 227
+Swagger-only (missing in mock): 1
+Mock-only (not present in swagger): 0
+
+--- Swagger-only endpoints (missing in mock) ---
+GET /cinder/volumes/{volume_id}/attachable-servers
+
+Recommendations:
+- Add swagger-only endpoints to mocked-apis-list.csv if they should be mocked.
+- Remove or document mock-only endpoints if they are internal.

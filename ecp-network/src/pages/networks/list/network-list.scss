@@ -1,0 +1,118 @@
+.pageTitle {
+    color: var(--text-primary, rgba(0, 0, 0, 0.87));
+    font-family: Poppins;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: capitalize;
+    margin-left: 2vw;
+}
+
+
+.breadcrumb {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.5%;
+    text-transform: capitalize;
+    margin-left: 2.2vw !important;
+    margin-top: 1vw;
+}
+
+.btn-Launch {
+    background-color: #0081A7 !important;
+    font-family: Poppins;
+    letter-spacing: 0.46px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-size: 0.76rem !important;
+}
+
+.LaunchInstance {
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1vw;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.dashboard-Instances {
+    width: 6.4vw;
+    height: 5vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.Total-value {
+    width: 4vw;
+    height: 7vh;
+    font-weight: 600;
+    font-size: 2.7vw;
+    line-height: 100%;
+    letter-spacing: 0.25% !important;
+    display: flex;
+    justify-content: right !important;
+}
+
+.dashboard-Total {
+    width: 7vw;
+    height: 3.8vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.Active-value {
+    width: 4vw;
+    height: 5vh;
+    font-weight: 600;
+    font-size: 2.7vw;
+    line-height: 100%;
+    letter-spacing: 0.25% !important;
+}
+
+.dashboard-Running {
+    width: 6.5vw;
+    height: 1.9vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.Shutoff-value {
+    width: 4vw;
+    height: 5vh;
+    font-weight: 600;
+    font-size: 2.7vw;
+    line-height: 100%;
+    letter-spacing: 0.25% !important;
+}
+
+.dashboard-Blocked {
+    width: 6.5vw;
+    height: 1.9vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.Error-value {
+    width: 4vw;
+    height: 7vh;
+    font-weight: 600;
+    font-size: 2.7vw;
+    line-height: 100%;
+    letter-spacing: 0.25% !important;
+}
+
+.dashboard-Failed {
+    width: 6.5vw;
+    height: 1.9vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+}
+
+.ecp-tbl-search {
+    position: relative;
+    left: 2.2vw;
+}

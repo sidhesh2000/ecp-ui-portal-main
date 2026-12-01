@@ -1,0 +1,59 @@
+.confirm-action-modal-container {
+    max-width: 600px;
+    width: 100%;
+    margin: auto;
+
+    .MuiDialog-root {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .MuiDialog-paper {
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .MuiDialogTitle-root {
+        padding: 16px 24px 8px;
+        font-weight: 600;
+        font-size: 18px;
+        color: #1a1a1a;
+    }
+}
+
+.confirm-action-modal-text-wrap {
+    .MuiTypography-root {
+        color: #666666;
+        line-height: 1.5;
+        margin-bottom: 8px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.confirm-action-modal-cancelbtn {
+    min-width: 100px;
+    border-color: #003560 !important;
+    color: #003560 !important;
+    background-color: transparent !important;
+
+    &:hover {
+        border-color: #002744 !important;
+        color: #002744 !important;
+        background-color: transparent !important;
+    }
+}
+
+.confirm-action-modal-confirmbtn {
+    min-width: 100px;
+    background-color: #D81C35;
+    color: #FFFFFF;
+
+    &:hover {
+        background-color: #B71C1C;
+    }
+}

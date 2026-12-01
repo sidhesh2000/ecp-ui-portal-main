@@ -1,0 +1,496 @@
+Action,Required Fields,Optional Fields,Example,Response,Summary
+create_snapshot,server_id(mandatory),,"{
+  ""action"": ""create_snapshot"",
+  ""snapshot_name"": ""aswini-test""
+}","{
+  ""data"": [
+    {
+      ""action"": ""create_snapshot"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Snapshot for Instance created.""
+  },
+  ""error"": null
+}",Create Snapshot
+associate_floating_ip,server_id(mandatory),"port_id (opt), fixed_ip (opt)","Example:
+
+{
+  ""action"": ""associate_floating_ip"",
+  ""floating_ip_id"": ""172.10.10.5""
+}","{
+  ""data"": [
+    {
+      ""action"": ""associate_floating_ip"",
+      ""ok"": true,
+      ""instance_id"": ""2e43b488-eaf2-4641-a1b3-11b60e6a8211""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP associated.""
+  },
+  ""error"": null
+}",Associate a floating IP to a port/fixed IP
+disassociate_floating_ip,server_id(mandatory),,"Example:
+
+{
+  ""action"": ""disassociate_floating_ip"",
+  ""floating_ip_id"": ""172.10.10.5""
+}","{
+  ""data"": [
+    {
+      ""action"": ""disassociate_floating_ip"",
+      ""ok"": true,
+      ""instance_id"": ""2e43b488-eaf2-4641-a1b3-11b60e6a8211""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP disassociated.""
+  },
+  ""error"": null
+}",Disassociate a floating IP
+attach_interface,port_id OR net_id,fixed_ip (opt),"{
+  ""action"": ""attach_interface"",
+  ""net_id"": ""864269cb-7aaa-4b3d-9f2c-ce1dc3567609""
+}","{
+  ""data"": [
+    {
+      ""action"": ""attach_interface"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Interface attached.""
+  },
+  ""error"": null
+}",Attach a port or new NIC from network
+detach_interface,port_id,,"{
+  ""action"": ""detach_interface"",
+  ""port_id"": ""4f05a0e5-c41e-4655-b81e-35679211677e""
+}","{
+  ""data"": [
+    {
+      ""action"": ""detach_interface"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Interface detached.""
+  },
+  ""error"": null
+}",Detach a port/NIC
+edit_instance,None,"name (opt), description (opt)","{
+  ""action"": ""edit_instance"",
+  ""name"": ""aswini-test"",
+   ""description"": """"
+}","{
+  ""data"": [
+    {
+      ""action"": ""edit_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance attributes updated.""
+  },
+  ""error"": null
+}",Update name/description
+attach_volume,volume_id,,"{
+  ""action"": ""attach_volume"",
+  ""volume_id"": ""42bd90c5-1daf-49cd-ad42-d1d93dc3a535""
+}","{
+  ""data"": [
+    {
+      ""action"": ""attach_volume"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume attached.""
+  },
+  ""error"": null
+}",Attach a Cinder volume
+detach_volume,volume_id,,"{
+  ""action"": ""detach_volume"",
+  ""volume_id"": ""42bd90c5-1daf-49cd-ad42-d1d93dc3a535""
+}","{
+  ""data"": [
+    {
+      ""action"": ""detach_volume"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Volume detached.""
+  },
+  ""error"": null
+}",Detach a Cinder volume
+update_metadata,,,"{
+  ""action"": ""update_metadata"",
+  ""meta_add"":    {""env"":""dev""},
+  ""meta_update"": {""owner"":""aswini""},
+  ""meta_remove"": [""auto_restart""]
+}","{
+  ""data"": [
+    {
+      ""action"": ""update_metadata"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0"",
+      ""final_metadata"": {
+        ""project"": ""alpha-demo"",
+        ""env"": ""dev"",
+        ""hw_disk_partition"": ""automatic"",
+        ""__create_batch_id"": ""batch-afc86a87-c3c7-4943-92ee-0e1c4d3be069"",
+        ""owner"": ""aswini""
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Metadata Updated Successfully""
+  },
+  ""error"": null
+}",Upsert/overwrite metadata
+edit_security_groups,"port_id, security_group_ids[]",—,"{
+  ""action"": ""edit_security_groups"",
+  ""port_id"": ""e28a24e2-3923-483a-ae81-ad3d4c67779c"",
+  ""security_group_add_ids"": [],
+  ""security_group_remove_ids"": [""bcd1f8f5-c357-4925-9f1b-3b2618ad15d6""]
+}","{
+  ""data"": [
+    {
+      ""action"": ""edit_security_groups"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0"",
+      ""port_id"": ""e28a24e2-3923-483a-ae81-ad3d4c67779c"",
+      ""final_security_group_ids"": [
+        ""8a5c9d0a-f178-4f9c-ba40-bbcdc9c9babb""
+      ]
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Port security groups updated.""
+  },
+  ""error"": null
+}",Replace security groups on a port
+edit_port_security_groups,,,"{
+  ""action"": ""edit_port_security_groups""
+}","{
+  ""data"": [
+    {
+      ""port_id"": ""790b3ab2-def7-477e-acc2-397b56cd3300"",
+      ""name"": ""790b3ab2-def7-477e-acc2-397b56cd3300"",
+      ""network"": ""test-net-sample"",
+      ""fixed_ips"": ""10.21.22.4"",
+      ""mac_address"": ""02:79:0b:3a:b2:de"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""port_id"": ""c4583d79-ba27-42cf-95c1-a86a48d4ad3f"",
+      ""name"": ""c4583d79-ba27-42cf-95c1-a86a48d4ad3f"",
+      ""network"": ""Netapp-TCSECP-Net"",
+      ""fixed_ips"": ""172.16.32.85"",
+      ""mac_address"": ""02:c4:58:3d:79:ba"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Interface Detail Fetched Successfully""
+  },
+  ""error"": null
+}",Edit Port Security Groups
+console,,,"{
+  ""action"": ""console""
+}","{
+  ""data"": [
+    {
+      ""instance_id"": ""d29aed0f-35a9-40f1-af2c-6fc5e910bf74"",
+      ""type"": ""novnc"",
+      ""protocol"": ""vnc"",
+      ""url"": ""https://nova.tcsecp.com:6080/vnc_auto.html?path=%3Ftoken%3D71ef3868-ae6b-4ecc-9f94-e47a22b54d1b""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Console Fetched Successfully""
+  },
+  ""error"": null
+}",Console
+view_log,,,"{
+  ""action"": ""view_log""
+}","{
+  ""data"": [
+    {
+      ""instance_id"": ""d29aed0f-35a9-40f1-af2c-6fc5e910bf74"",
+      ""length"": ""35"",
+      ""output"": {
+        ""output"": ""[  155.760883] cloud-init[853]: E: Failed to fetch http://zone1.clouds.archive.ubuntu.com/ubuntu/pool/main/n/nginx/nginx-common_1.18.0-6ubuntu14.4_all.deb  Cannot initiate the connection to zone1.clouds.archive.ubuntu.com:80 (2620:2d:4000:1::93). - connect (101: Network is unreachable) Cannot initiate the connection to .....""
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Console Log Fetched Successfully""
+  },
+  ""error"": null
+}",View Log
+pause_instance,,,"{
+  ""action"": ""pause_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""pause_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance paused.""
+  },
+  ""error"": null
+}",Pause instance
+rescue_instance,"image_id, adminPass",,"{
+  ""action"": ""rescue_instance"",
+  ""image_id"": ""367cac7b-b313-4716-91cc-7a340190b1ed"",
+  ""adminPass"": ""Admin#1234""
+}","{
+  ""data"": [],
+  ""status"": {
+    ""code"": 400,
+    ""message"": ""Request failed""
+  },
+  ""error"": {
+    ""type"": ""HTTPException"",
+    ""details"": ""Requested rescue image '367cac7b-b313-4716-91cc-7a340190b1ed' is not supported""
+  }
+}",
+suspend_instance,,,"{
+  ""action"": ""suspend_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""suspend_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance suspended.""
+  },
+  ""error"": null
+}",Suspend instance
+resume_instance,,,"{
+  ""action"": ""resume_instance""
+}","Pause to Resume: 
+
+{
+  ""data"": [
+    {
+      ""action"": ""unpause_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance unpaused.""
+  },
+  ""error"": null
+}
+
+Suspend to Resume:
+
+{
+  ""data"": [
+    {
+      ""action"": ""resume_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance resumed.""
+  },
+  ""error"": null
+}",Resume instance
+shelve_instance,,,"{
+  ""action"": ""shelve_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""shelve_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance shelved.""
+  },
+  ""error"": null
+}",Shelve instance
+unshelve_instance,,,"{
+  ""action"": ""unshelve_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""unshelve_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance unshelved.""
+  },
+  ""error"": null
+}",Shelve instance
+resize_instance,flavor_id,,"{
+  ""action"": ""resize_instance"",
+  ""flavor_id"": ""4fe3c8a8-1ba0-4159-8111-511096493fa9""
+}","{
+  ""data"": [
+    {
+      ""action"": ""resize_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Resize started.""
+  },
+  ""error"": null
+}",Initiate resize to new flavor
+confirm_resize,,,"{
+  ""action"": ""confirm_resize""
+}","{
+  ""data"": [
+    {
+      ""action"": ""confirm_resize"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Resize completed.""
+  },
+  ""error"": null
+}",Confirm resize
+lock_instance,,,"{
+  ""action"": ""lock_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""lock_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance locked.""
+  },
+  ""error"": null
+}",Lock instance
+unlock_instance,,,"{
+  ""action"": ""unlock_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""unlock_instance"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance unlocked.""
+  },
+  ""error"": null
+}",Unlock instance
+soft_reboot,,,"{
+  ""action"": ""soft_reboot""
+}","{
+  ""data"": [
+    {
+      ""action"": ""soft_reboot"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Soft reboot started.""
+  },
+  ""error"": null
+}",Soft reboot
+hard_reboot,,,"{
+  ""action"": ""hard_reboot""
+}","{
+  ""data"": [
+    {
+      ""action"": ""hard_reboot"",
+      ""ok"": true,
+      ""instance_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Hard reboot started.""
+  },
+  ""error"": null
+}",Hard reboot
+rebuild_instance,"image_id, disk_config",,"{
+  ""action"": ""rebuild_instance"",
+  ""image_id"": ""367cac7b-b313-4716-91cc-7a340190b1ed,  ""disk_config"": ""AUTO""
+}","{
+  ""data"": [],
+  ""status"": {
+    ""code"": 400,
+    ""message"": ""Request failed""
+  },
+  ""error"": {
+    ""type"": ""HTTPException"",
+    ""details"": ""This instance is volume-backed. Rebuild with a different image is not supported.""
+  }
+}",Rebuild Instance
+delete_instance,,,"{
+  ""action"": ""delete_instance""
+}","{
+  ""data"": [
+    {
+      ""action"": ""delete_instance"",
+      ""ok"": true,
+      ""instance_id"": ""6da0c59f-7e31-41d6-8396-36648283b398""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance deleted.""
+  },
+  ""error"": null
+}",Delete Instance

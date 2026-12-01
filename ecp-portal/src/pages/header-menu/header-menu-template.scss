@@ -1,0 +1,118 @@
+.admin-menu-dialog {
+  .MuiDialog-paper {
+    height: 60vh;
+    max-height: 700px;
+    min-height: 550px;
+    width: 90vw;
+    max-width: 1400px;
+    top: 50px;
+  }
+
+  .MuiDialogTitle-root {
+    display: none !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .MuiDialogContent-root {
+    padding: 0 !important;
+    overflow: hidden;
+    height: 100%;
+  }
+
+  .MuiDialogActions-root {
+    display: none !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .MuiTabs-indicator {
+    display: none;
+  }
+}
+
+// Main tab hover effects
+.admin-menu-tab {
+  &:hover {
+    background-color: #f5f5f5 !important;
+  }
+}
+
+// Sub tab hover effects
+.admin-menu-sub-tab {
+  &:hover {
+    background-color: #f0f0f0 !important;
+  }
+}
+
+// Card hover effects
+.admin-menu-card {
+  position: relative;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-2px) !important;
+    border-color: #1976d2 !important;
+  }
+
+  // Star button styling
+  .star-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px;
+    cursor: pointer;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+    z-index: 10;
+
+    &:hover {
+      background-color: rgba(25, 118, 210, 0.08);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+}
+
+// Scrollbar styling
+.admin-menu-dialog {
+  div::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  div::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  div::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+
+    &:hover {
+      background: #555;
+    }
+  }
+}
+
+.menu-div {
+  padding: 12px;
+  margin-top: 21px;
+  height: auto;
+  opacity: 1;
+  line-height:
+    100%;
+  letter-spacing:
+    0.25%;
+  flex-shrink: 0;
+
+  .menu-header {
+    font-size: 48px;
+    font-weight: 400;
+    color: #000000;
+  }
+}

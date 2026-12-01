@@ -1,0 +1,9 @@
+.resource-type-name {
+    font-size:14px !important;
+    color:rgb(0, 118, 206);
+    cursor: pointer ;
+     &:hover {
+        text-decoration: underline;
+
+}
+}

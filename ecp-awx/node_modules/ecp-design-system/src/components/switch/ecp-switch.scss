@@ -1,0 +1,24 @@
+.ecp-switch {
+    &.MuiSwitch-root {
+        .MuiSwitch-switchBase {
+            color: #ffffff;
+            ;
+
+            &:hover {
+                background-color: #0081A733 !important;
+            }
+
+            &.Mui-checked {
+                color: #0081A7;
+
+                &:hover {
+                    background-color: #0081A733 !important;
+                }
+
+                +.MuiSwitch-track {
+                    background-color: #0081A7;
+                }
+            }
+        }
+    }
+}

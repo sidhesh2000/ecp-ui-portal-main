@@ -1,0 +1,23 @@
+.textFiled_helperTxt {
+    .MuiFormHelperText-root{
+        color: #0B6FE2 !important;
+        
+    }
+}
+
+.dataText-tab {
+    .MuiButtonBase-root{
+  justify-content: flex-start !important;
+  align-items: flex-start;
+    }
+}
+
+.cancel-dialog{
+
+        .cancel-dailog-actions{
+        display:flex;
+        gap:8px;
+        margin:0px 8px 8px 0px;
+
+        }
+}

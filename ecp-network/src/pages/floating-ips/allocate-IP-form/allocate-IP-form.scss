@@ -1,0 +1,61 @@
+.fip-associateip-main-container {
+  padding: 8px;
+  .fip-firstRow-btn-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 32px;
+    .allocate-floatingIP-associate-btn {
+      background-color: #0081a7;
+      color: #f5f5f5;
+      width: 11.875rem; 
+      height:2.625rem;
+
+      &:disabled,
+      &.Mui-disabled {
+        background-color: #bdbdbd; // greyed-out color
+        color: #ffffff;
+        cursor: not-allowed;
+        opacity: 0.7;
+      }
+    }
+    .allocateFloatingIPCancelBtn {
+      color: #003560;
+      border-color: rgba(0, 53, 96, 0.5);
+      width: 11.875rem; 
+      height:2.625rem;
+    }
+  }
+  .fip-secondRow-container {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+
+    .fip-scndRow-left-wrap {
+      flex: 1 1 420px; // grow, shrink, basis
+      min-width: 320;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      .ECP-Select .MuiInputBase-root {
+        width: 100% !important;
+      }
+    }
+    .fip-scndRow-right-wrap {
+      flex: 1 1 420px; // grow, shrink, basis
+      min-width: 340;
+      .ip-graphBar-wrap {
+        background-color: #fafafa;
+        padding: 12px 20px 0px 25px;
+        .fip-graph-title {
+          font-size: 14px;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
+
+.fip-scndRow-left-wrap .ECP-Select .MuiInputBase-root {
+  width: 100%;
+}

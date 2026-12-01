@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ECP Analytics — User Guide</title>
+    <style>
+      :root{--bg:#0f1724;--card:#071026;--muted:#94a3b8;--accent:#7c3aed;--glass:rgba(255,255,255,0.03)}
+      body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:linear-gradient(180deg,#f8fafc,#eef2ff);color:#081126}
+      header{padding:40px 48px 24px}
+      .hero{max-width:1100px;margin:0 auto;display:flex;gap:24px;align-items:center}
+      .hero .title{flex:1}
+      h1{font-size:28px;margin:0 0 8px}
+      p.lead{margin:0;color:var(--muted)}
+      .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px auto;max-width:1100px}
+      .card{background:var(--card);color:#e6eef8;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,15,30,0.06)}
+      .card h3{margin:0 0 8px;font-size:16px}
+      .content{max-width:1100px;margin:0 auto;padding:0 24px 48px}
+      .actions{display:flex;gap:12px;margin-top:12px}
+      a.btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;text-decoration:none}
+      .section{background:white;border-radius:12px;padding:20px;margin-bottom:16px;box-shadow:0 6px 18px rgba(12,15,30,0.05)}
+      code{background:#eef2ff;padding:2px 6px;border-radius:6px}
+      pre{background:#0b1220;color:#e6eef8;padding:12px;border-radius:8px;overflow:auto}
+      footer{max-width:1100px;margin:18px auto;padding:12px 24px;color:var(--muted)}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="hero">
+        <div class="title">
+          <h1>ECP Analytics — User Guide</h1>
+          <p class="lead">Guide to using the Analytics Portal: features, walkthroughs, and links to detailed API documentation.</p>
+          <div class="actions">
+            <a class="btn" href="/user-guide-api.html" target="_blank" rel="noopener noreferrer">Open API Reference</a>
+            <a class="btn" href="/changelog" target="_blank" rel="noopener noreferrer">Changelog</a>
+          </div>
+        </div>
+        <div style="width:280px">
+          <div style="background:var(--glass);padding:12px;border-radius:10px;text-align:center;color:var(--muted)">
+            <strong>Version</strong>
+            <div style="margin-top:6px">1.0.0</div>
+            <div style="font-size:12px;margin-top:8px;color:var(--muted)">Updated: Jan 2026</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="cards">
+        <div class="card">
+          <h3>Dashboard Summary</h3>
+          <p class="lead">Quick metrics: total events, page views, clicks, logins, unique IPs and sessions. Use timeframe selector to change ranges.</p>
+        </div>
+        <div class="card">
+          <h3>Timeline Charts</h3>
+          <p class="lead">Visualize trends and spikes across time. Select a date to inspect hourly data.</p>
+        </div>
+        <div class="card">
+          <h3>Events Explorer</h3>
+          <p class="lead">Filter, sort, and paginate raw events. Click a row for details and metadata.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>How to Use the Portal</h2>
+        <ol>
+          <li>Open the Dashboard to view high-level metrics and top pages.</li>
+          <li>Use Timeline to inspect a day; change the date to see specific ranges.</li>
+          <li>Open Events Explorer for advanced filtering; use server-side pagination for large datasets.</li>
+          <li>Export CSV from Daily Stats or use the download buttons where available.</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>Admin & Data Management</h2>
+        <p>Admin actions such as clearing analytics data are available via the UI and require authentication. The UI will prompt for confirmation; actual credentials are managed outside this guide.</p>
+      </div>
+
+      <div class="section">
+        <h2>Further Reading</h2>
+        <p>For machine-readable API details and examples, open the full API Reference.</p>
+        <p><a href="/user-guide-api.html" target="_blank" rel="noopener noreferrer">Open API Reference</a></p>
+      </div>
+
+      <footer>
+        <p>Need help? See the API Reference or contact the platform team.</p>
+      </footer>
+    </div>
+
+    <script>
+      // Render generated timestamp safely
+      document.addEventListener('DOMContentLoaded', () => {
+        const f = document.createElement('footer')
+        f.style.marginTop = '18px'
+        f.style.color = '#64748b'
+        f.style.fontSize = '0.9rem'
+        f.innerHTML = `<p>Generated: ${new Date().toLocaleString()}</p>`
+        document.body.appendChild(f)
+      })
+    </script>
+  </body>
+</html>

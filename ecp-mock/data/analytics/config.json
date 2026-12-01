@@ -1,0 +1,23 @@
+{
+  "trackingSettings": {
+    "enableTracking": true,
+    "trackPageViews": true,
+    "trackClicks": false,
+    "trackInteractions": true,
+    "trackLogins": true,
+    "eventFlushInterval": 30000,
+    "maxEventBufferSize": 10
+  },
+  "dataSettings": {
+    "maxEvents": 5000,
+    "maxSessionEvents": 5000,
+    "autoCleanup": true,
+    "retentionDays": 30,
+    "saveLocalHostEvent": false,
+    "rotationThresholdMB": 10
+  },
+  "displaySettings": {
+    "autoRefresh": true,
+    "refreshInterval": 60000
+  }
+}

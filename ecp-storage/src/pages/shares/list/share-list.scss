@@ -1,0 +1,117 @@
+
+/* Container for the metadata cell */
+.meta-cell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  overflow: visible; /* allow tooltip to overflow outside cell */
+}
+
+/* Base chip style */
+.chip {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #0B6FE2;
+  color: #fff;
+  border-radius: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+/* 3-dot compact pill */
+.chip-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;          /* tune 20–22px if needed */
+  min-width: 22px;
+  padding: 0 8px;
+  background: #0B6FE2;
+  color: #fff;
+  border-radius: 16px;
+  font-size: 12px;
+  line-height: 1;
+  cursor: default;
+}
+
+.chip-ellipsis .dots {
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 1px;
+  transform: translateY(-0.5px);
+}
+
+/* Anchor for tooltip */
+.chip-wrapper {
+  position: relative;
+  display: inline-block;
+  pointer-events: auto;
+}
+
+/* Tooltip bubble (hidden by default, centered under the wrapper) */
+.chip-tooltip {
+  position: absolute;
+  top: 36px;                 /* little lower so the arrow is clearly visible */
+  left: 50%;                 /* center horizontally relative to the 3-dot chip */
+  transform: translateX(-50%);
+
+  /* Hidden by default; show on hover via opacity/visibility */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease, visibility 120ms ease;
+
+  background: #D9D9D9;       /* requested background */
+  border: 1px solid #C8C8C8; /* subtle border */
+  border-radius: 4px;        /* smaller radius to match screenshot */
+  padding: 10px 10px;
+  box-shadow: none;          /* remove shadow */
+  z-index: 1300;
+
+  display: flex;
+  flex-wrap: wrap;           /* allow multiple chips per row */
+  gap: 6px;
+
+  /* Width hints to help layout (optional; adjust as needed) */
+  min-width: 218px;
+  max-width: 500px;
+}
+
+/* Show tooltip only on hover */
+.chip-wrapper:hover .chip-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Tooltip caret: centered under tooltip (no white tip) */
+.chip-tooltip-caret {
+  position: absolute;
+  top: -7px;
+  left: 50%;                 /* center horizontally within the tooltip */
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+}
+
+/* Border triangle (behind) */
+.chip-tooltip-caret::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 7px solid #C8C8C8; /* border color */
+}
+
+/* Fill triangle (front) */
+.chip-tooltip-caret::after {
+  content: "";
+  position: absolute;
+  top: 1px;                  /* reveals border rim above */
+  left: 1px;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 6px solid #D9D9D9; /* fill matches tooltip bg */
+}

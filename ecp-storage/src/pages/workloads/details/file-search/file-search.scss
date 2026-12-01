@@ -1,0 +1,95 @@
+.container-file-search {
+  padding: 1rem;
+
+  .container-file-path {
+    align-items: center;
+  }
+  .icon-grid-tootip {
+    display: flex;
+    align-self: stretch;
+    padding-bottom: 17px;
+    .icon-tooltip-wrap {
+      display: flex;
+      align-items: center;
+      .info-icon {
+        font-size: 20px;
+        display: block;
+        color: #9B9B9D;
+      }
+    }
+  }
+  .filter-snapshot-text {
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-family: "Poppins";
+  }
+
+  .latest-snapshots-end-date {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    .applyBtn {
+      width: 101px;
+      border-color: #00356080;
+      color: #003560;
+    }
+    .selectFiled_helperTxt {
+      .MuiFormHelperText-root {
+        color: #0B6FE2;
+      }
+    }
+    /* Match height with ECPSelect (small size) */
+    .snapshot-number-field {
+      .MuiOutlinedInput-root {
+        height: 40px;
+      }
+
+      .MuiOutlinedInput-input {
+        padding: 8px 14px;
+      }
+    }
+  }
+  .snapshot-number-field {
+    .MuiOutlinedInput-root {
+      height: 40px;
+    }
+
+    .MuiOutlinedInput-input {
+      padding: 8px 14px;
+    }
+  }
+  .button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 24px;
+    .reset-btn {
+      width: 218px;
+      font-weight: 500px;
+      font-size: 15px;
+      border-color: #00356080;
+      color: #003560;
+    }
+    .search-btn {
+      width: 218px;
+      background-color: #0081a7;
+      color: #ffff;
+      &:disabled,
+      &.Mui-disabled {
+        background-color: #bdbdbd !important; // greyed-out color
+        color: #ffffff !important;
+        cursor: not-allowed;
+        opacity: 0.7;
+      }
+    }
+  }
+  .date-range-layout {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    .applyBtn {
+      width: 101px;
+      border-color: #00356080;
+      color: #003560;
+    }
+  }
+}

@@ -1,0 +1,132 @@
+* {
+  font-family: "poppins" !important;
+}
+
+.newlogin {
+  background: linear-gradient(180deg, #0081a7 0%, #004b78 100%);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .loginTopVector {
+    max-width: 68.5vw;
+    max-height: 22.8vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 50%;
+  }
+
+  .loginBottomVector {
+    max-width: 68.5vw;
+    max-height: 22.8vh;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    opacity: 25%;
+  }
+
+  .footer {
+    color: #f5f7fa;
+    height: 20px;
+    position: absolute;
+    left: 2vw;
+    bottom: 2vh;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    p {
+      margin: 0;
+    }
+
+    .footer-separator {
+      color: #f5f7fa;
+      font-weight: normal;
+      margin: 0;
+    }
+
+    .footerLinks {
+      color: #f5f7fa;
+      text-decoration: underline;
+      margin: 0;
+    }
+  }
+
+  .loginContentBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65vw;
+    height: 62vh;
+    padding: 2.5vh 2.5vh 2.5vh 4vh;
+    position: absolute;
+    background-color: white;
+    z-index: 99;
+    gap: 6%;
+
+    .EnterpriseLogo {
+      width: 7vw;
+      aspect-ratio: 1;
+      height: auto;
+      top: 0;
+      left: 0;
+      margin-left: -2%;
+    }
+
+    #welcometext {
+      width: 8.26vw;
+      height: 3.46vh;
+      margin-bottom: 1vh;
+      margin-top: 0;
+      font-size: clamp(17px, 1.67vw, 16px);
+    }
+  }
+}
+
+.btn-primary {
+  background-color: #003560 !important;
+}
+
+.btn-primary:hover {
+  background-color: #004b78 !important;
+}
+
+#FormContent {
+  display: flex;
+  align-items: center;
+
+  #FormSpace {
+    display: flex;
+  }
+}
+
+.ContextArea {
+  width: 46%;
+  height: 95%;
+  position: relative;
+  top: -3.3%;
+}
+
+.sidevector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45%;
+  height: 90%;
+  object-fit: contain;
+  aspect-ratio: 479/469;
+}
+
+.sidevector img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.login-formfields {
+  width: 100%;
+}

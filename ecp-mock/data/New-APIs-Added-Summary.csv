@@ -1,0 +1,59 @@
+S.No,Module,Category,Method,Endpoint,Description
+1,Storage,Volume Management,POST,/cinder/create_volume,Create Volume
+2,Storage,Volume Management,POST,/cinder/volumes/:volume_id/edit,Edit Volume
+3,Storage,Volume Management,POST,/cinder/volumes/:volume_id/extend,Extend Volume
+4,Storage,Volume Management,POST,/cinder/volumes/:volume_id/metadata,Update Metadata
+5,Storage,Volume Management,DELETE,/cinder/volumes/:volume_id,Delete Volume
+6,Storage,Volume Management,POST,/cinder/volumes/actions/bulk_delete,Delete Multiple Volume
+7,Storage,Volume Actions,POST,/cinder/volumes/:volume_id/actions/create_snapshot,Create Snapshot
+8,Storage,Volume Actions,POST,/cinder/volumes/:volume_id/actions/retype,Retype Volume
+9,Storage,Volume Actions,POST,/cinder/volumes/:volume_id/actions/upload_image,Upload Volume to Image
+10,Storage,Volume Attachments,GET,/cinder/volumes/:volume_id/attachments,Get Attachments
+11,Storage,Volume Attachments,POST,/cinder/volumes/:volume_id/attachments,Attach Volume
+12,Storage,Volume Attachments,DELETE,/cinder/volumes/:volume_id/attachments,Detach Volume
+13,Storage,Snapshot Management,POST,/cinder/volume_snapshots/:snapshot_id/edit,Edit Snapshot
+14,Storage,Snapshot Management,POST,/cinder/volume_snapshots/:snapshot_id/metadata,Update Snapshot Metadata
+15,Storage,Snapshot Management,DELETE,/cinder/volume_snapshots/:snapshot_id,Delete Snapshot
+16,Storage,Snapshot Management,POST,/cinder/volume_snapshots/delete_snapshots,Delete Multiple Snapshot
+17,Storage,Storage Utilities,GET,/cinder/disk-formats,List Disk Formats
+18,Storage,Storage Utilities,GET,/cinder/volume_summary,Volume Summary
+19,Storage,Storage Utilities,GET,/cinder/snapshot_summary,Snapshot Summary
+20,Storage,Storage Utilities,POST,/cinder/containers/:container/objects:delete,Delete Multiple Objects
+21,Share,Share Management,POST,/shares,Create Share
+22,Share,Share Management,POST,/shares/:share_id,Edit Share
+23,Share,Share Management,POST,/shares/:share_id/extend,Extend Share
+24,Share,Share Management,POST,/shares/shares/:share_id/metadata,Edit Share Metadata
+25,Share,Share Management,DELETE,/shares/:share_id,Delete Share
+26,Share,Share Management,POST,/shares/shares/delete,Delete Multiple Share
+27,Share,Share Configuration,GET,/shares/shares/share_types,List Share Types
+28,Share,Share Configuration,GET,/shares/shares/protocols,Get Share Protocols Choices
+29,Share,Share Configuration,GET,/shares/shares/availability_zones,List Availability Zone
+30,Share,Share Access Rules,GET,/shares/rules/choices,Get Share Rule Choices
+31,Share,Share Access Rules,POST,/shares/:share_id/rules,Add Rule
+32,Share,Share Access Rules,DELETE,/shares/:share_id/rules/:rule_id,Delete Share Rule
+33,Share,Share Access Rules,POST,/shares/:share_id/rules/delete,Delete Multiple Rules
+34,Share,Share Networks,POST,/shares/networks/share_networks,Create Share Network
+35,Share,Share Networks,POST,/shares/networks/share_networks/:share_network_id,Update Share Network
+36,Share,Share Networks,DELETE,/shares/networks/share_networks/:share_network_id,Delete Share Network
+37,Share,Share Networks,POST,/shares/networks/share_networks/delete,Delete Multiple Share Network
+38,Share,Share Groups,GET,/shares/groups/share_group_types,List Share Group Types
+39,Share,Share Groups,GET,/shares/groups/share_group_types/:share_group_type_id/share_types,List Share Types for Group Type
+40,Share,Share Groups,POST,/shares/groups/share_groups,Create Share Group
+41,Share,Share Groups,POST,/shares/groups/share_groups/:share_group_id,Update Group
+42,Share,Share Groups,DELETE,/shares/groups/share_groups/:share_group_id,Delete Share Group
+43,Share,Share Groups,POST,/shares/share_groups/delete,Delete Multiple Share Groups
+44,Share,Share Snapshots,POST,/shares/:share_id/snapshots,Create Share Snapshot From Share
+45,Share,Share Snapshots,POST,/shares/snapshots/:snapshot_id/edit,Edit Share Snapshot
+46,Share,Share Snapshots,POST,/shares/snapshots/share_snapshots/create_share,Create Share From Snapshot
+47,Share,Share Snapshots,DELETE,/shares/snapshots/:snapshot_id,Delete Share Snapshot
+48,Share,Share Snapshots,POST,/shares/snapshots/share_snapshots/delete,Delete Multiple Share Snapshots
+49,Share,Share Group Snapshots,POST,/shares/group_snapshots/share_group_snapshots,Create Group Snapshot from Share
+50,Share,Share Group Snapshots,POST,/shares/group_snapshots/share_group_snapshots/create_share_group,Create Share Group From Share Group Snapshot
+51,Share,Share Group Snapshots,POST,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Update Group Snapshot
+52,Share,Share Group Snapshots,DELETE,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Delete Group Snapshot
+53,Share,Share Group Snapshots,POST,/shares/share_group_snapshots/delete,Delete Multiple Group Snapshots
+54,Share,Security Services,GET,/shares/security/security_services/types,Get Security Service Types
+55,Share,Security Services,POST,/shares/security/security_services,Create Security Service
+56,Share,Security Services,POST,/shares/security/:security_service_id/edit,Edit Security Service
+57,Share,Security Services,DELETE,/shares/security/:security_service_id,Delete Security Service
+58,Share,Security Services,POST,/shares/security/security_services/delete,Delete Multiple Security Services

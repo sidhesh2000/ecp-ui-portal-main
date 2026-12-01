@@ -1,0 +1,37 @@
+
+.create-user-container{
+    padding: 24px;
+    .top-text{
+        color: #8C8C8C;
+        font-weight: 400;
+        font-size: 14px;
+    }
+    .right-section-expiration-date{
+        margin-bottom: 14px;
+    }
+    .button-container-wrap {
+    display: flex;
+    gap: 16px;
+    justify-content: flex-end;
+    .create-btn {
+      width: 146.65px;
+      background-color: #0081a7;
+      font-size: 15px;
+      font-weight: 500;
+      &:disabled,
+      &.Mui-disabled {
+        background-color: #bdbdbd !important;
+        color: #ffffff !important;
+        cursor: not-allowed;
+        opacity: 0.7;
+      }
+    }
+    .cancel-btn {
+      width: 151.81px;
+      font-weight: 500;
+      color: #003560;
+      border-color: #00356080;
+    }
+  }
+
+}

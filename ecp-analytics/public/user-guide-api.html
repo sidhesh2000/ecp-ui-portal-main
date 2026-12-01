@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ECP Analytics — API Reference</title>
+    <style>
+      body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:#f6f9fc;color:#0b1220}
+      .wrap{max-width:1000px;margin:28px auto;padding:20px}
+      h1{margin:0 0 8px}
+      .muted{color:#64748b}
+      pre{background:#0b1220;color:#e6eef8;padding:12px;border-radius:8px;overflow:auto}
+      .endpoint{background:white;border-radius:10px;padding:16px;margin-top:12px;box-shadow:0 6px 18px rgba(12,15,30,0.06)}
+      code{background:#eef2ff;padding:2px 6px;border-radius:6px}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>ECP Analytics — API Reference</h1>
+      <p class="muted">Detailed API documentation for the mock analytics server. Use the configured server host for absolute URLs.</p>
+
+      <div class="endpoint">
+        <h2>GET /analytics/summary</h2>
+        <p>Returns aggregated summary data for the dashboard.</p>
+        <p>Response (200):</p>
+        <pre>{
+  "meta": { "title": "Events Data for ECP Portal", "timestamp": "2026-01-27T...Z", "source": "aggregates.json" },
+  "summary": { "total_events": 1234, "total_page_views": 1000, "total_clicks": 200, "total_logins": 34, "unique_ips": 120, "unique_sessions": 110 },
+  "mfe_page_statistics": { "mfe": { "portal": 123, "compute": 45, "all": 300 } },
+  "popular_pages": [ { "url": "/app/home", "views": 500, "mfe": "portal" } ]
+}</pre>
+      </div>
+
+      <div class="endpoint">
+        <h2>GET /analytics/charts/timeline?date=YYYY-MM-DD</h2>
+        <p>Timeline events for a given date. If omitted, defaults to current date.</p>
+        <p>Response (200):</p>
+        <pre>{ "eventsData": [ { "event_id": 1, "event_type": "page_view", "timestamp": 1670000000 }, ... ] }</pre>
+      </div>
+
+      <div class="endpoint">
+        <h2>POST /analytics/detailed/events</h2>
+        <p>Paginated, filtered, sorted events. Accepts JSON body:</p>
+        <pre>{
+  "page": 1,
+  "pageSize": 20,
+  "sortBy": "timestamp",
+  "sortOrder": "desc",
+  "id": "",
+  "mfe": "portal",
+  "type": "page_view",
+  "session_id": "",
+  "client_ip": "",
+  "datetime_from": "2026-01-01T00:00:00.000Z",
+  "datetime_to": "2026-01-31T23:59:59.999Z",
+  "combineInteractionEvents": true
+}</pre>
+        <p>Response (200):</p>
+        <pre>{ "metadata": { "page":1, "pageSize":20, "totalRecords":1234, "totalPages":62, "returnedCount":20 }, "events": [ /* events */ ] }</pre>
+      </div>
+
+      <div class="endpoint">
+        <h2>GET /analytics/daily-stats?days=7</h2>
+        <p>Returns daily aggregates for the last X days (default 7).</p>
+        <pre>{ "days":7, "daily_stats": { "2026-01-27": { "total_events": 100, "page_views":80, "interactions":15, "logins":5 } } }</pre>
+      </div>
+
+      <div class="endpoint">
+        <h2>GET /analytics/daily-stats/download?date=YYYY-MM-DD</h2>
+        <p>Returns CSV file of events for the requested date.</p>
+      </div>
+
+      <div class="endpoint">
+        <h2>GET/POST /analytics/config</h2>
+        <p>Manage analytics configuration via GET and POST.</p>
+      </div>
+
+      <div class="endpoint">
+        <h2>GET /analytics/storage</h2>
+        <p>Inspect storage usage of analytics files.</p>
+      </div>
+
+      <div class="endpoint">
+        <h2>DELETE /analytics/clear</h2>
+        <p>Admin action to clear analytics data. This action requires authentication; credentials are not included in this document.</p>
+      </div>
+
+      <footer style="margin-top:18px;color:#64748b">
+        <p>Generated: Jan 2026</p>
+      </footer>
+    </div>
+  </body>
+</html>

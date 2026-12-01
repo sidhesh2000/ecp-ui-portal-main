@@ -1,0 +1,50 @@
+/* Theme dropdown styles */
+.theme-dropdown { position: relative; display: inline-block; }
+.theme-select-btn {
+  background: var(--card-bg, #ffffff);
+  color: var(--text-color);
+  border: 1px solid var(--card-border, rgba(0,0,0,0.06));
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.theme-select-btn:hover { box-shadow: 0 6px 14px rgba(2,6,23,0.06); }
+
+.theme-menu {
+  position: absolute;
+  right: 0;
+  margin-top: 8px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--card-border, rgba(0,0,0,0.06));
+  border-radius: 8px;
+  box-shadow: 0 12px 36px rgba(2,6,23,0.08);
+  min-width: 180px;
+  z-index: 1400;
+  padding: 6px;
+  list-style: none;
+}
+.theme-item { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px; border-radius:6px; cursor:pointer; }
+.theme-item:hover { background: rgba(2,6,23,0.02); }
+.theme-item.selected { background: rgba(16,185,129,0.06); border: 1px solid rgba(16,185,129,0.12); }
+.theme-selected-mark { color: #10b981; font-weight:700; }
+.theme-name { font-weight:600; color: var(--text-color); }
+
+/* Modern color picker boxes used in header for custom theme colors */
+.header-actions input[type="color"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 36px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid rgba(2,6,23,0.06);
+  padding: 2px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+  transition: transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+}
+.header-actions input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.header-actions input[type="color"]::-webkit-color-swatch { border-radius: 6px; border: none; }
+.header-actions input[type="color"]:focus { outline: none; box-shadow: 0 12px 30px rgba(2,6,23,0.12); transform: translateY(-2px); }
+.header-actions input[type="color"]:hover { box-shadow: 0 10px 26px rgba(2,6,23,0.08); transform: translateY(-1px); }
+

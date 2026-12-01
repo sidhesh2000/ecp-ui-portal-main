@@ -1,0 +1,13 @@
+.header-container {
+    border-bottom: 1px solid #cbcbcb;
+
+    .menu-container {
+        display: inline-flex;
+        padding: 0;
+
+        .menu-item {
+            padding: 0 15px;
+            display: block;
+        }
+    }
+}

@@ -1,0 +1,8 @@
+.branding-logo-wrapper { display: inline-block; line-height: 0; }
+.branding-logo-wrapper svg { display: block; border-radius: 8px; }
+
+/* small responsive shrink */
+@media (max-width: 480px) {
+  .branding-logo-wrapper { width: 48px !important; height: 48px !important; }
+  .branding-title { font-size: 22px !important; }
+}

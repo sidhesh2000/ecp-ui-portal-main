@@ -1,0 +1,346 @@
+.container-list {
+  margin: 0 2.2vw;
+
+  .page-header {
+    margin-bottom: 30px;
+
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #666;
+      font-size: 14px;
+    }
+  }
+
+  .parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+    padding: 1rem 0;
+
+    .total-container-div {
+      background-color: #43AA8B;
+
+    }
+
+    .objects-div {
+      background-color: #3A86FF;
+
+    }
+
+    .bytes-div {
+      background-color: #8338EC;
+
+    }
+
+
+
+    .child {
+
+      min-height: 110px;
+      height: 10.7%;
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      line-height: 100%;
+      letter-spacing: 0.25%;
+
+      color: #F5F5F5;
+
+      .value-div {
+        min-height: 72px;
+        align-items: center;
+        display: flex;
+        font-size: 48px;
+        font-weight: 600;
+        line-height: 100%;
+
+
+      }
+
+      .text-div {
+        min-height: 24px;
+        align-items: center;
+        display: flex;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 100%;
+
+      }
+    }
+  }
+
+  .containers-dashboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+
+    .dashboard-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      .dashboard-label {
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 5px;
+      }
+
+      .dashboard-value {
+        font-size: 24px;
+        font-weight: bold;
+        color: #2196F3;
+      }
+    }
+
+    .refresh-btn {
+      background: #2196F3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+
+      &:hover {
+        background: #1976D2;
+      }
+
+      &:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .containers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+
+    .loading,
+    .no-containers {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px;
+      color: #666;
+      font-style: italic;
+    }
+
+    .container-card {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: #2196F3;
+        box-shadow: 0 2px 8px rgba(33, 150, 243, 0.2);
+        transform: translateY(-2px);
+      }
+
+      .container-icon {
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      .container-info {
+        .container-name {
+          font-size: 18px;
+          font-weight: 600;
+          color: #333;
+          margin-bottom: 10px;
+          text-align: center;
+        }
+
+        .container-details {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          margin-bottom: 10px;
+
+          span {
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+          }
+
+          .object-count {
+            color: #4CAF50;
+            font-weight: 500;
+          }
+
+          .size {
+            color: #FF9800;
+            font-weight: 500;
+          }
+        }
+
+        .public-indicator {
+          background: #E8F5E8;
+          color: #2E7D32;
+          padding: 4px 8px;
+          border-radius: 4px;
+          font-size: 12px;
+          text-align: center;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
+
+.accordion-details {
+ 
+display: flex;
+  align-items: flex-start; // ensures both fields align at top
+  gap: 12px;
+
+
+  /* Left field: 40% width as you already have */
+  .BucketNamefield {
+    width: 40%;
+    margin: 0;
+    .MuiInputBase-root {
+      height: 40px;        /* unify control height */
+      border-radius: 0.25rem;
+      width: 100% !important;
+    }
+    .MuiFormHelperText-root {
+      margin-left: 0;      /* keep helper text aligned to field edge */
+    }
+  }
+
+  /* Middle select: 34% width as you already have */
+  .BucketSelectfield {
+    width: 34% !important;
+    .MuiInputBase-root {
+      height: 40px;        /* unify control height */
+      width: 100% !important;
+    }
+  }
+
+  /* Right actions: auto-push to right and keep buttons side-by-side */
+  .actions-group {
+    margin-left: auto;     /* pushes group to the far right */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    /* If you want both buttons same height without inline sx: */
+    .MuiButton-root {
+      height: 40px; 
+      min-width: 96px;     /* keeps text readable and sizes consistent */
+    }
+  }
+}
+
+.accordion-title {
+  font-weight: 400 !important;
+  font-size: 1rem !important;
+  line-height: 100% !important;
+  letter-spacing: 0.5% !important;
+
+}
+
+
+.ECP-dialog {
+  padding: 3.603% 5.405%;
+
+  .MuiPaper-root {
+    margin: 0;
+
+    .MuiDialogTitle-root .MuiTypography-root {
+
+      font-size: 1.5rem;
+      font-weight: 500;
+      letter-spacing: 0.15;
+      line-height: 100%;
+    }
+
+    .MuiDialogContent-root {
+      padding: 0;
+    }
+
+    .MuiDialogActions-root {
+      padding: 1rem 1.5rem;
+    }
+  }
+
+
+}
+
+
+
+.Delete-dialog {
+
+  .MuiPaper-root {
+    margin: 0;
+
+    .MuiDialogTitle-root .MuiTypography-root {
+
+      font-size: 1.5rem;
+      font-weight: 500;
+      letter-spacing: 0.15;
+      line-height: 100%;
+    }
+
+    .MuiDialogContent-root {
+      padding: 0;
+    }
+
+    .MuiDialogActions-root {
+      padding: 1rem 1.5rem;
+    }
+  }
+
+}
+.butcket-filed-helper-text{
+  color: #0B6FE2;
+  font-size: 12px !important;
+}
+
+.createBtn {
+    background-color: #0081a7 !important;
+    color: #f5f5f5;
+    font-weight: 600;
+    // width: 8.875rem;
+    // height: 2.625rem;
+    //padding: 4px 32px !important;
+    // height: 40px;
+    // width: 142px;
+    &:disabled,
+    &.Mui-disabled {
+      background-color: #bdbdbd !important; // greyed-out color
+      color: #ffffff !important;
+      cursor: not-allowed;
+      opacity: 0.7;
+    }
+  }
+  .cancelBtn {
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #0081a7 !important;
+    border-color: #0081a7 !important;
+    //padding: 4px 32px !important;
+    // height: 40px;
+    // width: 142px;
+    // width: 8.875rem;
+    // height: 2.625rem;
+    
+  }
+
+  .DeletetextField{
+    width: 100% !important;
+  }

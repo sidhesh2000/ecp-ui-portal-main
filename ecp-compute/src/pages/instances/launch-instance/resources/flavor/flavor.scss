@@ -1,0 +1,20 @@
+.chart-container{
+    background: #efefef;
+    margin-top: 20px;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.launch-instance-resources-flavor-popup-wrap{
+    border-radius: 8px; 
+    .resource-flavor-btn-warning{
+        background-color: #DBB707;
+        color: #D81C35;
+        padding: 4px 8px;
+        border-radius: 4px;
+        cursor: not-allowed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+}

@@ -1,0 +1,6 @@
+# Exclude Docker and Jenkins files
+Dockerfile
+Jenkinsfile
+
+# Exclude helm folder
+helm/

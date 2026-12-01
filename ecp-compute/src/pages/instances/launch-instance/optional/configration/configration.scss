@@ -1,0 +1,60 @@
+.import-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .upload-box {
+      border-radius: 4px;
+      padding: 24px 16px;
+      width: 100%;
+      text-align: center;
+      color: #555;
+      cursor: pointer;
+      border: 1px dashed rgba(0, 0, 0, 0.12);
+      background-color: #fafafa;
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: #1976d2;
+        background-color: rgba(25, 118, 210, 0.04);
+      }
+
+      .upload-icon {
+        font-size: 32px;
+        color: #007c91;
+      }
+
+      .upload-text {
+        margin-top: 8px;
+      }
+
+      .upload-caption {
+        color: rgba(0, 0, 0, 0.6);
+      }
+
+      .file-input {
+        display: none;
+      }
+    }
+
+    .public_key {
+      flex: 1;
+
+      .MuiInputBase-root {
+        height: 200px;
+        // width: 644px;
+        align-items: stretch;
+
+        .MuiInputBase-input {
+          height: 100% !important;
+          overflow: auto !important;
+          resize: none;
+          line-height: 1.4;
+        }
+
+        textarea {
+          min-height: 180px;
+        }
+      }
+    }
+  }

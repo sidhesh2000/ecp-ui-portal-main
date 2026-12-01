@@ -1,0 +1,1 @@
+import{a as e}from"./redux-toolkit.modern-BGoYH7so.js";const t=e({name:"computeCounter",initialState:{value:0},reducers:{increment:e=>{e.value+=1},decrement:e=>{e.value-=1},incrementByAmount:(e,t)=>{e.value+=t.payload}}}),{increment:n,decrement:r,incrementByAmount:a}=t.actions,m=t.reducer;export{t as counterSlice,r as decrement,m as default,n as increment,a as incrementByAmount};

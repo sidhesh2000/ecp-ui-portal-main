@@ -1,0 +1,1493 @@
+Module,Method,Endpoint,Description,Parameters,Response,
+Compute,POST,/nova/servers,List Servers,"{
+  ""page"": 1,
+  ""per_page"": 25,
+  ""sort"": ""created:desc"",
+  ""instance_id"": ""string"",
+  ""instance_name"": ""string"",
+  ""image_id"": ""string"",
+  ""image_name"": ""string"",
+  ""ipv4"": ""string"",
+  ""flavor_id"": ""string"",
+  ""flavor_name"": ""string"",
+  ""keypair"": ""string"",
+  ""status"": ""string"",
+  ""az"": ""string"",
+  ""vcpus"": ""string""
+}","{
+  ""data"": [
+    {
+      ""instance_name"": ""web01"",
+      ""instance_id"": ""6b92e8a4-47c2-49a2-83d4-7ab1e103f8b6"",
+      ""image_name"": ""ubuntu-22.04"",
+      ""ip_address"": ""172.16.32.5"",
+      ""flavor"": ""g1t1.large"",
+      ""key_pair"": ""devkey"",
+      ""status"": ""ACTIVE"",
+      ""availability_zone"": ""nova"",
+      ""task"": ""None"",
+      ""power_state"": ""Running"",
+      ""age"": ""3 days""
+    },
+    {
+      ""instance_name"": ""db01"",
+      ""instance_id"": ""7ab1e103-f8b6-4a8c-90c2-18a93f8e77a1"",
+      ""image_name"": ""ubuntu-20.04"",
+      ""ip_address"": ""172.16.32.6"",
+      ""flavor"": ""g1t1.medium"",
+      ""key_pair"": ""devkey"",
+      ""status"": ""SHUTOFF"",
+      ""availability_zone"": ""nova"",
+      ""task"": ""None"",
+      ""power_state"": ""Shutoff"",
+      ""age"": ""1 week""
+    }
+  ],
+
+  ""meta"": {
+    ""page"": 1,
+    ""per_page"": 25,
+    ""total"": 2,
+    ""has_prev"": false,
+    ""has_next"": false,
+    ""sort"": ""created:desc"",
+    ""filters"": {
+      ""instance_id"": null,
+      ""instance_name"": null,
+      ""image_id"": null,
+      ""image_name"": null,
+      ""ipv4"": null,
+      ""flavor_id"": null,
+      ""flavor_name"": ""g1t1.large"",
+      ""keypair"": null,
+      ""status"": ""active,shutoff"",
+      ""az"": ""nova"",
+      ""vcpus"": null
+    },
+    ""page_sizes"": [25, 50, 100, ""All""],
+    ""cache"": {
+      ""last_updated"": ""2025-10-06T12:23:15.456789Z""
+    },
+    ""summary"": {
+      ""total_instances"": 2,
+      ""active"": 1,
+      ""shutoff"": 1,
+      ""error"": 0,
+      ""other"": 0
+    }
+  },
+
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instances Fetched Successfully""
+  },
+
+  ""error"": null
+}",
+Compute,GET,/nova/servers/{server_id},Server Detail,server_id (mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""web01"",
+      ""id"": ""6b92e8a4-47c2-49a2-83d4-7ab1e103f8b6"",
+      ""description"": ""Frontend web node"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""status"": ""Active"",
+      ""locked"": false,
+      ""availability_zone"": ""nova"",
+      ""created"": ""Oct. 6, 2025, 10:45 a.m."",
+      ""age"": ""3 days"",
+      ""specs"": {
+        ""flavor_name"": ""g1t1.large"",
+        ""flavor_id"": ""f2a7f1b1-0c3d-4e5a-9c21-2a4d8e7f9a11"",
+        ""disk"": """",
+        ""ram"": ""4096"",
+        ""vcpus"": ""2""
+      },
+      ""ip"": [
+        {
+          ""network_name"": ""private-net"",
+          ""ipv4"": ""172.16.32.5"",
+          ""ipv6"": """"
+        },
+        {
+          ""network_name"": ""public-net"",
+          ""ipv4"": ""10.20.1.5"",
+          ""ipv6"": """"
+        }
+      ],
+      ""security_groups"": [
+        {
+          ""name"": ""default"",
+          ""rules"": [
+            ""ALLOW IPv4 any from 0.0.0.0/0"",
+            ""ALLOW IPv4 22/tcp from 0.0.0.0/0"",
+            ""ALLOW IPv4 80/tcp from 0.0.0.0/0"",
+            ""ALLOW IPv4 443/tcp from 0.0.0.0/0""
+          ]
+        },
+        {
+          ""name"": ""db-access"",
+          ""rules"": [
+            ""ALLOW IPv4 5432/tcp from 172.16.0.0/16""
+          ]
+        }
+      ],
+      ""metadata"": {
+        ""key_name"": ""devkey"",
+        ""image_name"": ""ubuntu-22.04"",
+        ""image_id"": ""a29f4b3c-6d27-4c2a-9fb6-2f9e2a8c8c81"",
+        ""owner"": ""platform-team"",
+        ""purpose"": ""frontend"",
+        ""env"": ""dev""
+      },
+      ""volumes"": {
+        ""volumes"": [
+          ""web01-root on /dev/vda"",
+          ""logs-volume on /dev/vdb""
+        ]
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Detail Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,DELETE,/nova/servers/{server_id},Delete Server,server_id(mandatory),"{
+  ""data"": {
+    ""server_id"": ""987b5041-132f-4e4c-bed5-c671849a8099""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Delete requested""
+  }
+}",
+Compute,GET,/nova/servers/{server_id}/interfaces,List Server Interfaces,server_id (mandatory),"{
+  ""data"": [
+    {
+      ""port_id"": ""f9d3b89a-3b1c-42a1-b2c6-cc789a52ed2f"",
+      ""name"": ""port-web01-1"",
+      ""network"": ""private-net"",
+      ""fixed_ips"": ""172.16.32.5"",
+      ""mac_address"": ""fa:16:3e:42:a9:2b"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""port_id"": ""4ae27f20-01d7-4e7f-a908-cd12b11e52a8"",
+      ""name"": ""port-web01-2"",
+      ""network"": ""public-net"",
+      ""fixed_ips"": ""10.20.1.5"",
+      ""mac_address"": ""fa:16:3e:1a:4f:9c"",
+      ""status"": ""DOWN"",
+      ""admin_state"": ""DOWN""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Interface Detail Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/servers/{server_id}/console-log,Server Console Log,"server_id (mandatory), length (query, optional)","{
+  ""data"": [
+    {
+      ""instance_id"": ""6b92e8a4-47c2-49a2-83d4-7ab1e103f8b6"",
+      ""length"": 35,
+      ""output"": {
+        ""output"": ""[   17.996303] cloud-init[950]: Cloud-init v. 23.2.2-0ubuntu0~22.04.1 running 'modules:config' at Fri, 03 Oct 2025 10:24:21 +0000. Up 17.95 seconds.\n[[0;32m  OK  [0m] Finished [0;1;39mService for snap application lxd.activate[0m.\n[[0;32m  OK  [0m] Finished [0;1;39mApply the settings specified in cloud-config[0m.\n[[0;32m  OK  [0m] Reached target [0;1;39mMulti-User System[0m.\n[[0;32m  OK  [0m] Reached target [0;1;39mGraphical Interface[0m.\n         Starting [0;1;39mExecute cloud user/final scripts
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Console Log Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/servers/{server_id}/console,Server Console Novnc,server_id (mandatory),"{
+  ""data"": [
+    {
+      ""instance_id"": ""6b92e8a4-47c2-49a2-83d4-7ab1e103f8b6"",
+      ""type"": ""novnc"",
+      ""protocol"": ""vnc"",
+      ""url"": ""https://novnc.tcsecp.com/vnc_auto.html?token=6b92e8a4-47c2-49a2-83d4""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Console Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/servers/{server_id}/action-log,Server Action Log,server_id (mandatory),"{
+  ""data"": [
+    {
+      ""request_id"": ""req-5c8d2a9b-83d2-49e3-9c19-6b912a8a33f5"",
+      ""action"": ""create"",
+      ""start_time"": ""Oct. 3, 2025, 10:23 a.m."",
+      ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9"",
+      ""message"": ""-""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Action Log Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/servers/{server_id}/actions/menu,Server Actions Menu,server_id (mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""create_snapshot"",
+      ""label"": ""Create Snapshot""
+    },
+    {
+      ""id"": ""associate_floating_ip"",
+      ""label"": ""Associate Floating IP""
+    },
+    {
+      ""id"": ""disassociate_floating_ip"",
+      ""label"": ""Disassociate Floating IP""
+    },
+    {
+      ""id"": ""attach_interface"",
+      ""label"": ""Attach Interface""
+    },
+    {
+      ""id"": ""detach_interface"",
+      ""label"": ""Detach Interface""
+    },
+    {
+      ""id"": ""edit_instance"",
+      ""label"": ""Edit Instance""
+    },
+    {
+      ""id"": ""attach_volume"",
+      ""label"": ""Attach Volume""
+    },
+    {
+      ""id"": ""detach_volume"",
+      ""label"": ""Detach Volume""
+    },
+    {
+      ""id"": ""update_metadata"",
+      ""label"": ""Update Metadata""
+    },
+    {
+      ""id"": ""edit_security_groups"",
+      ""label"": ""Edit Security Groups""
+    },
+    {
+      ""id"": ""edit_port_security_groups"",
+      ""label"": ""Edit Port Security Groups""
+    },
+    {
+      ""id"": ""remove_security_groups"",
+      ""label"": ""Remove Security Groups""
+    },
+    {
+      ""id"": ""console"",
+      ""label"": ""Console""
+    },
+    {
+      ""id"": ""view_log"",
+      ""label"": ""View Log""
+    },
+    {
+      ""id"": ""rescue_instance"",
+      ""label"": ""Rescue Instance""
+    },
+    {
+      ""id"": ""pause_instance"",
+      ""label"": ""Pause Instance""
+    },
+    {
+      ""id"": ""suspend_instance"",
+      ""label"": ""Suspend Instance""
+    },
+    {
+      ""id"": ""shelve_instance"",
+      ""label"": ""Shelve Instance""
+    },
+    {
+      ""id"": ""resize_instance"",
+      ""label"": ""Resize Instance""
+    },
+    {
+      ""id"": ""lock_instance"",
+      ""label"": ""Lock Instance""
+    },
+    {
+      ""id"": ""soft_reboot"",
+      ""label"": ""Soft Reboot Instance""
+    },
+    {
+      ""id"": ""hard_reboot"",
+      ""label"": ""Hard Reboot Instance""
+    },
+    {
+      ""id"": ""start_instance"",
+      ""label"": ""Start Instance""
+    },
+    {
+      ""id"": ""stop_instance"",
+      ""label"": ""Shut Off Instance""
+    },
+    {
+      ""id"": ""rebuild_instance"",
+      ""label"": ""Rebuild Instance""
+    },
+    {
+      ""id"": ""delete_instance"",
+      ""label"": ""Delete Instance""
+    },
+    {
+      ""id"": ""unpause_instance"",
+      ""label"": ""Unpause""
+    },
+    {
+      ""id"": ""resume_instance"",
+      ""label"": ""Resume""
+    },
+    {
+      ""id"": ""unshelve_instance"",
+      ""label"": ""Unshelve""
+    },
+    {
+      ""id"": ""unlock_instance"",
+      ""label"": ""Unlock""
+    },
+    {
+      ""id"": ""unrescue_instance"",
+      ""label"": ""Unrescue""
+    },
+    {
+      ""id"": ""confirm_resize"",
+      ""label"": ""Confirm Resize""
+    },
+    {
+      ""id"": ""revert_resize"",
+      ""label"": ""Revert Resize""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Instance Action Menu List Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/nova/servers/{server_id}/actions,Server Action Dispatch,server_id (mandatory),,
+Compute,GET,/nova/choices,List Nova Choices,,"{
+  ""data"": {
+    ""boot_source"": [
+      {
+        ""value"": ""image"",
+        ""label"": ""Image""
+      },
+      {
+        ""value"": ""instance_snapshot"",
+        ""label"": ""Instance Snapshot""
+      },
+      {
+        ""value"": ""volume"",
+        ""label"": ""Volume""
+      },
+      {
+        ""value"": ""volume_snapshot"",
+        ""label"": ""Volume Snapshot""
+      }
+    ],
+    ""disk_partition"": [
+      {
+        ""value"": ""AUTO"",
+        ""label"": ""Automatic""
+      },
+      {
+        ""value"": ""MANUAL"",
+        ""label"": ""Manual""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Nova boot source and disk partition choices fetched successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/nova/create_server,Create Server,"{
+  ""instance_name"": ""string"",
+  ""description"": ""string"",
+  ""availability_zone"": ""string"",
+  ""count"": 1,
+  ""boot_source"": ""image"",
+  ""image_id"": ""string"",
+  ""snapshot_id"": ""string"",
+  ""volume_id"": ""string"",
+  ""volume_snapshot_id"": ""string"",
+  ""create_new_volume"": false,
+  ""volume_size_gb"": 1,
+  ""delete_volume_on_terminate"": false,
+  ""volume_type"": ""string"",
+  ""flavor_id"": ""string"",
+  ""networks"": [
+    ""string""
+  ],
+  ""ports"": [
+    ""string""
+  ],
+  ""security_groups"": [
+    ""string""
+  ],
+  ""keypair"": ""string"",
+  ""user_data"": ""string"",
+  ""disk_partition"": ""automatic"",
+  ""config_drive"": false,
+  ""server_group"": ""string"",
+  ""scheduler_hints"": {},
+  ""metadata"": {
+    ""additionalProp1"": ""string"",
+    ""additionalProp2"": ""string"",
+    ""additionalProp3"": ""string""
+  }
+}
+
+Example:
+{
+  ""instance_name"": ""aswini-demo"",
+  ""description"": ""Web server for testing deployment"",
+  ""availability_zone"": ""zone1"",
+  ""count"": 2,
+
+  ""boot_source"": ""image"",
+  ""image_id"": ""cfa37f1e-887a-4be1-941b-b95c5a7d891b"",
+
+  ""create_new_volume"": true,
+  ""volume_size_gb"": 50,
+  ""delete_volume_on_terminate"": true,
+  ""volume_type"": ""az1-stable1"",
+
+  ""flavor_id"": ""3adee4bb-61ae-4ff8-a4b2-9da455d43519"",
+
+  ""networks"": [
+    ""e4197de0-826f-48bb-b96d-22f0622cffc7""
+  ],
+  ""ports"": [],
+
+  ""security_groups"": [
+    ""default""
+  ],
+
+  ""keypair"": ""aswini_prepod"",
+
+  ""user_data"": ""#!/bin/bash\napt update -y && apt install -y nginx\nsystemctl enable nginx\nsystemctl start nginx"",
+  ""disk_partition"": ""automatic"",
+  ""config_drive"": false,
+
+  ""server_group"": ""7255465b-d539-4c80-9407-96581b9dc66b"",
+  ""scheduler_hints"": {},
+
+  ""metadata"": {
+    ""owner"": ""aswini"",
+    ""project"": ""alpha-demo"",
+    ""env"": ""dev"",
+    ""auto_restart"": ""true""
+  }
+}","{
+  ""data"": [
+    {
+      ""id"": ""587f17c7-b5c6-4416-9b6c-993aea9de875"",
+      ""name"": ""aswini-demo-1"",
+      ""status"": ""BUILD""
+    },
+    {
+      ""id"": ""405680e5-3ea5-4c44-8e5d-936bc249ef01"",
+      ""name"": ""aswini-demo-2"",
+      ""status"": ""BUILD""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server(s) Created Successfully (count=2)""
+  },
+  ""error"": null
+}",
+Compute,POST,/nova/servers/delete,Delete Multiple Servers,"
+{
+  ""server_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""server_ids"": [
+    ""17cc9b05-33ec-420d-bdf0-0d05e95fd9b2"",""91bae499-730f-4f1d-b104-b8b9082f2b8c""
+  ]
+}","{
+  ""data"": {
+    ""deleted"": [
+      ""17cc9b05-33ec-420d-bdf0-0d05e95fd9b2"",
+      ""91bae499-730f-4f1d-b104-b8b9082f2b8c""
+    ],
+    ""failed"": []
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""All delete requests sent""
+  }
+}",
+Compute,GET,/nova/compute_summary,Compute Summary,,"{
+  ""data"": [
+    {
+      ""label"": ""Instances"",
+      ""used"": ""79"",
+      ""total"": ""80"",
+      ""remaining"": ""1"",
+      ""percent_used"": ""99%""
+    },
+    {
+      ""label"": ""VCPUs"",
+      ""used"": ""676"",
+      ""total"": ""800"",
+      ""remaining"": ""124"",
+      ""percent_used"": ""84%""
+    },
+    {
+      ""label"": ""RAM"",
+      ""used"": ""2.2 TB"",
+      ""total"": ""3.3 TB"",
+      ""remaining"": ""1.1 TB"",
+      ""percent_used"": ""67%""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Compute Limits Summary Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/availability_zones,List Availability Zones,,"{
+  ""data"": [
+    {
+      ""name"": ""nova"",
+      ""available"": true
+    },
+    {
+      ""name"": ""zone1"",
+      ""available"": true
+    },
+    {
+      ""name"": ""zone2"",
+      ""available"": true
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Availability Zone fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/keypairs/keypairs,List Keypairs,,"{
+  ""data"": [
+    {
+      ""name"": ""aswini_prepod"",
+      ""type"": ""ssh"",
+      ""fingerprint"": ""70:69:45:02:81:9f:6b:64:1a:b9:ab:45:9a:a3:92:1d"",
+      ""public_key"": ""ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDAx/Vof07cj8UOlduTeZBkp6ipItq... Generated-by-Nova""
+    },
+    {
+      ""name"": ""raghul_dev"",
+      ""type"": ""ssh"",
+      ""fingerprint"": ""3f:55:6a:4b:aa:bb:cc:ee:12:34:56:78:90:aa:bb:cc"",
+      ""public_key"": ""ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC1X8eyk7Hq4X5msTclzGBDUWvM0dsbYixjZNsYcT...""
+    },
+    {
+      ""name"": ""demo_cert"",
+      ""type"": ""x509"",
+      ""fingerprint"": ""aa:11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff"",
+      ""public_key"": ""-----BEGIN CERTIFICATE-----\nMIIDYzCCAkugAwIBAgIJAL7TKh+fN4FeMA0GCSqGSIb3DQEBCwUAMIGIMQswCQYD...""
+    }
+  ],
+  ""meta"": {
+    ""total"": 3,
+    ""cache"": {
+      ""last_updated"": ""2025-10-11T03:10:21.220000+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Keypairs Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/keypairs/{keypair_name},Keypair Detail,keypair_name (mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""52"",
+      ""name"": ""aswini_prepod"",
+      ""fingerprint"": ""70:69:45:02:81:9f:6b:64:1a:b9:ab:45:9a:a3:92:1d"",
+      ""created"": ""Jun 21, 2023 08:49:41 AM"",
+      ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9"",
+      ""public_key"": ""ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDAx/Vof07cj8UOldu... Generated-by-Nova""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Keypair Detail Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/keypairs/create_keypair,Create Keypair,"{
+  ""name"": ""string"",
+  ""type"": ""ssh"",
+  ""public_key"": ""string""
+}
+
+SSH TYPE:
+{
+    ""name"": ""auto_generated_ssh"",
+    ""type"": ""ssh""
+}
+
+X509 Certificate:
+{
+    ""name"": ""x509_cert_test"",
+    ""type"": ""x509""
+}
+
+Import Public Key:
+{
+    ""name"": ""imported_key"",
+    ""type"": ""ssh"",
+    ""public_key"": ""ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQD...""
+}","{
+  ""data"": [
+    {
+      ""name"": ""auto_generated_ssh"",
+      ""type"": ""ssh"",
+      ""fingerprint"": ""0b:1a:4c:...:c2"",
+      ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9"",
+      ""public_key"": ""ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQD..."",
+      ""private_key"": ""-----BEGIN RSA PRIVATE KEY-----\nMIIEogIBAAKCAQE..."",
+      ""created_at"": ""2025-10-11T12:05:33.000000"",
+      ""id"": ""79""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Keypair Created Successfully""
+  },
+  ""error"": null
+}",
+Compute,DELETE,/keypairs/{name},Delete Keypair,name(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""aswini-test"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Keypair deleted successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/keypairs/bulk-delete,Multiple Delete Keypair,"{
+  ""names"": [
+    ""aswini-test1"",""aswini-test2""
+  ]
+}","{
+  ""data"": [
+    {
+      ""name"": ""aswini-test1"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    },
+    {
+      ""name"": ""aswini-test2"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""All keypairs deleted successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/server_group/server_groups,List Server Groups,,"
+{
+  ""data"": [
+    {
+      ""name"": ""test"",
+      ""id"": ""9843138f-9cc5-4de4-af59-c767f6a762a9"",
+      ""policy"": ""affinity"",
+      ""user_id"": ""f5b47b21c3c84b3ab10e7f83164455a9"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-11T08:00:15.143785+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server Groups Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/server_group/policy,List Server Group Policy,,"{
+  ""data"": [
+    {
+      ""name"": ""affinity""
+    },
+    {
+      ""name"": ""anti-affinity""
+    },
+    {
+      ""name"": ""soft-affinity""
+    },
+    {
+      ""name"": ""soft-anti-affinity""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server Group Policies Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/server_groups/{group_id},Server Group Detail,group_id (mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""test-group-affinity"",
+      ""id"": ""9843138f-9cc5-4de4-af59-c767f6a762a9"",
+      ""policy"": ""affinity"",
+      ""members"": [
+        {
+          ""instance_id"": ""cbc2f920-906a-42f0-ba0f-0bf98ac929d2"",
+          ""instance_name"": ""demo-instance-01""
+        },
+        {
+          ""instance_id"": ""e54f2391-87b9-4b28-a1e3-f61ccbb2a26f"",
+          ""instance_name"": ""demo-instance-02""
+        }
+      ]
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server Group Detail Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/server_group/create_servergroup,Create Server Group,"{
+  ""name"": ""string"",
+  ""policy"": ""string""
+}","{
+  ""data"": [
+    {
+      ""id"": ""7255465b-d539-4c80-9407-96581b9dc66b"",
+      ""name"": ""test"",
+      ""policy"": ""soft-anti-affinity""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server Group Created Successfully""
+  },
+  ""error"": null
+}",
+Compute,DELETE,/server-groups/{server_group_id},Delete Server Group,server_group_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""2a1e45ca-2a18-4ad3-af7b-60508b93d43f"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Server group deleted successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/server-groups/bulk-delete,Delete Multiple Server Group,"{
+  ""ids"": [
+    ""6cfcb0c6-05fa-4f01-845f-e724c240189b"",""7255465b-d539-4c80-9407-96581b9dc66b""
+  ]
+}","{
+  ""data"": [
+    {
+      ""id"": ""6cfcb0c6-05fa-4f01-845f-e724c240189b"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    },
+    {
+      ""id"": ""7255465b-d539-4c80-9407-96581b9dc66b"",
+      ""status"": ""deleted"",
+      ""detail"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""All server groups deleted successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/images/os_type,List Images with OS Type,,"{
+  ""data"": [
+    {
+      ""id"": ""e4b5f7e5-3e6b-4131-a5ff-9c18d50e8fd2"",
+      ""name"": ""LEOSTREAM-2019"",
+      ""type"": ""Image"",
+      ""os_type"": ""-"",
+      ""status"": ""Active"",
+      ""visibility"": ""Public"",
+      ""protected"": ""No"",
+      ""disk_format"": ""QCOW2"",
+      ""size"": ""5.15 GB"",
+      ""min_disk"": ""0"",
+      ""min_ram"": ""0"",
+      ""updated_at"": ""Sep 03, 2025 11:21:30 AM""
+    },
+    {
+      ""id"": ""5b1a28f6-4c29-403e-9714-fd8259843c90"",
+      ""name"": ""windows-10-pro"",
+      ""type"": ""Image"",
+      ""os_type"": ""windows"",
+      ""status"": ""Active"",
+      ""visibility"": ""Public"",
+      ""protected"": ""No"",
+      ""disk_format"": ""QCOW2"",
+      ""size"": ""19.40 GB"",
+      ""min_disk"": ""0"",
+      ""min_ram"": ""0"",
+      ""updated_at"": ""Aug 28, 2025 11:37:32 AM""
+	}...
+  ],
+  ""meta"": {
+    ""total"": 100,
+    ""cache"": {
+      ""last_updated"": ""2025-10-11T10:35:22.127710+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Images Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/images,List Images,,"{
+  ""data"": [
+    {
+      ""id"": ""e4b5f7e5-3e6b-4131-a5ff-9c18d50e8fd2"",
+      ""name"": ""LEOSTREAM-2019"",
+      ""type"": ""Image"",
+      ""status"": ""Active"",
+      ""visibility"": ""Public"",
+      ""protected"": ""No"",
+      ""disk_format"": ""QCOW2"",
+      ""size"": ""5.15 GB"",
+      ""min_disk"": ""0"",
+      ""min_ram"": ""0"",
+      ""updated_at"": ""Sep 03, 2025 11:21:30 AM""
+    },
+    {
+      ""id"": ""5b1a28f6-4c29-403e-9714-fd8259843c90"",
+      ""name"": ""windows-10-pro"",
+      ""type"": ""Image"",
+      ""status"": ""Active"",
+      ""visibility"": ""Public"",
+      ""protected"": ""No"",
+      ""disk_format"": ""QCOW2"",
+      ""size"": ""19.40 GB"",
+      ""min_disk"": ""0"",
+      ""min_ram"": ""0"",
+      ""updated_at"": ""Aug 28, 2025 11:37:32 AM""
+	}...
+  ],
+  ""meta"": {
+    ""total"": 100,
+    ""cache"": {
+      ""last_updated"": ""2025-10-11T10:35:22.127710+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Images Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/{image_id},Image Detail,image_id (mandatory),"{
+  ""data"": [
+    {
+      ""image"": {
+        ""id"": ""641c5712-c9fe-4f93-b252-0cb057363b12"",
+        ""type"": ""-"",
+        ""status"": ""Active"",
+        ""active"": ""Yes"",
+        ""size"": ""4.62 GB"",
+        ""min_disk"": ""0"",
+        ""min_ram"": ""0"",
+        ""disk_format"": ""QCOW2"",
+        ""container_format"": ""BARE"",
+        ""created_at"": ""Oct 04, 2024 10:55:40 AM"",
+        ""updated_at"": ""Oct 04, 2024 10:56:49 AM""
+      },
+      ""security"": {
+        ""owner"": ""53e926ea50be4eb48b0b39f7881cc657"",
+        ""filename"": ""-"",
+        ""visibility"": ""Public"",
+        ""protected"": ""No"",
+        ""checksum"": ""2aead95ca777ec6515a4affc6f15f13b""
+      },
+      ""custom_properties"": {
+        ""virtual_size"": ""-"",
+        ""stores"": ""ceph"",
+        ""direct_url"": ""rbd://8a2e33da-af2d-11ec-978d-85fbfd774b30/glance/641c5712-c9fe-4f93-b252-0cb057363b12/snap"",
+        ""os_hidden"": ""false"",
+        ""os_hash_algo"": ""sha512"",
+        ""os_hash_value"": ""37921d302bdffc673df029b605846cfcc87f463e48ad21c353b0d60a1aedf676ad4b31124fe69fe22c84b4f41db16152045f02de884534031e4a2aee69211411"",
+        ""locations"": [
+          {
+            ""url"": ""rbd://8a2e33da-af2d-11ec-978d-85fbfd774b30/glance/641c5712-c9fe-4f93-b252-0cb057363b12/snap"",
+            ""metadata"": {
+              ""store"": ""ceph""
+            }
+          }
+        ],
+        ""tags"": [],
+        ""file"": ""/v2/images/641c5712-c9fe-4f93-b252-0cb057363b12/file"",
+        ""schema"": ""/v2/schemas/image"",
+        ""metadata"": {
+          ""stores"": ""ceph"",
+          ""direct_url"": ""rbd://8a2e33da-af2d-11ec-978d-85fbfd774b30/glance/641c5712-c9fe-4f93-b252-0cb057363b12/snap"",
+          ""os_hidden"": ""false"",
+          ""os_hash_algo"": ""sha512"",
+          ""os_hash_value"": ""37921d302bdffc673df029b605846cfcc87f463e48ad21c353b0d60a1aedf676ad4b31124fe69fe22c84b4f41db16152045f02de884534031e4a2aee69211411""
+        }
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Image Detail Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/images/os_type_summary,Os Type Summary,,"{
+  ""data"": {
+    ""linux"": 2,
+    ""windows"": 5,
+    ""ubuntu"": 1,
+    ""centos"": 0,
+    ""rhel"": 1,
+    ""debian"": 0,
+    ""other"": 0,
+    ""unknown"": 92,
+    ""total"": 101
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Image OS type summary fetched successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/glance/create_image,Create Image,"multipart/form-data
+{
+  ""image_name"": ""string"",
+  ""image_description"": ""string"",
+  ""disk_format"": ""string"",
+  ""container_format"": ""string"",
+  ""os_type"": ""string"",
+  ""min_disk"": 0,
+  ""min_ram"": 0,
+  ""architecture"": ""string"",
+  ""visibility"": ""private"",
+  ""protected"": false,
+  ""metadata"": ""key=value"",
+  ""file"": ""@image"",
+  ""kernel_id"": ""string""
+  ""ramdisk_id"": ""string""
+}
+
+Example
+{
+  ""image_name"": ""aswini-test"",
+  ""image_description"": ""string"",
+  ""disk_format"": ""qcow2"",
+  ""container_format"": ""bare"",
+  ""os_type"": ""linux"",
+  ""min_disk"": 0,
+  ""min_ram"": 0,
+  ""architecture"": ""string"",
+  ""visibility"": ""private"",
+  ""protected"": false,
+  ""metadata"": ""test=aswini, image=test1"",
+  ""file"": ""@debian-9.13.42-20220706-openstack-amd64.qcow2"",
+  ""kernel_id"": ""string""
+  ""ramdisk_id"": ""string""
+}","{
+  ""data"": [
+    {
+      ""id"": ""42dab994-b969-4e46-b1e0-027441026b99"",
+      ""name"": ""aswini-test"",
+      ""status"": ""active""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Image Created Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/images/boot-assets,List Boot Assets,,"{
+  ""data"": {
+    ""kernels"": [
+      {
+        ""id"": ""b68c7dac-1b1d-4b29-b393-7646ddd5d623"",
+        ""name"": ""hp-deploy-vmlinuz""
+      },
+      {
+        ""id"": ""63c2aa47-086d-4b5f-85bc-aad3b175620b"",
+        ""name"": ""deploy-tls-custom-vmlinuz""
+      },
+      {
+        ""id"": ""01698909-0c5c-4239-a835-446ed0e690f8"",
+        ""name"": ""deploy-custom-vmlinuz""
+      },
+      {
+        ""id"": ""6500ef88-1638-40d5-851e-96f3953de8b5"",
+        ""name"": ""deploy-centos8-vmlinuz""
+      },
+      {
+        ""id"": ""c0bba0bf-7b5d-467a-9f6d-f57b85efd174"",
+        ""name"": ""deploy-vmlinuz""
+      }
+    ],
+    ""ramdisks"": [
+      {
+        ""id"": ""e8d89e9d-5e9a-4615-9cf2-ce89c6ccf952"",
+        ""name"": ""custom-centos-initrd""
+      },
+      {
+        ""id"": ""7d94b021-a275-472b-80d0-c0c0c1567060"",
+        ""name"": ""hp-deploy-initrd""
+      },
+      {
+        ""id"": ""a5907b8a-6bae-404e-822b-e7119b4578ae"",
+        ""name"": ""deploy-tls-custom-initrd""
+      },
+      {
+        ""id"": ""89fcbef0-5a3e-4499-9e33-4c1b231d3b5b"",
+        ""name"": ""deploy-custom-initrd""
+      },
+      {
+        ""id"": ""90ba6138-9f97-4b4b-87ca-d740b7ac82c7"",
+        ""name"": ""deploy-centos8-initrd""
+      },
+      {
+        ""id"": ""ed203057-e0e3-4a61-b8f8-065949dc1c3c"",
+        ""name"": ""deploy-initrd""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Boot assets fetched successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/glance/images/choices,List Image Choices,,"{
+  ""data"": {
+    ""image_formats"": [
+      {
+        ""value"": ""iso"",
+        ""label"": ""Optical Disk Image""
+      },
+      {
+        ""value"": ""qcow2"",
+        ""label"": ""QCOW2 - QEMU Emulator""
+      },
+      {
+        ""value"": ""raw"",
+        ""label"": ""Raw""
+      },
+      {
+        ""value"": ""vdi"",
+        ""label"": ""VDI - Virtual Disk Image""
+      },
+      {
+        ""value"": ""vhd"",
+        ""label"": ""VHD - Virtual Hard Disk""
+      },
+      {
+        ""value"": ""vmdk"",
+        ""label"": ""VMDK - Virtual Machine Disk""
+      },
+      {
+        ""value"": ""aki"",
+        ""label"": ""AKI - Amazon Kernel Image""
+      },
+      {
+        ""value"": ""ami"",
+        ""label"": ""AMI - Amazon Machine Image""
+      },
+      {
+        ""value"": ""ari"",
+        ""label"": ""ARI - Amazon Ramdisk Image""
+      }
+    ],
+    ""visibility"": [
+      {
+        ""value"": ""private"",
+        ""label"": ""Private""
+      },
+      {
+        ""value"": ""shared"",
+        ""label"": ""Shared""
+      },
+      {
+        ""value"": ""community"",
+        ""label"": ""Community""
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Compute image configuration fetched successfully""
+  },
+  ""error"": null
+}",
+Compute,DELETE,/glance/{image_id},Delete Image,image_id (mandatory),"{
+  ""data"": {
+    ""image_id"": ""e7bdb1fa-da08-4f9a-a042-4c3ca2e3c3d9"",
+    ""deleted"": true
+  },
+  ""status"": {
+    ""code"": 204,
+    ""message"": ""Deleted""
+  },
+  ""error"": null
+}",
+Compute,POST,/glance/{image_id}/edit,,"{
+  ""name"": ""test-machine"",
+  ""visibility"": ""private"",
+  ""protected"": true,
+  ""min_disk"": 10,
+  ""min_ram"": 0
+}","{
+  ""data"": {
+    ""id"": ""42dab994-b969-4e46-b1e0-027441026b99"",
+    ""name"": ""test-machine"",
+    ""status"": ""active""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Image updated successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/glance/{image_id}/metadata:update,"Add, Update, Remove
+ Metadata","{
+  ""add"": {},
+  ""update"": {},
+  ""remove"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""add"": {
+    ""hw_qemu_guest_agent"": ""true"",
+    ""os_type"": ""linux""
+  },
+  ""update"": {
+    ""description"": ""AI-ready Ubuntu base image"",
+    ""os_version"": ""24.04""
+  },
+  ""remove"": [""hw_video_model"", ""old_key"", ""deprecated""]
+}","{
+  ""data"": {
+    ""id"": ""42dab994-b969-4e46-b1e0-027441026b99"",
+    ""name"": ""test-machine"",
+    ""status"": ""active""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Metadata updated successfully""
+  },
+  ""error"": null
+}",
+Compute,POST,/glance/images:bulk_delete,Multiple Delete Images,"{
+  ""image_ids"": [
+    ""string""
+  ]
+}
+
+Example:
+{
+  ""image_ids"": [
+    ""e86e44cf-3045-4966-aaa1-90e27986120a"",
+    ""b888f332-3eda-46f9-9927-c243ff5c63f3""
+  ]
+}","{
+  ""data"": [
+    {
+      ""image_id"": ""e86e44cf-3045-4966-aaa1-90e27986120a"",
+      ""deleted"": true,
+      ""code"": 204,
+      ""message"": ""Deleted""
+    },
+    {
+      ""image_id"": ""b888f332-3eda-46f9-9927-c243ff5c63f3"",
+      ""deleted"": true,
+      ""code"": 204,
+      ""message"": ""Deleted""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Bulk delete completed: 2 deleted, 0 failed""
+  },
+  ""error"": null
+}",
+Compute,GET,/flavors/flavors,List Flavors,,"
+{
+  ""data"": [
+    {
+      ""name"": ""kvm-baremetal16"",
+      ""vcpus"": ""72"",
+      ""ram"": ""1024GB"",
+      ""disk"": ""220GB"",
+      ""ephemeral"": ""0GB"",
+      ""swap"": ""0MB"",
+      ""rxtx_factor"": ""1.0"",
+      ""id"": ""1741ece4-ec1b-4f2a-ae57-73271a7e1f1c"",
+      ""public"": ""No"",
+      ""metadata"": ""Yes""
+    },
+    {
+      ""name"": ""g1t1a.small"",
+      ""vcpus"": ""1"",
+      ""ram"": ""2GB"",
+      ""disk"": ""0GB"",
+      ""ephemeral"": ""0GB"",
+      ""swap"": ""0MB"",
+      ""rxtx_factor"": ""1.0"",
+      ""id"": ""1e9c1169-1ce5-493a-8d30-80ceeeff59da"",
+      ""public"": ""No"",
+      ""metadata"": ""Yes""
+    }....
+  ],
+  ""meta"": {
+    ""total"": 40,
+    ""cache"": {
+      ""last_updated"": ""2025-10-21T18:10:46.489998+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Flavors Fetched Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/flavors/impact,Flavor Impact (Quota),"{
+  ""flavor_id"": ""string"",
+  ""count"": 1,
+  ""volumes_added"": 0,
+  ""volume_gib_added"": 0
+}
+
+Example:
+{
+  ""flavor_id"": ""1e9c1169-1ce5-493a-8d30-80ceeeff59da"",
+  ""count"": 1,
+  ""volumes_added"": 1,
+  ""volume_gib_added"": 20
+}","{
+  ""data"": [
+    {
+      ""title"": ""Total Instances"",
+      ""max"": ""80"",
+      ""percent"": ""100%"",
+      ""current"": ""79"",
+      ""added"": ""1"",
+      ""remaining"": ""0""
+    },
+    {
+      ""title"": ""Total VCPUs"",
+      ""max"": ""800"",
+      ""percent"": ""85%"",
+      ""current"": ""676"",
+      ""added"": ""1"",
+      ""remaining"": ""123""
+    },
+    {
+      ""title"": ""Total RAM"",
+      ""max"": ""3500000"",
+      ""percent"": ""67%"",
+      ""current"": ""2357248"",
+      ""added"": ""2048"",
+      ""remaining"": ""1140704""
+    },
+    {
+      ""title"": ""Total Volumes"",
+      ""max"": ""300"",
+      ""percent"": ""32%"",
+      ""current"": ""96"",
+      ""added"": ""1"",
+      ""remaining"": ""203""
+    },
+    {
+      ""title"": ""Total Volume Storage"",
+      ""max"": ""10000"",
+      ""percent"": ""88%"",
+      ""current"": ""8794"",
+      ""added"": ""20"",
+      ""remaining"": ""1186""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Flavor Impact Calculated Successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/nova/network/ports,List Ports for Instance,,"{
+  ""data"": [
+    {
+      ""id"": ""aa0902a8-5044-4f4f-80c3-cc13d431425f"",
+      ""name"": ""INFSTK-AZ1LEA-VPG-3244"",
+      ""ip"": null,
+      ""admin_state"": ""Up"",
+      ""status"": ""DOWN"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""network_id"": ""74448344-69b0-412c-98fb-0aa13963e08e"",
+      ""network_name"": ""develop-Routed-VN"",
+      ""vnic_type"": ""baremetal""
+    },
+    {
+      ""id"": ""83ad55ae-8b06-4095-b5da-929bcaa652c3"",
+      ""name"": ""INFSTK-AZ1LEA-VPG-3245"",
+      ""ip"": null,
+      ""admin_state"": ""Up"",
+      ""status"": ""DOWN"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""network_id"": ""6aacce12-3e4b-44cf-b5c4-27b50ad4503b"",
+      ""network_name"": ""Dev-Ext-Routed-VN"",
+      ""vnic_type"": ""baremetal""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 9
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Ports fetched successfully""
+  },
+  ""error"": null
+}",
+Compute,GET,/usage/summary,Usage Summary,"from=2026-01-24
+to=2026-01-25
+sort_by=instance_name
+sort_dir=asc
+page=1
+page_size=20","{
+  ""period_from"": ""2026-01-24"",
+  ""period_to"": ""2026-01-25"",
+  ""summary_rows"": [
+    {
+      ""title"": ""Active Instances"",
+      ""value"": ""79""
+    },
+    {
+      ""title"": ""Active RAM"",
+      ""value"": ""2.3TB""
+    },
+    {
+      ""title"": ""This Period's VCPU-Hours"",
+      ""value"": ""34559.80""
+    },
+    {
+      ""title"": ""This Period's GB-Hours"",
+      ""value"": ""149759.13""
+    },
+    {
+      ""title"": ""This Period's RAM-Hours"",
+      ""value"": ""116194655.57""
+    }
+  ],
+  ""items"": [
+    {
+      ""instance_name"": ""aswini-test"",
+      ""vcpus"": ""4"",
+      ""ram_gb"": ""8GB"",
+      ""disk_gb"": ""0"",
+      ""age"": ""1 month, 1 week""
+    },
+    {
+      ""instance_name"": ""clearml-jump2"",
+      ""vcpus"": ""4"",
+      ""ram_gb"": ""8GB"",
+      ""disk_gb"": ""0"",
+      ""age"": ""7 months, 2 weeks""
+    }....
+  ],
+""pagination"": {
+    ""page"": ""2"",
+    ""page_size"": ""20"",
+    ""total_items"": ""78"",
+    ""total_pages"": ""4"",
+    ""has_next"": ""true"",
+    ""has_prev"": ""true""
+  },
+  ""status"": {
+    ""code"": ""200"",
+    ""message"": ""Nova usage summary fetched successfully""
+  },
+  ""error"": """"
+}",
+Compute,GET,/usage/download_csv,Usage Summary CSV,"from=2026-01-24
+to=2026-01-25",Download file,
+Compute,POST,/nova/servers/actions/bulk,Bulk Actions,"Bulk Actions: ""start_instance"", ""stop_instance"", ""soft_reboot""
+
+{
+  ""action"": ""soft_reboot"",
+  ""server_ids"": [
+    ""d29aed0f-35a9-40f1-af2c-6fc5e910bf74"",""ac6764ee-94da-4e5f-a590-7731ba82d703""
+  ]
+}","{
+  ""data"": [
+    {
+      ""instance_id"": ""d29aed0f-35a9-40f1-af2c-6fc5e910bf74"",
+      ""action"": ""soft_reboot"",
+      ""ok"": true,
+      ""message"": ""Action accepted."",
+      ""http"": 200,
+      ""error"": null
+    },
+    {
+      ""instance_id"": ""ac6764ee-94da-4e5f-a590-7731ba82d703"",
+      ""action"": ""soft_reboot"",
+      ""ok"": true,
+      ""message"": ""Action accepted."",
+      ""http"": 200,
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""soft_reboot accepted for 2 instance(s)."",
+    ""ok_count"": 2,
+    ""fail_count"": 0
+  },
+  ""error"": null
+}",

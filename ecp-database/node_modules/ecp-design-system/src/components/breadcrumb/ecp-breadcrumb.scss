@@ -1,0 +1,49 @@
+.ECP-Breadcrumb {
+  .Breadcrumb-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 8px 0;
+
+    .Breadcrumb-item {
+      height: 100%;
+
+      font-weight: 400;
+      padding: 0;
+
+      .Braedcrumb-menu-items {
+        color: #0b6fe2;
+      }
+
+      .MuiButtonBase-root {
+        padding: 0;
+      }
+
+      .Breadcrumb-link {
+        height: 100%;
+        line-height: 100%;
+        color: #0b6fe2;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+
+      .Breadcrumb-separator {
+        margin: 0 8px;
+      }
+
+      .Breadcrumb-current {
+        height: 1rem;
+        line-height: 100%;
+        color: black;
+        font-size: 1rem;
+      }
+    }
+  }
+
+  .Breadcrumb-extra {
+    height: 100%;
+    line-height: 100%;
+    font-size: 2rem !important;
+    font-weight: 500;
+  }
+}

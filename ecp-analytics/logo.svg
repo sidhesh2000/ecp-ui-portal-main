@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" role="img" aria-label="ECP logo">
+  <defs>
+    <linearGradient id="lpG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9" />
+      <stop offset="1" stop-color="#7c3aed" />
+    </linearGradient>
+    <filter id="e" x="0" y="0" width="200%" height="200%">
+      <feOffset dx="0" dy="2" result="off" />
+      <feGaussianBlur in="off" stdDeviation="2" result="blur" />
+      <feBlend in="SourceGraphic" in2="blur" mode="normal" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="64" height="64" rx="10" fill="url(#lpG)" />
+
+  <g transform="translate(8,6) scale(0.8)" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M4 36 L14 24 L20 30 L30 12 L44 38" />
+    <circle cx="48" cy="8" r="3" fill="#fff" />
+  </g>
+
+  <rect x="0" y="0" width="64" height="64" rx="10" fill="none" stroke="#ffffff22" />
+</svg>

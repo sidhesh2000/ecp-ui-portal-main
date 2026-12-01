@@ -1,0 +1,1414 @@
+.MuiTableCell-root .actionBtn {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+#basic-button {
+  width: 200px !important;
+}
+
+.tbl-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: 2% !important;
+}
+.tbl-footer .css-uxvpzc {
+  padding-right: 0 !important;
+}
+.tbl-footer .select-page {
+  width: 5% !important;
+}
+.tbl-footer .MuiSelect-icon {
+  padding: 0;
+  position: absolute;
+  right: 0;
+}
+.tbl-footer fieldset {
+  border: transparent !important;
+}
+.tbl-footer .tbl-pagination .table-pagination-text {
+  position: relative !important;
+  height: auto;
+  background: none !important;
+}
+.tbl-footer .tbl-pagination .table-pagination-text .Mui-selected {
+  background-color: #0081A7;
+  color: #f5f5f5;
+}
+.tbl-footer .tbl-pagination .table-pagination-text .MuiPaginationItem-page:hover {
+  background-color: #52A5CF !important;
+  color: #f5f5f5;
+}
+
+.MuiTableContainer-root {
+  overflow-x: auto;
+}
+
+.MuiTableCell-root {
+  white-space: nowrap;
+}.back-drop-loader {
+  width: "24px";
+  height: "24px";
+  display: "block";
+}
+
+.backdrop-status-text {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000000;
+  text-align: center;
+  line-height: 100%;
+  letter-spacing: 0.15%;
+}.search-button .css-iz33ar {
+  border-radius: 0 4px 4px 0 !important;
+}.ecp-table-search-container-without-chip {
+  display: flex;
+  align-items: center;
+}
+
+.ecp-table-search-container-with-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ecp-multiple-select__form-control {
+  min-width: 10rem;
+  border-radius: 4px 0 0 4px !important;
+}
+.ecp-multiple-select__form-control .ecp-multiple-select__select {
+  width: 160px !important;
+  border-radius: 4px 0 0 4px !important;
+  color: black;
+  min-width: 120px !important;
+  margin-top: 0px;
+  background: #fff;
+}
+.ecp-multiple-select__form-control .ecp-multiple-select__select .MuiInputBase-root {
+  border-radius: 4px 0 0 4px !important;
+}
+.ecp-multiple-select__form-control .ecp-multiple-select__select .Mui-focused {
+  border-color: #0081a7 !important;
+}
+.ecp-multiple-select__form-control .ecp-multiple-select__select .MuiInputLabel-shrink {
+  color: #0081a7 !important;
+}
+
+.ecp-multiple-select__search {
+  width: 20rem !important;
+}
+.ecp-multiple-select__search .MuiOutlinedInput-root .Mui-focused {
+  border-color: #0081A7 !important;
+}
+.ecp-multiple-select__search .MuiInputBase-root {
+  border-radius: 0 4px 4px 0 !important;
+  width: 100% !important;
+}
+
+.ecp-multiple-select-chips-section {
+  margin-top: 0.5rem !important;
+}
+.ecp-multiple-select-chips-section .ecp-multiple-select__chip {
+  width: auto !important;
+  margin: 0 0.5rem 0.5rem 0;
+  color: #0B6FE2;
+  border-color: #0B6FE2 !important;
+  border-radius: 100px;
+  font-size: 0.9rem;
+}
+.ecp-multiple-select-chips-section .ecp-multiple-select__chip .MuiChip-deleteIcon {
+  color: #0B6FE2 !important;
+}
+
+.formlabel-name {
+  width: 10rem;
+  border-radius: 4px 0 0 4px !important;
+}.ECP-Breadcrumb .Breadcrumb-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 8px 0;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item {
+  height: 100%;
+  font-weight: 400;
+  padding: 0;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item .Braedcrumb-menu-items {
+  color: #0b6fe2;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item .MuiButtonBase-root {
+  padding: 0;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item .Breadcrumb-link {
+  height: 100%;
+  line-height: 100%;
+  color: #0b6fe2;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item .Breadcrumb-separator {
+  margin: 0 8px;
+}
+.ECP-Breadcrumb .Breadcrumb-list .Breadcrumb-item .Breadcrumb-current {
+  height: 1rem;
+  line-height: 100%;
+  color: black;
+  font-size: 1rem;
+}
+.ECP-Breadcrumb .Breadcrumb-extra {
+  height: 100%;
+  line-height: 100%;
+  font-size: 2rem !important;
+  font-weight: 500;
+}.radiobutton {
+  color: #595959 !important;
+}
+.radiobutton:hover {
+  background-color: rgba(0, 129, 167, 0.2) !important;
+}
+.radiobutton.Mui-checked {
+  color: #0081A7 !important;
+}.ECP-Textfield .Mui-focused {
+  border-color: #0081a7 !important;
+}
+.ECP-Textfield .hover {
+  border-color: #262626 !important;
+}.ecp-checkbox {
+  color: #595959 !important;
+}
+.ecp-checkbox:hover {
+  background-color: rgba(0, 129, 167, 0.2) !important;
+}
+.ecp-checkbox.Mui-checked {
+  color: #0081A7 !important;
+}.ECP-Select .MuiInputBase-root {
+  min-width: 120px !important;
+}
+.ECP-Select .Mui-focused {
+  border-color: #0081a7 !important;
+}
+.ECP-Select .hover {
+  border-color: #262626 !important;
+}
+.ECP-Select .MuiFormLabel-root {
+  top: -7% !important;
+}
+.ECP-Select .MuiInputLabel-shrink {
+  top: 0 !important;
+  background: white !important;
+}.dashboard-divider {
+  color: #069B53;
+  font-weight: bold;
+  margin: 0 8px;
+  font-weight: bold;
+  min-height: 64px;
+  max-height: 64px;
+}
+
+.dashboard-divider1 {
+  color: #DBB707;
+  font-weight: bold;
+  margin: 0 8px;
+  min-height: 64px;
+  max-height: 64px;
+}
+
+.dashboard-divider2 {
+  color: #D81C35 !important;
+  font-weight: bold;
+  margin: 0 8px;
+  min-height: 64px;
+  max-height: 64px;
+}
+
+.dashboard-divider3 {
+  color: #0B6FE2 !important;
+  font-weight: bold;
+  margin: 0 8px;
+  min-height: 64px;
+  max-height: 64px;
+  width: 8.509px;
+}
+
+.dashboard-font-value {
+  font-weight: bold;
+  font-size: 48px;
+  color: #333;
+}
+
+.dashboard-font-text {
+  color: #666;
+  font-size: 21px;
+}
+
+.dashboardContainer {
+  width: 95%;
+  min-height: 81px;
+  max-height: 81px;
+  border-radius: 8px;
+  border: 1px solid var(--Background-Widget-Background, #F5F5F5);
+  background: var(--ECP_Color-System-Neutral-Color-Gray-20, #FAFAFA);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+}
+
+.textTitle {
+  color: #262626;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.024px;
+  text-transform: capitalize;
+}
+
+.countcontainer {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.innerContainer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-evenly;
+}
+
+.buttonAction {
+  color: white;
+  display: flex;
+  width: fit-content;
+  padding: 6px 16px;
+  /* flex-direction: column; */
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+  border-radius: var(--borderRadius, 4px);
+  background: var(--Secondary-Color-Secondary-Color-Main, #0081A7);
+  box-shadow: 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+}
+
+.buttontext {
+  color: var(--Light-Text, #FFF);
+  /* button/medium */
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  /* 171.429% */
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.countnumber {
+  color: #262626;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.12px;
+  text-transform: capitalize;
+}
+
+.countText {
+  color: #262626;
+  font-family: Poppins;
+  font-size: 21px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25.2px;
+  /* 120% */
+  letter-spacing: 0.126px;
+}
+
+.rectangleborder {
+  border: 1px solid var(--Background-Widget-Background, #F5F5F5);
+  background: var(--Success-Color-Success-Color-Main, #069B53);
+  width: 8.509px;
+  height: 56px;
+}
+
+.recred {
+  border: 1px solid var(--Background-Widget-Background, #F5F5F5);
+  background: var(--Error-Color-Error-Color-Main, #D81C35);
+  width: 8.509px;
+  height: 56px;
+}
+
+.dashboardlevelcontainer {
+  max-height: 81px !important;
+}
+
+/* Container same like mini dashboard */
+.workload-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #f5f5f5;
+  /* matches your screenshot */
+}
+
+/* Each workload block */
+.workload-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* LEFT COLOR BAR  */
+.workload-color-bar {
+  width: 6px;
+  height: 45px;
+  border-radius: 2px;
+}
+
+/* Text wrapper */
+.workload-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title (Parallel / Serial) */
+.workload-title {
+  font-weight: 600;
+  font-size: 20px;
+  color: #000;
+}
+
+/* Description */
+.workload-description {
+  font-size: 10px;
+  color: #666;
+  line-height: 1.3;
+}
+
+/* Subtext (ID line) */
+.workload-subtext {
+  font-size: 10px;
+  color: #999;
+}
+
+/* Divider between Parallel & Serial */
+.workload-divider {
+  width: 1px;
+  height: 40px;
+  background: #dcdcdc;
+}
+
+/* Right side button */
+.workload-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+}.Pagination-component .Container-pagination .MuiButtonBase-root {
+  border: none;
+  background-color: transparent;
+}
+.Pagination-component .Container-pagination .Mui-selected {
+  background-color: #0081A7 !important;
+  color: #f5f5f5 !important;
+}
+.Pagination-component .Container-pagination .MuiPaginationItem-page:hover {
+  background-color: #52A5CF !important;
+  color: #f5f5f5 !important;
+}.container-card {
+  transition: all 0.2s ease-in-out;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 0.25rem;
+  box-shadow: 0 3px 4px 0px rgba(0, 0, 0, 0.14), 0 1px 8px 0px rgba(0, 0, 0, 0.12), 0 3px 3px -2px rgba(0, 0, 0, 0.2);
+}
+.container-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.16), 0 4px 6px 0 rgba(0, 0, 0, 0.18), 0 4px 4px -2px rgba(0, 0, 0, 0.24) !important;
+}
+.container-card .container-header {
+  height: 30%;
+  width: 100%;
+  margin-bottom: 0.35%;
+}
+.container-card .container-header .container-header-content {
+  margin: 0 2.98% 0 1.48%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container-card .container-header .container-header-content .container-header-icon {
+  height: 100%;
+  width: 11.3%;
+  display: flex;
+  align-items: center;
+}
+.container-card .container-header .container-header-content .container-header-icon .ecp-container__icon-image {
+  height: 100%;
+  width: 100%;
+}
+.container-card .container-header .container-header-content .container-header-title {
+  height: 78.94%;
+  width: 58.95%;
+  margin: 1.119% 0;
+}
+.container-card .container-header .container-header-content .container-header-title .container-title-text {
+  font-size: 1.25rem;
+  color: #000000;
+  font-weight: 500;
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.container-card .container-header .container-header-content .container-header-badge {
+  height: 57.894%;
+  width: 20.5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2.38% 0;
+}
+.container-card .container-header .container-header-content .container-header-badge .ecp-container__badge {
+  width: 1.5rem;
+}
+.container-card .container-header .container-header-content .container-header-badge .ecp-container__badge .MuiBadge-badge {
+  background: #f0f0f0 !important;
+  color: #262626 !important;
+}
+.container-card .container-footer {
+  height: 35%;
+  width: 100%;
+}
+.container-card .container-footer .container-footer-content {
+  height: 66.43%;
+  padding: 0 4.167%;
+  width: 91.66%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3.6% 0;
+}
+.container-card .container-footer .container-footer-content .container-footer-text {
+  line-height: 1.125rem !important;
+  font-size: 0.625rem !important;
+  color: rgb(140, 140, 140) !important;
+}
+.container-card .container-footer .container-footer-chip {
+  height: 32.87%;
+  width: 17.2%;
+  margin-left: 3.869%;
+  margin-bottom: 1%;
+}
+.container-card .container-footer .container-footer-chip .ecp-container__chip {
+  background-color: #003560;
+  color: #f5f5f5;
+  max-width: fit-content;
+}.ecp-dialog-title-wrap .ecp-dialog-title-text1 {
+  font-weight: 500;
+  font-size: 20px;
+}.ecp-switch.MuiSwitch-root .MuiSwitch-switchBase {
+  color: #ffffff;
+}
+.ecp-switch.MuiSwitch-root .MuiSwitch-switchBase:hover {
+  background-color: rgba(0, 129, 167, 0.2) !important;
+}
+.ecp-switch.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked {
+  color: #0081A7;
+}
+.ecp-switch.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked:hover {
+  background-color: rgba(0, 129, 167, 0.2) !important;
+}
+.ecp-switch.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track {
+  background-color: #0081A7;
+}/* ACCORDION */
+.ecp-accordion {
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1) !important;
+  border-radius: 4px !important;
+}
+.ecp-accordion .MuiAccordionSummary-root {
+  background-color: #0081A7;
+  color: #fff;
+  border-radius: 4px;
+  min-height: 40px !important;
+  align-items: center;
+}
+.ecp-accordion .MuiAccordionSummary-root.Mui-expanded {
+  background-color: #004B78;
+  color: #fff;
+  min-height: 40px !important;
+}
+.ecp-accordion .MuiAccordionSummary-root .MuiAccordionSummary-content {
+  margin: 0;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.ecp-accordion .ecpExpandIcon {
+  color: #fff;
+}
+.ecp-accordion .ecp-accordion-icon {
+  color: #fff;
+  font-size: 24px;
+}
+.ecp-accordion .ecp-accordion-icon[src] {
+  filter: brightness(0) invert(1);
+}
+.ecp-accordion .ecp-accordion-icon svg {
+  color: #fff;
+  fill: currentColor;
+}
+.ecp-accordion .accordionTitle {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.5%;
+}
+.ecp-accordion .accordionDetails {
+  background-color: #fff;
+  border-radius: 4px;
+}.ecp-bar-graph-container {
+  width: 100%;
+  max-width: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ecp-bar-graph-container .ecp-bar-graph-title-wrap {
+  display: flex;
+  justify-content: space-between;
+}
+.ecp-bar-graph-container .ecp-bar-graph-title-wrap .ecp-bar-left-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  pointer-events: none;
+}
+.ecp-bar-graph-container .ecp-bar-graph-title-wrap .ecp-bar-right-title {
+  font-size: 12px;
+  color: #8c8c8c;
+  pointer-events: none;
+}
+.ecp-bar-graph-container .ecp-graph-wrapper {
+  width: 100%;
+}.confirm-delete-modal-container .MuiPaper-root {
+  width: 444px;
+  max-width: 90vw;
+  border-radius: 8px;
+}
+.confirm-delete-modal-container .confirm-delete-modal-text-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.confirm-delete-modal-container .confirm-delete-modal-cancelbtn {
+  background-color: white;
+  color: #003560;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+}
+.confirm-delete-modal-container .confirm-delete-modal-deletebtn {
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+}.confirm-action-modal-container {
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+}
+.confirm-action-modal-container .MuiDialog-root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.confirm-action-modal-container .MuiDialog-paper {
+  max-width: 450px;
+  width: 100%;
+  margin: auto;
+}
+.confirm-action-modal-container .MuiDialogTitle-root {
+  padding: 16px 24px 8px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #1a1a1a;
+}
+
+.confirm-action-modal-text-wrap .MuiTypography-root {
+  color: #666666;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.confirm-action-modal-text-wrap .MuiTypography-root:last-child {
+  margin-bottom: 0;
+}
+
+.confirm-action-modal-cancelbtn {
+  min-width: 100px;
+  border-color: #003560 !important;
+  color: #003560 !important;
+  background-color: transparent !important;
+}
+.confirm-action-modal-cancelbtn:hover {
+  border-color: #002744 !important;
+  color: #002744 !important;
+  background-color: transparent !important;
+}
+
+.confirm-action-modal-confirmbtn {
+  min-width: 100px;
+  background-color: #D81C35;
+  color: #FFFFFF;
+}
+.confirm-action-modal-confirmbtn:hover {
+  background-color: #B71C1C;
+}.type-delete-modal-container .MuiPaper-root {
+  width: 444px;
+  max-width: 90vw;
+  border-radius: 8px;
+}
+.type-delete-modal-container .MuiPaper-root .MuiDialogContent-root {
+  padding-bottom: 16px;
+}
+.type-delete-modal-container .type-delete-modal-text-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+}
+.type-delete-modal-container .type-delete-modal-text-wrap .type-delete-word-break {
+  word-break: break-all;
+  font-size: 16px;
+}
+.type-delete-modal-container .type-delete-modal-text-wrap .type-delete-font {
+  font-size: 16px;
+}
+.type-delete-modal-container .type-delete-modal-cancelbtn {
+  background-color: white;
+  color: #003560;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+}
+.type-delete-modal-container .type-delete-modal-continuebtn {
+  background-color: #0081a7;
+  color: #f5f5f5;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+}/* this gets exported as style.css and can be used for the default theming */
+/* these are the necessary styles for React/Svelte Flow, they get used by base.css and style.css */
+.react-flow {
+  direction: ltr;
+
+  --xy-edge-stroke-default: #b1b1b7;
+  --xy-edge-stroke-width-default: 1;
+  --xy-edge-stroke-selected-default: #555;
+
+  --xy-connectionline-stroke-default: #b1b1b7;
+  --xy-connectionline-stroke-width-default: 1;
+
+  --xy-attribution-background-color-default: rgba(255, 255, 255, 0.5);
+
+  --xy-minimap-background-color-default: #fff;
+  --xy-minimap-mask-background-color-default: rgba(240, 240, 240, 0.6);
+  --xy-minimap-mask-stroke-color-default: transparent;
+  --xy-minimap-mask-stroke-width-default: 1;
+  --xy-minimap-node-background-color-default: #e2e2e2;
+  --xy-minimap-node-stroke-color-default: transparent;
+  --xy-minimap-node-stroke-width-default: 2;
+
+  --xy-background-color-default: transparent;
+  --xy-background-pattern-dots-color-default: #91919a;
+  --xy-background-pattern-lines-color-default: #eee;
+  --xy-background-pattern-cross-color-default: #e2e2e2;
+  background-color: var(--xy-background-color, var(--xy-background-color-default));
+  --xy-node-color-default: inherit;
+  --xy-node-border-default: 1px solid #1a192b;
+  --xy-node-background-color-default: #fff;
+  --xy-node-group-background-color-default: rgba(240, 240, 240, 0.25);
+  --xy-node-boxshadow-hover-default: 0 1px 4px 1px rgba(0, 0, 0, 0.08);
+  --xy-node-boxshadow-selected-default: 0 0 0 0.5px #1a192b;
+  --xy-node-border-radius-default: 3px;
+
+  --xy-handle-background-color-default: #1a192b;
+  --xy-handle-border-color-default: #fff;
+
+  --xy-selection-background-color-default: rgba(0, 89, 220, 0.08);
+  --xy-selection-border-default: 1px dotted rgba(0, 89, 220, 0.8);
+
+  --xy-controls-button-background-color-default: #fefefe;
+  --xy-controls-button-background-color-hover-default: #f4f4f4;
+  --xy-controls-button-color-default: inherit;
+  --xy-controls-button-color-hover-default: inherit;
+  --xy-controls-button-border-color-default: #eee;
+  --xy-controls-box-shadow-default: 0 0 2px 1px rgba(0, 0, 0, 0.08);
+
+  --xy-edge-label-background-color-default: #ffffff;
+  --xy-edge-label-color-default: inherit;
+  --xy-resize-background-color-default: #3367d9;
+}
+.react-flow.dark {
+  --xy-edge-stroke-default: #3e3e3e;
+  --xy-edge-stroke-width-default: 1;
+  --xy-edge-stroke-selected-default: #727272;
+
+  --xy-connectionline-stroke-default: #b1b1b7;
+  --xy-connectionline-stroke-width-default: 1;
+
+  --xy-attribution-background-color-default: rgba(150, 150, 150, 0.25);
+
+  --xy-minimap-background-color-default: #141414;
+  --xy-minimap-mask-background-color-default: rgba(60, 60, 60, 0.6);
+  --xy-minimap-mask-stroke-color-default: transparent;
+  --xy-minimap-mask-stroke-width-default: 1;
+  --xy-minimap-node-background-color-default: #2b2b2b;
+  --xy-minimap-node-stroke-color-default: transparent;
+  --xy-minimap-node-stroke-width-default: 2;
+
+  --xy-background-color-default: #141414;
+  --xy-background-pattern-dots-color-default: #555;
+  --xy-background-pattern-lines-color-default: #333;
+  --xy-background-pattern-cross-color-default: #333;
+  --xy-node-color-default: #f8f8f8;
+  --xy-node-border-default: 1px solid #3c3c3c;
+  --xy-node-background-color-default: #1e1e1e;
+  --xy-node-group-background-color-default: rgba(240, 240, 240, 0.25);
+  --xy-node-boxshadow-hover-default: 0 1px 4px 1px rgba(255, 255, 255, 0.08);
+  --xy-node-boxshadow-selected-default: 0 0 0 0.5px #999;
+
+  --xy-handle-background-color-default: #bebebe;
+  --xy-handle-border-color-default: #1e1e1e;
+
+  --xy-selection-background-color-default: rgba(200, 200, 220, 0.08);
+  --xy-selection-border-default: 1px dotted rgba(200, 200, 220, 0.8);
+
+  --xy-controls-button-background-color-default: #2b2b2b;
+  --xy-controls-button-background-color-hover-default: #3e3e3e;
+  --xy-controls-button-color-default: #f8f8f8;
+  --xy-controls-button-color-hover-default: #fff;
+  --xy-controls-button-border-color-default: #5b5b5b;
+  --xy-controls-box-shadow-default: 0 0 2px 1px rgba(0, 0, 0, 0.08);
+
+  --xy-edge-label-background-color-default: #141414;
+  --xy-edge-label-color-default: #f8f8f8;
+}
+.react-flow__background {
+  background-color: var(--xy-background-color-props, var(--xy-background-color, var(--xy-background-color-default)));
+  pointer-events: none;
+  z-index: -1;
+}
+.react-flow__container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+.react-flow__pane {
+  z-index: 1;
+  touch-action: none;
+}
+.react-flow__pane.draggable {
+    cursor: grab;
+  }
+.react-flow__pane.dragging {
+    cursor: grabbing;
+  }
+.react-flow__pane.selection {
+    cursor: pointer;
+  }
+.react-flow__viewport {
+  transform-origin: 0 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.react-flow__renderer {
+  z-index: 4;
+}
+.react-flow__selection {
+  z-index: 6;
+}
+.react-flow__nodesselection-rect:focus,
+.react-flow__nodesselection-rect:focus-visible {
+  outline: none;
+}
+.react-flow__edge-path {
+  stroke: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+  stroke-width: var(--xy-edge-stroke-width, var(--xy-edge-stroke-width-default));
+  fill: none;
+}
+.react-flow__connection-path {
+  stroke: var(--xy-connectionline-stroke, var(--xy-connectionline-stroke-default));
+  stroke-width: var(--xy-connectionline-stroke-width, var(--xy-connectionline-stroke-width-default));
+  fill: none;
+}
+.react-flow .react-flow__edges {
+  position: absolute;
+}
+.react-flow .react-flow__edges svg {
+    overflow: visible;
+    position: absolute;
+    pointer-events: none;
+  }
+.react-flow__edge {
+  pointer-events: visibleStroke;
+}
+.react-flow__edge.selectable {
+    cursor: pointer;
+  }
+.react-flow__edge.animated path {
+    stroke-dasharray: 5;
+    animation: dashdraw 0.5s linear infinite;
+  }
+.react-flow__edge.animated path.react-flow__edge-interaction {
+    stroke-dasharray: none;
+    animation: none;
+  }
+.react-flow__edge.inactive {
+    pointer-events: none;
+  }
+.react-flow__edge.selected,
+  .react-flow__edge:focus,
+  .react-flow__edge:focus-visible {
+    outline: none;
+  }
+.react-flow__edge.selected .react-flow__edge-path,
+  .react-flow__edge.selectable:focus .react-flow__edge-path,
+  .react-flow__edge.selectable:focus-visible .react-flow__edge-path {
+    stroke: var(--xy-edge-stroke-selected, var(--xy-edge-stroke-selected-default));
+  }
+.react-flow__edge-textwrapper {
+    pointer-events: all;
+  }
+.react-flow__edge .react-flow__edge-text {
+    pointer-events: none;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+  }
+/* Arrowhead marker styles - use CSS custom properties as default */
+.react-flow__arrowhead polyline {
+  stroke: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+}
+.react-flow__arrowhead polyline.arrowclosed {
+  fill: var(--xy-edge-stroke, var(--xy-edge-stroke-default));
+}
+.react-flow__connection {
+  pointer-events: none;
+}
+.react-flow__connection .animated {
+    stroke-dasharray: 5;
+    animation: dashdraw 0.5s linear infinite;
+  }
+svg.react-flow__connectionline {
+  z-index: 1001;
+  overflow: visible;
+  position: absolute;
+}
+.react-flow__nodes {
+  pointer-events: none;
+  transform-origin: 0 0;
+}
+.react-flow__node {
+  position: absolute;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  pointer-events: all;
+  transform-origin: 0 0;
+  box-sizing: border-box;
+  cursor: default;
+}
+.react-flow__node.selectable {
+    cursor: pointer;
+  }
+.react-flow__node.draggable {
+    cursor: grab;
+    pointer-events: all;
+  }
+.react-flow__node.draggable.dragging {
+      cursor: grabbing;
+    }
+.react-flow__nodesselection {
+  z-index: 3;
+  transform-origin: left top;
+  pointer-events: none;
+}
+.react-flow__nodesselection-rect {
+    position: absolute;
+    pointer-events: all;
+    cursor: grab;
+  }
+.react-flow__handle {
+  position: absolute;
+  pointer-events: none;
+  min-width: 5px;
+  min-height: 5px;
+  width: 6px;
+  height: 6px;
+  background-color: var(--xy-handle-background-color, var(--xy-handle-background-color-default));
+  border: 1px solid var(--xy-handle-border-color, var(--xy-handle-border-color-default));
+  border-radius: 100%;
+}
+.react-flow__handle.connectingfrom {
+    pointer-events: all;
+  }
+.react-flow__handle.connectionindicator {
+    pointer-events: all;
+    cursor: crosshair;
+  }
+.react-flow__handle-bottom {
+    top: auto;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 50%);
+  }
+.react-flow__handle-top {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+.react-flow__handle-left {
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+  }
+.react-flow__handle-right {
+    top: 50%;
+    right: 0;
+    transform: translate(50%, -50%);
+  }
+.react-flow__edgeupdater {
+  cursor: move;
+  pointer-events: all;
+}
+.react-flow__pane.selection .react-flow__panel {
+  pointer-events: none;
+}
+.react-flow__panel {
+  position: absolute;
+  z-index: 5;
+  margin: 15px;
+}
+.react-flow__panel.top {
+    top: 0;
+  }
+.react-flow__panel.bottom {
+    bottom: 0;
+  }
+.react-flow__panel.top.center, .react-flow__panel.bottom.center {
+      left: 50%;
+      transform: translateX(-15px) translateX(-50%);
+    }
+.react-flow__panel.left {
+    left: 0;
+  }
+.react-flow__panel.right {
+    right: 0;
+  }
+.react-flow__panel.left.center, .react-flow__panel.right.center {
+      top: 50%;
+      transform: translateY(-15px) translateY(-50%);
+    }
+.react-flow__attribution {
+  font-size: 10px;
+  background: var(--xy-attribution-background-color, var(--xy-attribution-background-color-default));
+  padding: 2px 3px;
+  margin: 0;
+}
+.react-flow__attribution a {
+    text-decoration: none;
+    color: #999;
+  }
+@keyframes dashdraw {
+  from {
+    stroke-dashoffset: 10;
+  }
+}
+.react-flow__edgelabel-renderer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  left: 0;
+  top: 0;
+}
+.react-flow__viewport-portal {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.react-flow__minimap {
+  background: var(
+    --xy-minimap-background-color-props,
+    var(--xy-minimap-background-color, var(--xy-minimap-background-color-default))
+  );
+}
+.react-flow__minimap-svg {
+    display: block;
+  }
+.react-flow__minimap-mask {
+    fill: var(
+      --xy-minimap-mask-background-color-props,
+      var(--xy-minimap-mask-background-color, var(--xy-minimap-mask-background-color-default))
+    );
+    stroke: var(
+      --xy-minimap-mask-stroke-color-props,
+      var(--xy-minimap-mask-stroke-color, var(--xy-minimap-mask-stroke-color-default))
+    );
+    stroke-width: var(
+      --xy-minimap-mask-stroke-width-props,
+      var(--xy-minimap-mask-stroke-width, var(--xy-minimap-mask-stroke-width-default))
+    );
+  }
+.react-flow__minimap-node {
+    fill: var(
+      --xy-minimap-node-background-color-props,
+      var(--xy-minimap-node-background-color, var(--xy-minimap-node-background-color-default))
+    );
+    stroke: var(
+      --xy-minimap-node-stroke-color-props,
+      var(--xy-minimap-node-stroke-color, var(--xy-minimap-node-stroke-color-default))
+    );
+    stroke-width: var(
+      --xy-minimap-node-stroke-width-props,
+      var(--xy-minimap-node-stroke-width, var(--xy-minimap-node-stroke-width-default))
+    );
+  }
+.react-flow__background-pattern.dots {
+    fill: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-dots-color-default))
+    );
+  }
+.react-flow__background-pattern.lines {
+    stroke: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-lines-color-default))
+    );
+  }
+.react-flow__background-pattern.cross {
+    stroke: var(
+      --xy-background-pattern-color-props,
+      var(--xy-background-pattern-color, var(--xy-background-pattern-cross-color-default))
+    );
+  }
+.react-flow__controls {
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--xy-controls-box-shadow, var(--xy-controls-box-shadow-default));
+}
+.react-flow__controls.horizontal {
+    flex-direction: row;
+  }
+.react-flow__controls-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 26px;
+    width: 26px;
+    padding: 4px;
+    border: none;
+    background: var(--xy-controls-button-background-color, var(--xy-controls-button-background-color-default));
+    border-bottom: 1px solid
+      var(
+        --xy-controls-button-border-color-props,
+        var(--xy-controls-button-border-color, var(--xy-controls-button-border-color-default))
+      );
+    color: var(
+      --xy-controls-button-color-props,
+      var(--xy-controls-button-color, var(--xy-controls-button-color-default))
+    );
+    cursor: pointer;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+  }
+.react-flow__controls-button svg {
+      width: 100%;
+      max-width: 12px;
+      max-height: 12px;
+      fill: currentColor;
+    }
+.react-flow__edge.updating .react-flow__edge-path {
+      stroke: #777;
+    }
+.react-flow__edge-text {
+    font-size: 10px;
+  }
+.react-flow__node.selectable:focus,
+  .react-flow__node.selectable:focus-visible {
+    outline: none;
+  }
+.react-flow__node-input,
+.react-flow__node-default,
+.react-flow__node-output,
+.react-flow__node-group {
+  padding: 10px;
+  border-radius: var(--xy-node-border-radius, var(--xy-node-border-radius-default));
+  width: 150px;
+  font-size: 12px;
+  color: var(--xy-node-color, var(--xy-node-color-default));
+  text-align: center;
+  border: var(--xy-node-border, var(--xy-node-border-default));
+  background-color: var(--xy-node-background-color, var(--xy-node-background-color-default));
+}
+.react-flow__node-input.selectable:hover, .react-flow__node-default.selectable:hover, .react-flow__node-output.selectable:hover, .react-flow__node-group.selectable:hover {
+      box-shadow: var(--xy-node-boxshadow-hover, var(--xy-node-boxshadow-hover-default));
+    }
+.react-flow__node-input.selectable.selected,
+    .react-flow__node-input.selectable:focus,
+    .react-flow__node-input.selectable:focus-visible,
+    .react-flow__node-default.selectable.selected,
+    .react-flow__node-default.selectable:focus,
+    .react-flow__node-default.selectable:focus-visible,
+    .react-flow__node-output.selectable.selected,
+    .react-flow__node-output.selectable:focus,
+    .react-flow__node-output.selectable:focus-visible,
+    .react-flow__node-group.selectable.selected,
+    .react-flow__node-group.selectable:focus,
+    .react-flow__node-group.selectable:focus-visible {
+      box-shadow: var(--xy-node-boxshadow-selected, var(--xy-node-boxshadow-selected-default));
+    }
+.react-flow__node-group {
+  background-color: var(--xy-node-group-background-color, var(--xy-node-group-background-color-default));
+}
+.react-flow__nodesselection-rect,
+.react-flow__selection {
+  background: var(--xy-selection-background-color, var(--xy-selection-background-color-default));
+  border: var(--xy-selection-border, var(--xy-selection-border-default));
+}
+.react-flow__nodesselection-rect:focus,
+  .react-flow__nodesselection-rect:focus-visible,
+  .react-flow__selection:focus,
+  .react-flow__selection:focus-visible {
+    outline: none;
+  }
+.react-flow__controls-button:hover {
+      background: var(
+        --xy-controls-button-background-color-hover-props,
+        var(--xy-controls-button-background-color-hover, var(--xy-controls-button-background-color-hover-default))
+      );
+      color: var(
+        --xy-controls-button-color-hover-props,
+        var(--xy-controls-button-color-hover, var(--xy-controls-button-color-hover-default))
+      );
+    }
+.react-flow__controls-button:disabled {
+      pointer-events: none;
+    }
+.react-flow__controls-button:disabled svg {
+        fill-opacity: 0.4;
+      }
+.react-flow__controls-button:last-child {
+    border-bottom: none;
+  }
+.react-flow__controls.horizontal .react-flow__controls-button {
+    border-bottom: none;
+    border-right: 1px solid
+      var(
+        --xy-controls-button-border-color-props,
+        var(--xy-controls-button-border-color, var(--xy-controls-button-border-color-default))
+      );
+  }
+.react-flow__controls.horizontal .react-flow__controls-button:last-child {
+    border-right: none;
+  }
+.react-flow__resize-control {
+  position: absolute;
+}
+.react-flow__resize-control.left,
+.react-flow__resize-control.right {
+  cursor: ew-resize;
+}
+.react-flow__resize-control.top,
+.react-flow__resize-control.bottom {
+  cursor: ns-resize;
+}
+.react-flow__resize-control.top.left,
+.react-flow__resize-control.bottom.right {
+  cursor: nwse-resize;
+}
+.react-flow__resize-control.bottom.left,
+.react-flow__resize-control.top.right {
+  cursor: nesw-resize;
+}
+/* handle styles */
+.react-flow__resize-control.handle {
+  width: 5px;
+  height: 5px;
+  border: 1px solid #fff;
+  border-radius: 1px;
+  background-color: var(--xy-resize-background-color, var(--xy-resize-background-color-default));
+  translate: -50% -50%;
+}
+.react-flow__resize-control.handle.left {
+  left: 0;
+  top: 50%;
+}
+.react-flow__resize-control.handle.right {
+  left: 100%;
+  top: 50%;
+}
+.react-flow__resize-control.handle.top {
+  left: 50%;
+  top: 0;
+}
+.react-flow__resize-control.handle.bottom {
+  left: 50%;
+  top: 100%;
+}
+.react-flow__resize-control.handle.top.left {
+  left: 0;
+}
+.react-flow__resize-control.handle.bottom.left {
+  left: 0;
+}
+.react-flow__resize-control.handle.top.right {
+  left: 100%;
+}
+.react-flow__resize-control.handle.bottom.right {
+  left: 100%;
+}
+/* line styles */
+.react-flow__resize-control.line {
+  border-color: var(--xy-resize-background-color, var(--xy-resize-background-color-default));
+  border-width: 0;
+  border-style: solid;
+}
+.react-flow__resize-control.line.left,
+.react-flow__resize-control.line.right {
+  width: 1px;
+  transform: translate(-50%, 0);
+  top: 0;
+  height: 100%;
+}
+.react-flow__resize-control.line.left {
+  left: 0;
+  border-left-width: 1px;
+}
+.react-flow__resize-control.line.right {
+  left: 100%;
+  border-right-width: 1px;
+}
+.react-flow__resize-control.line.top,
+.react-flow__resize-control.line.bottom {
+  height: 1px;
+  transform: translate(0, -50%);
+  left: 0;
+  width: 100%;
+}
+.react-flow__resize-control.line.top {
+  top: 0;
+  border-top-width: 1px;
+}
+.react-flow__resize-control.line.bottom {
+  border-bottom-width: 1px;
+  top: 100%;
+}
+.react-flow__edge-textbg {
+  fill: var(--xy-edge-label-background-color, var(--xy-edge-label-background-color-default));
+}
+.react-flow__edge-text {
+  fill: var(--xy-edge-label-color, var(--xy-edge-label-color-default));
+}
+.key-field .MuiInputBase-root {
+  width: 200px;
+}
+
+.value-field .MuiInputBase-root {
+  width: 300px;
+}
+
+.key-value-chip-disabled.Mui-disabled {
+  opacity: 1 !important;
+}.ecp-chart-card {
+  width: 100%;
+  height: 174px;
+  padding: 16px 0 0 0px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  border: 1px solid #f5f5f5;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: start;
+  justify-content: space-around;
+}
+
+.left-section-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding-top: 15px;
+  padding-left: 5px;
+  gap: 10px;
+}
+
+.title {
+  font-family: Poppins !important;
+  font-size: 20px;
+  font-weight: 500 !important;
+}
+
+.total-volume-container-text {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pie-chart {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding-left: 4px;
+}
+
+.right-side-legnd {
+  padding: 20px 0px 0px 17px;
+}
+.right-side-legnd .legnd-items {
+  display: flex;
+  padding-bottom: 16px;
+}
+.right-side-legnd .legnd-items .legnd-item-value {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+@media screen and (min-width: 1920px) {
+  .pie-chart {
+    padding-left: 5px;
+  }
+  .right-side-legnd {
+    padding: 28px 0px 0px 120px;
+  }
+}
+@media screen and (min-width: 1653px) {
+  .pie-chart {
+    padding-left: 0px;
+  }
+  .right-side-legnd {
+    padding: 20px 0px 0px 85px;
+  }
+}.unauthorized-dialog .unauthorized-content {
+  padding: 0;
+}/* ecp-awx app styles */
+/* ecp-awx index styles */

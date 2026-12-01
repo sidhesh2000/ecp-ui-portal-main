@@ -1,0 +1,65 @@
+.MuiTableCell-root {
+    .actionBtn {
+        background-color: #00000033;
+    }
+}
+
+#basic-button {
+    width: 200px !important;
+}
+
+.tbl-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 2% !important;
+
+    .css-uxvpzc {
+        padding-right: 0 !important
+    }
+
+    .select-page {
+        width: 5% !important;
+    }
+
+    .MuiSelect-icon {
+        padding: 0;
+        position: absolute;
+        right: 0;
+    }
+
+    fieldset {
+        border: transparent !important;
+    }
+
+    .tbl-pagination {
+        .table-pagination-text {
+            position: relative !important;
+            height: auto;
+            background: none !important;
+
+
+            .Mui-selected {
+                background-color: #0081A7;
+                color: #f5f5f5;
+            }
+
+            .MuiPaginationItem-page {
+                &:hover {
+                    background-color: #52A5CF !important;
+                    color: #f5f5f5;
+                }
+
+            }
+        }
+
+
+
+    }
+}
+.MuiTableContainer-root {
+  overflow-x: auto;
+}
+.MuiTableCell-root {
+  white-space: nowrap;
+}

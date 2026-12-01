@@ -1,0 +1,291 @@
+ .form-buttons {
+   display: flex;
+   gap: 16px;
+   align-items: center;
+   justify-content: flex-end;
+   width: 100%;
+ }
+
+ .accordion-form {
+   .ECP-Select {
+     width: 49% !important;
+
+     & .MuiInputBase-root {
+       width: 100% !important;
+     }
+   }
+ }
+
+ // Additional Ports List Component Styles
+
+ // Grid margins and spacing
+ //  .table-search-grid {
+ //    margin-top: 24px;
+ //    margin-left: 8px;
+ //  }
+
+ //  .table-grid {
+ //    margin: 0px 8px;
+ //  }
+
+ // Menu item styles
+ .delete-menu-item {
+   .delete-icon {
+     color: #D81C35;
+   }
+ }
+
+ .delete-icon {
+   color: #D81C35;
+ }
+
+ .rowDeleteIcon {
+   margin-left: 0.5rem;
+   font-size: 0.875rem;
+ }
+
+ .port-name-width {
+   width: 132px !important;
+ }
+
+ // Dialog content styles
+ .portsdelete-dialog-content {
+   padding-bottom: 1rem;
+   height: 41.02%;
+   gap: 1rem;
+   display: flex;
+   flex-direction: column;
+ }
+
+ .delete-dialog-text {
+   font-size: 1rem;
+   font-weight: 400;
+   letter-spacing: 0.15px;
+   line-height: 100%;
+   color: #000000;
+ }
+
+ .portsdelete-dialog-input {
+  // padding: 0 1.5rem 0.75rem 1.5rem;
+   height: 19.230%;
+ }
+
+ .portsfinal-delete-dialog-content {
+  // padding: 1.25rem 1.5rem;
+   height: 34.8%;
+   gap: 1rem;
+   display: flex;
+   flex-direction: column;
+ }
+
+ // Button styles
+ .cancel-button {
+  //  height: 48% !important;
+  //  width: 17%;
+   background-color: white !important;
+   color: #003560;
+   font-weight: 500 !important;
+   font-size: 0.8rem !important;
+   padding: 0.5rem 1rem !important;
+ }
+
+ .continue-button {
+  //  height: 48% !important;
+  //  width: 21% !important;
+   color: #f5f5f5;
+   font-weight: 500 !important;
+   font-size: 0.8rem !important;
+   padding: 0.5rem 1rem !important;
+
+  //  &.enabled {
+  //    background-color: #0081A7 !important;
+  //  }
+
+  //  &.disabled {
+  //    background-color: #f5f5f5;
+  //  }
+ }
+
+ .delete-button {
+  //  height: 48.387% !important;
+  //  width: 14.86%;
+   background: #D81C35;
+   color: #f5f5f5;
+   font-weight: 500 !important;
+   font-size: 0.8rem !important;
+   padding: 0.5rem 1rem !important;
+ }
+
+ .final-cancel-button {
+   height: 48.387% !important;
+   width: 16.67%;
+   background-color: white !important;
+   color: #003560;
+   font-weight: 500 !important;
+   font-size: 0.8rem !important;
+   padding: 0.5rem 1rem !important;
+ }
+
+ // Dialog container styles
+ .delete-confirmation-dialog {
+   margin: 0;
+
+   .MuiPaper-root {
+     width: 31vw;
+   }
+
+   .MuiInputBase-root {
+     width: 100%;
+   }
+ }
+
+ .final-delete-dialog {
+   margin: 0;
+
+   .MuiPaper-root {
+     width: 30.08vw;
+   }
+ }
+
+ .bulk-delete-confirmation-dialog {
+   margin: 0;
+
+   .MuiPaper-root {
+     width: 31vw;
+   }
+
+   .MuiInputBase-root {
+     width: 100%;
+   }
+ }
+
+ // Text field styles
+ .dialog-text-field {
+   width: 100%;
+ }
+
+ .create-port-form-grid {
+   display: flex;
+   flex-direction: column;
+   gap: 2rem;
+ }
+
+ .create-port-form-buttons {
+   display: flex;
+   gap: 16px;
+   align-items: center;
+   justify-content: flex-end;
+   width: 100%;
+   margin-top:24px;
+
+   .submit-btn {
+     &.enabled {
+       background-color: #0081A7;
+       color: #FFFFFF;
+
+       &:hover {
+         background-color: #006B91;
+       }
+     }
+
+     &.disabled {
+       background-color: #cccccc;
+       color: #FFFFFF;
+       cursor: not-allowed;
+
+       &:hover {
+         background-color: #cccccc;
+       }
+     }
+   }
+
+   .cancel-btn {
+     color: #003560;
+     border-color: #003560;
+   }
+ }
+
+ .create-port-field-row {
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+   gap: 1rem;
+ }
+
+ .create-port-form-row {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   gap: 1rem;
+
+   & .ECP-Select,
+   & .MuiTextField-root {
+     margin-top: 0;
+     align-self: flex-start;
+   }
+
+   & .ECP-Select .MuiInputBase-root,
+   & .MuiTextField-root .MuiInputBase-root {
+     margin-top: 0;
+   }
+ }
+
+ .create-port-form-row-start {
+   display: flex;
+   justify-content: space-between;
+   align-items: start;
+ }
+
+ .create-port-autocomplete {
+   width: 49%;
+
+   &.full-width {
+     width: 100%;
+   }
+
+   & .MuiOutlinedInput-root {
+     min-height: 80px;
+     max-height: 120px;
+
+     &.MuiInputBase-sizeSmall {
+       min-height: 80px;
+     }
+   }
+ }
+
+ .allowed-address-content {
+   width: 100%;
+ }
+
+ // Create Port Text Field styling
+ .create-port-text-field {
+   width: 49% !important;
+   margin: 0 !important;
+
+   & .MuiInputBase-root {
+     width: 100% !important;
+   }
+ }
+
+ .portal-checkbox {
+   margin: 0px !important
+ }
+
+ // Table scroll handling
+ .table-scroll-handling {
+   height: calc(100vh - 200px);
+   max-height: calc(100vh - 200px);
+   overflow-y: auto;
+   overflow-x: hidden;
+   padding: 0;
+   margin: 0;
+   position: relative;
+   width: 100%;
+ }
+
+ .portlist-container {
+   padding: 1rem;
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+ }

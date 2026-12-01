@@ -1,0 +1,115 @@
+.launch-instance-stepper {
+    background: #F5F5F5;
+    position: absolute;
+    border-top: 1px solid #e6e6e6;
+    padding-top: 10px;
+    box-shadow: 0px 2px 4px 0px #00000040;
+    width: 99.5%;
+    transform: translateX(-1.24%);
+    z-index: 9;
+
+    .launch-instance-content {
+        margin: 0 auto;
+        margin-left: 16.18rem;
+        margin-right: 16.18rem;
+    }
+}
+
+.launch-instance-left-menu {
+    background: #F5F5F5;
+    position: relative;
+    top: -15px;
+    right: 16px;
+    z-index: 1;
+    border-right: 1px solid #e6e6e6;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.2509803922);
+    height: calc(100vh - 288px);
+}
+
+.badge-container {
+    margin: 0 8px;
+    padding: 2px 7px;
+    background: rgb(0, 129, 167);
+    border-radius: 19px;
+    color: #fff;
+    font-size: 12px;
+    position: relative;
+    bottom: 1px;
+}
+
+.available-table-search-box {
+    margin-top: 10px;
+}
+
+.right-description-container {
+    padding: 10px;
+    margin: 20px;
+    background: #dcdcdc;
+    border: 1px solid #5f5f5f;
+    border-radius: 5px;
+
+    .right-description {
+        font-size: 10px;
+        margin-top: 10px;
+    }
+}
+
+.stepper-instance-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+//---Removed the onClick functionality from the stepper as per the requirement.---
+// .stepper-instance-icon:hover {
+//   background-color: #32b2ca;
+// }
+// // Add hover effect on label when hovering over the icon or step
+// .stepper-instance-icon:hover ~ .instance-creation-step-label,
+// .MuiStepLabel-root:hover .instance-creation-step-label {
+//   color: #32b2ca !important;
+// }
+.complete {
+    background: #00b140;
+}
+
+.selected {
+    background: rgb(0, 129, 167);
+}
+
+.incomplete {
+    background: #9a9a9a;
+}
+
+.complete-error {
+    background: #f00;
+}
+
+.instance-creation-step-label {
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.6);
+
+    &.active {
+        color: rgb(0, 129, 167) !important;
+    }
+  &.errorlabel {
+    color: #f00;
+  }
+  &.completedlabel {
+    color: #00b140;
+  }
+}
+
+// .instance-creation-step-label:hover {
+//   color: #32b2ca !important;
+// }
+// Reverse hover effect - when hovering over label, change the icon too
+// .MuiStepLabel-root:hover .stepper-instance-icon {
+//   background-color: #32b2ca !important;
+
+// }

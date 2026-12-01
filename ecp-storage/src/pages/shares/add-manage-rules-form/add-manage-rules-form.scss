@@ -1,0 +1,59 @@
+.create-share-form-buttons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+
+    .submit-btn {
+        &.enabled {
+            background-color: #0081A7;
+            color: #FFFFFF;
+
+            &:hover {
+                background-color: #006B91;
+            }
+        }
+
+        &.disabled {
+            background-color: #cccccc;
+            color: #FFFFFF;
+            cursor: not-allowed;
+
+            &:hover {
+                background-color: #cccccc;
+            }
+        }
+    }
+
+    .cancel-btn {
+        color: #003560;
+        border-color: #003560;
+    }
+}
+
+.text-field-width {
+    margin: 0px !important;
+    width: 100%;
+    min-width: 100%;
+
+    .MuiInputBase-root {
+        min-width: 100%;
+        width: 100% !important;
+    }
+}
+
+.mainContainer {
+    margin-top: 1rem;
+}
+
+.policy-rule-description {
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0.4%;
+    text-transform: capitalize;
+    color: #8C8C8C;
+    margin-top: 1.5rem;
+}

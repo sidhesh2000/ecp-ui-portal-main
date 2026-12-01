@@ -1,0 +1,54 @@
+.ecp-top-header{ padding-left:24px; padding-right:24px; box-sizing:border-box; }
+.ecp-header-inner{ padding-left:0; padding-right:0 }
+
+/* Theme dropdown minimal styling */
+.ecp-theme-button{
+  background: transparent;
+  color: #ffffff; /* force readable white text */
+  border: 1px solid rgba(255,255,255,0.12);
+  padding:6px 12px;
+  border-radius:8px;
+  text-transform:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-width:140px;
+}
+.ecp-theme-button:hover{
+  background: rgba(255,255,255,0.04);
+}
+.ecp-theme-button:focus{
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+}
+.ecp-theme-button .MuiButton-endIcon{ color: #ffffff }
+
+/* Ensure menu items are readable on dark header */
+.ecp-top-header .MuiPaper-root { background: var(--header-bg); color: var(--header-text); }
+.ecp-top-header .MuiMenuItem-root { color: var(--header-text) }
+
+/* Force white text for the Change Theme button and its icons to override MUI defaults */
+.ecp-top-header .ecp-theme-button,
+.ecp-top-header .ecp-theme-button .MuiButton-label,
+.ecp-top-header .ecp-theme-button .MuiButton-startIcon,
+.ecp-top-header .ecp-theme-button .MuiButton-endIcon {
+  color: #ffffff !important;
+}
+
+/* Logout button hover effect */
+.ecp-top-header .ecp-logout-button {
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+  text-transform: none;
+}
+.ecp-top-header .ecp-logout-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(2,6,23,0.12);
+  background: rgba(255,255,255,0.04);
+}
+
+@media (min-width:2560px){
+  .ecp-top-header{ padding-left:24px; padding-right:24px }
+  .ecp-header-inner{ max-width:3200px; margin:0 auto; width:100% }
+}
+
+/* Compact header items to reduce left/right perceived gap on ultra-wide displays */
+.ecp-top-header .MuiToolbar-root{ padding-left:0; padding-right:0 }

@@ -1,0 +1,26 @@
+
+.not-found-page-grid-wrap{
+     height: calc(100vh - 200px);
+
+     .not-found-page-box-wrap{
+         height:100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          gap:32px;
+
+          .not-found-page-txt{
+            font-weight:700;
+            font-size:20px;
+          }
+          .dashborad-navigate-btn{
+            background-color: #1976d2;
+            color: white;
+
+            & :hover{
+               background-color: #1b74d3;
+            }
+          }
+     }
+}

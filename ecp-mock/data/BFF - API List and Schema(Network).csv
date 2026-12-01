@@ -1,0 +1,1204 @@
+Module,Method,Endpoint,Description,Parameters,Response
+Network,GET,/neutron/networks,List Networks,,"
+{
+  ""data"": [
+    {
+      ""id"": ""0b76d5d4-24c7-430c-82ae-dad66e867269"",
+      ""name"": ""Netapp-TCSECP-Net"",
+      ""subnets_associated"": ""aff3d50e-2a2e-480e-b12b-1757c5986170 172.16.32.0/24"",
+      ""shared"": ""Yes"",
+      ""external"": ""No"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""id"": ""864269cb-7aaa-4b3d-9f2c-ce1dc3567609"",
+      ""name"": ""Test TF1"",
+      ""subnets_associated"": ""02852734-ba37-47d3-b68a-0a660747b526 172.17.13.0/24"",
+      ""shared"": ""Yes"",
+      ""external"": ""Yes"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    }...
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Networks fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": {
+    ""total"": 50,
+    ""cache"": {
+      ""last_updated"": ""2025-10-23T09:12:02.030601+00:00""
+    }
+  }
+}"
+Network,GET,/neutron/networks/{network_id},Network Detail,network_id(mandatory),"{
+  ""data"": {
+      ""name"": ""Netapp-TCSECP-Net"",
+      ""id"": ""0b76d5d4-24c7-430c-82ae-dad66e867269"",
+      ""project_id"": ""74165428af504b0281cc69a25633b8d7"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP"",
+      ""shared"": ""Yes"",
+      ""external_network"": ""No"",
+      ""mtu"": ""Unknown""
+    },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Network detail fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": null
+}"
+Network,GET,/neutron/subnets/{network_id},List Subnet for Network,network_id(mandatory),"{
+  ""data"": [
+    {
+      ""id"": ""4ee2ea13-4254-452e-b26f-8665ad7b4a39"",
+      ""name"": ""automation_test_subnet"",
+      ""network_address"": ""10.10.170.0/24"",
+      ""ip_version"": ""IPv4"",
+      ""gateway_ip"": ""10.10.170.1""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Subnets fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-12-08T03:34:32.964116+00:00""
+    }
+  }
+}"
+Network,GET,/neutron/subnets/{subnet_id}/detail,Subnet Detail,subnet_id(mandatory),"{
+  ""data"": {
+      ""name"": ""aff3d50e-2a2e-480e-b12b-1757c5986170"",
+      ""id"": ""aff3d50e-2a2e-480e-b12b-1757c5986170"",
+      ""project_id"": ""74165428af504b0281cc69a25633b8d7"",
+      ""network_name"": ""Netapp-TCSECP-Net"",
+      ""network_id"": ""0b76d5d4-24c7-430c-82ae-dad66e867269"",
+      ""subnet_pool"": ""None"",
+      ""ip_version"": ""IPv4"",
+      ""cidr"": ""172.16.32.0/24"",
+      ""ip_allocation_pools"": ""Start 172.16.32.21 - End 172.16.32.240"",
+      ""gateway_ip"": ""172.16.32.1"",
+      ""dhcp_enabled"": ""Yes"",
+      ""additional_routes"": ""None"",
+      ""dns_name_servers"": ""None""
+    },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Subnet detail fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/ports/{network_id},List Port for Network,network_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""octavia-lb-8b14fb03-ff7c-4a38-88f3-48bba190137a"",
+      ""id"": ""4a17d5d4-cc7a-4724-95cc-99961cd44233"",
+      ""fixed_ips"": ""172.16.32.36"",
+      ""mac_address"": ""02:4a:17:d5:d4:cc"",
+      ""attached_device"": ""Octavia"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""DOWN""
+    },
+    {
+      ""name"": ""8fa0c6e9-af82-40a9-89d7-6380cc82631a"",
+      ""id"": ""8fa0c6e9-af82-40a9-89d7-6380cc82631a"",
+      ""fixed_ips"": ""172.16.32.23"",
+      ""mac_address"": ""02:8f:a0:c6:e9:af"",
+      ""attached_device"": ""compute:zone1"",
+      ""status"": ""ACTIVE"",
+      ""admin_state"": ""UP""
+    }...
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Ports fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": {
+    ""total"": 14,
+    ""cache"": {
+      ""last_updated"": ""2025-10-23T09:19:36.757967+00:00""
+    }
+  }
+}"
+Network,GET,/neutron/ports/{port_id}/detail,Port Detail,port_id(mandatory),"{
+  ""data"": {
+      ""name"": ""8fa0c6e9-af82-40a9-89d7-6380cc82631a"",
+      ""id"": ""8fa0c6e9-af82-40a9-89d7-6380cc82631a"",
+      ""network_name"": ""Netapp-TCSECP-Net"",
+      ""network_id"": ""0b76d5d4-24c7-430c-82ae-dad66e867269"",
+      ""project_id"": ""d81b21feb06b414e97d2c7aead044cf0"",
+      ""mac_address"": ""02:8f:a0:c6:e9:af"",
+      ""status"": ""Active"",
+      ""admin_state"": ""UP"",
+      ""port_security_enabled"": ""True"",
+      ""dns_name"": ""None"",
+      ""dns_assignment"": [
+        ""None""
+      ],
+      ""fixed_ips"": [
+        {
+          ""ip_address"": ""172.16.32.23"",
+          ""subnet_id"": ""aff3d50e-2a2e-480e-b12b-1757c5986170""
+        }
+      ],
+      ""attached_device"": [
+        {
+          ""attached_device_owner"": ""compute:zone1"",
+          ""attached_device_id"": ""c60bbb91-2865-47cd-9f83-d847ec20fc29""
+        }
+      ],
+      ""security_groups"": [
+        {
+          ""name"": ""default"",
+          ""rules"": [
+            ""ALLOW IPv4 any to 0.0.0.0/0"",
+            ""ALLOW IPv6 any to ::/0"",
+            ""ALLOW IPv4 icmp/ICMP from 0.0.0.0/0"",
+            ""ALLOW IPv4 0-65535/TCP from 0.0.0.0/0"",
+            ""ALLOW IPv4 0-65535/UDP from 0.0.0.0/0"",
+            ""ALLOW IPv4 0-65535/UDP to 0.0.0.0/0"",
+            ""ALLOW IPv4 0-65535/TCP to 0.0.0.0/0""
+          ]
+        }
+      ],
+      ""allowed_address_pairs"": [
+        {
+          ""ip_address_or_cidr"": ""-"",
+          ""mac_address"": ""-""
+        }
+      ],
+      ""vnic_type"": ""Normal""
+    },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Port detail fetched successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/create_port,Create Port,"port_id, subnet_id(mandatory)
+
+ip_mode: unspecified, subnet, fixed
+
+{
+  ""network_id"": ""string"",
+  ""name"": ""string"",
+  ""admin_state_up"": true,
+  ""ip_mode"": ""unspecified"",
+  ""subnet_id"": ""string"",
+  ""fixed_ip_address"": ""string"",
+  ""mac_address"": ""string"",
+  ""port_security_enabled"": true,
+  ""vnic_type"": ""string"",
+  ""security_groups"": [
+    ""string""
+  ]
+}
+
+Example
+Subnet:
+{
+    ""network_id"": ""e4197de0-826f-48bb-b96d-22f0622cffc7"",
+    ""name"": ""app-port"",
+    ""admin_state_up"": true,
+    ""ip_mode"": ""subnet"",
+    ""subnet_id"": ""09ba5e56-a600-495e-8d34-32b92b85d7fb"",
+    ""mac_address"": null,
+    ""port_security_enabled"": true,
+    ""vnic_type"": ""normal"",
+    ""security_groups"": [
+      ""a593117c-d233-4a4a-9829-7e85a2225544"",
+      ""b67bc9b7-f987-4a64-b625-4cc64dc77c5d""
+    ]
+  }
+Fixed:
+{
+    ""network_id"": ""166cbc70-621d-4e0d-a256-bec7b9c07efc"",
+    ""name"": ""app-port"",
+    ""admin_state_up"": true,
+    ""ip_mode"": ""fixed"",
+    ""fixed_ip"": ""10.21.22.34"",
+    ""mac_address"": null,
+    ""port_security_enabled"": true,
+    ""vnic_type"": ""normal"",
+    ""security_groups"": [
+      ""8a5c9d0a-f178-4f9c-ba40-bbcdc9c9babb"",
+      ""bcd1f8f5-c357-4925-9f1b-3b2618ad15d6""
+    ]
+  }
+Unspecified:
+{
+    ""network_id"": ""166cbc70-621d-4e0d-a256-bec7b9c07efc"",
+    ""name"": ""app-port"",
+    ""admin_state_up"": true,
+    ""ip_mode"": ""unspecified"",
+    ""mac_address"": null,
+    ""port_security_enabled"": true,
+    ""vnic_type"": ""normal"",
+    ""security_groups"": [
+      ""8a5c9d0a-f178-4f9c-ba40-bbcdc9c9babb"",
+      ""bcd1f8f5-c357-4925-9f1b-3b2618ad15d6""
+    ]
+  }","{
+  ""data"": {
+    ""id"": ""392cc966-a4b6-4f3a-ae5d-19a672a0c556"",
+    ""name"": ""app-port""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Port created successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/edit_port/{port_id},Edit Port,"port_id(mandatory)
+{
+  ""name"": ""string"",
+  ""admin_state_up"": true,
+  ""vnic_type"": ""string"",
+  ""port_security_enabled"": true,
+  ""add_sg"": [
+    ""string""
+  ],
+  ""remove_sg"": [
+    ""string""
+  ]
+}
+
+Example
+{
+  ""name"": ""app-test"",
+  ""admin_state_up"": true,
+  ""vnic_type"": ""normal"",
+  ""port_security_enabled"": true,
+  ""add_sg"": [
+    ""b67bc9b7-f987-4a64-b625-4cc64dc77c5d""
+  ],
+  ""remove_sg"": [
+    ""64815a77-33d7-47c6-8415-25f5b1e1b53e""
+  ]
+}","{
+  ""data"": {
+    ""id"": ""392cc966-a4b6-4f3a-ae5d-19a672a0c556"",
+    ""name"": ""app-test""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Port updated successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/port/allowed_address_pair,Add Allowed Address Pair,"{
+  ""port_id"": ""string"",
+  ""ip_address"": ""string"",
+  ""mac_address"": ""string""
+}
+
+Example:
+{
+  ""port_id"": ""b7e17898-39cd-4eca-8ec4-0cb1992af6b2"",
+  ""ip_address"": ""172.12.10.93"",
+  ""mac_address"": """"
+}","{
+  ""data"": {
+    ""id"": ""b7e17898-39cd-4eca-8ec4-0cb1992af6b2"",
+    ""name"": ""app-port"",
+    ""allowed_address_pair"": {
+      ""ip_address"": ""172.12.10.93"",
+      ""mac_address"": null
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Allowed address pair added successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/port/allowed_address_pair/delete,Delete Allowed Address Pair,"{
+  ""port_id"": ""string"",
+  ""ip_address"": ""string"",
+  ""mac_address"": ""string""
+}
+
+Example:
+{
+  ""port_id"": ""b7e17898-39cd-4eca-8ec4-0cb1992af6b2"",
+  ""ip_address"": ""172.12.10.93"",
+  ""mac_address"": """"
+}","{
+  ""data"": {
+    ""id"": ""b7e17898-39cd-4eca-8ec4-0cb1992af6b2"",
+    ""name"": ""app-port"",
+    ""allowed_address_pair"": {
+      ""ip_address"": ""172.12.10.93"",
+      ""mac_address"": null
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Allowed address pair deleted successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/port/allowed_address_pair/bulk_delete,Delete Multiple Allowed Address Pair,"{
+  ""port_id"": ""string"",
+  ""pairs"": [
+    {
+      ""ip_address"": ""string"",
+      ""mac_address"": ""string""
+    }
+  ]
+}
+
+Example:
+{
+  ""port_id"": ""b7e17898-39cd-4eca-8ec4-0cb1992af6b2"",
+  ""pairs"": [
+    {
+      ""ip_address"": ""172.12.10.95"",
+      ""mac_address"": """"
+    },
+    {
+      ""ip_address"": ""172.12.10.195"",
+      ""mac_address"": """"
+    }
+  ]
+}","{
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Deleted 2 allowed address pair(s)""
+  },
+  ""error"": null
+}"
+Network,DELETE,/neutron/port/{port_id},Delete Port,port_id(mandatory),"{
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Port deleted successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/ports/delete,Delete Multiple Ports,"{
+  ""port_ids"": [
+    ""392cc966-a4b6-4f3a-ae5d-19a672a0c556"",
+    ""e0b9f458-dcf4-4d62-ab43-d51e5b25c088""
+  ]
+}","{
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Deleted 2 port(s)""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/router,List Routers,,"{
+  ""data"": [
+    {
+      ""id"": ""b37af5ba-03d9-47f6-83fe-5a1bf857d4b7"",
+      ""name"": ""default"",
+      ""status"": ""Active"",
+      ""external_network"": ""Yes"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""id"": ""5217c79e-d132-40ff-9ee7-ef68b00916b1"",
+      ""name"": ""testrouter"",
+      ""status"": ""Active"",
+      ""external_network"": ""No"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""id"": ""bb0993a8-2ba4-4ad3-a529-1a47054eeb2b"",
+      ""name"": ""Automation_EXT_Router"",
+      ""status"": ""Active"",
+      ""external_network"": ""Yes"",
+      ""admin_state"": ""UP""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Routers fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": {
+    ""total"": 3,
+    ""cache"": {
+      ""last_updated"": ""2025-10-23T08:11:06.599576+00:00""
+    }
+  }
+}"
+Network,GET,/neutron/router/{router_id}/detail,Router Detail,router_id(mandatory),"{
+  ""data"": {
+    ""name"": ""test"",
+    ""id"": ""a874ba4a-a449-47ed-8a5a-069abb56c054"",
+    ""description"": ""-"",
+    ""project_id"": ""a6894f0d54a34a1f83ef866015e42aba"",
+    ""status"": ""Active"",
+    ""admin_state"": ""UP"",
+    ""external_gateway"": {
+      ""network_name"": ""Floating-IP"",
+      ""network_id"": ""0755b084-da89-4beb-a3d7-17410b44d2d0"",
+      ""external_fixed_ips"": [],
+      ""snat"": ""Enabled""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Router detail fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/router/{router_id}/interfaces,Interface Detail for Router,router_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""78fe6c76-8e79-40bf-80c2-730fcbefeba5"",
+      ""fixed_ips"": ""10.0.0.1"",
+      ""status"": ""Active"",
+      ""type"": ""Interface"",
+      ""admin_state"": ""UP""
+    },
+    {
+      ""name"": ""e27b9258-b773-485e-a5e5-7a7a9edefbcb"",
+      ""fixed_ips"": ""192.168.0.1"",
+      ""status"": ""Active"",
+      ""type"": ""Interface"",
+      ""admin_state"": ""UP""
+    },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Router interfaces fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/security-groups,List Security Group,,"{
+  ""data"": [
+    {
+      ""name"": ""default"",
+      ""security_group_id"": ""8a95fbdb-ad5e-45d3-a0cd-426c222e8f9f"",
+      ""description"": ""Default security group""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Security groups fetched successfully""
+  },
+  ""error"": null,
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-23T09:48:16.707207+00:00""
+    }
+  }
+}"
+Network,GET,/neutron/security-groups/{sg_id}/rules,List Security Group Rule of SG,sg_id(mandatory),"{
+  ""data"": [
+    {
+      ""direction"": ""Egress"",
+      ""ether_type"": ""IPv4"",
+      ""ip_protocol"": ""ANY"",
+      ""port_range"": ""0-65535"",
+      ""remote_ip_prefix"": ""0.0.0.0/0"",
+      ""remote_security_group"": ""-"",
+      ""description"": ""-""
+    },
+    {
+      ""direction"": ""Egress"",
+      ""ether_type"": ""IPv6"",
+      ""ip_protocol"": ""ANY"",
+      ""port_range"": ""0-65535"",
+      ""remote_ip_prefix"": ""::/0"",
+      ""remote_security_group"": ""-"",
+      ""description"": ""-""
+    }...
+  ],
+  ""status"": {
+   ""total"": 8,
+    ""code"": 200,
+    ""message"": ""Security group rules fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/floating-ips,List Floating IP,,"{
+  ""data"": [
+    {
+      ""address"": ""172.10.10.167"",
+      ""description"": """",
+      ""mapped_fixed_ip_address"": ""raghul-kubetest 172.16.32.43"",
+      ""pool"": ""Floating-IP"",
+      ""status"": ""Active""
+    },
+    {
+      ""address"": ""172.10.15.100"",
+      ""description"": """",
+      ""mapped_fixed_ip_address"": ""HP-PCAI-Ubuntu-Server"",
+      ""pool"": ""Automation_FloatingIP"",
+      ""status"": ""Active""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 12,
+    ""cache"": {
+      ""last_updated"": ""2025-10-23T10:33:47.098832+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IPs fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/floating-ips/associate/ports,List Ports Associated,,"{
+  ""data"": [
+    {
+      ""port_id"": ""e28a24e2-3923-483a-ae81-ad3d4c67779c"",
+      ""server_id"": ""a2135a59-7d05-4ae3-b0ca-fee9f2380ae0"",
+      ""server_name"": ""aswini-test"",
+      ""ip_address"": ""172.16.32.40"",
+      ""label"": ""aswini-test: 172.16.32.40""
+    },
+    {
+      ""port_id"": ""cf2b8d41-d8b8-47da-826c-946b280b78b5"",
+      ""server_id"": ""ac6764ee-94da-4e5f-a590-7731ba82d703"",
+      ""server_name"": ""aswini-demo-2"",
+      ""ip_address"": ""172.16.32.51"",
+      ""label"": ""aswini-demo-2: 172.16.32.51""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Ports fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/floating-ips/pools,List External Network Pools,,"{
+  ""data"": [
+    {
+      ""id"": ""836ad91f-0db9-4ebb-aec6-85a4c57370dd"",
+      ""name"": ""octavia""
+    },
+    {
+      ""id"": ""6477ee3b-4e1e-4761-8e35-334221c092d6"",
+      ""name"": ""test-trove-db-net""
+    },
+    {
+      ""id"": ""0c2fc235-4224-481f-83ec-6a248e7d490a"",
+      ""name"": ""Magnum-Test""
+    },
+    {
+      ""id"": ""280022e5-fc2c-4beb-9e88-84d69b944a1a"",
+      ""name"": ""External-API""
+    },
+    {
+      ""id"": ""864269cb-7aaa-4b3d-9f2c-ce1dc3567609"",
+      ""name"": ""Test TF1""
+    },
+    {
+      ""id"": ""0755b084-da89-4beb-a3d7-17410b44d2d0"",
+      ""name"": ""Floating-IP""
+    },
+    {
+      ""id"": ""3f7faf39-dd59-4150-8104-ecc48af604be"",
+      ""name"": ""TT-FLOAT""
+    },
+    {
+      ""id"": ""2986dabb-284a-414a-9215-5b1b65d69bca"",
+      ""name"": ""ovn-octavia-preprod""
+    },
+    {
+      ""id"": ""5388b2a8-fe9a-4e65-8247-a9634775af16"",
+      ""name"": ""ovn-external-api-preprod""
+    },
+    {
+      ""id"": ""d9e3b0f2-5531-4802-9340-04b355a1e1ea"",
+      ""name"": ""ovn-juju-external""
+    },
+    {
+      ""id"": ""cfce7380-c171-4fe8-bd9f-b8c0f36945ef"",
+      ""name"": ""ovn-juju-flat""
+    },
+    {
+      ""id"": ""b24ed4d6-33fc-4cea-abc2-fcd9103f2c76"",
+      ""name"": ""Ironic-Provision-Network""
+    },
+    {
+      ""id"": ""86227fb5-3578-4d81-b274-8980cec7c3d0"",
+      ""name"": ""Trove-Mgmt1""
+    },
+    {
+      ""id"": ""5b06cc96-67ce-4082-a182-ecdc57ea472f"",
+      ""name"": ""ovn-magnum-admin-preprod""
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""External networks fetched successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/floating-ips/allocate,Allocate Floating IP,"{
+  ""pool_id"": ""string"",
+  ""description"": ""string""
+}
+
+Example
+{
+  ""pool_id"": ""0755b084-da89-4beb-a3d7-17410b44d2d0"",
+  ""description"": ""aswini-test""
+}","{
+  ""data"": {
+    ""address"": ""172.10.10.213""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP allocated successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/floating-ips/associate,Associate Floating IP,"{
+  ""floating_ip_address"": ""string"",
+  ""port_id"": ""string""
+}
+
+Example
+{
+  ""floating_ip_address"": ""172.10.10.213"",
+  ""port_id"": ""cf2b8d41-d8b8-47da-826c-946b280b78b5""
+}","{
+  ""data"": {
+    ""address"": ""172.10.10.213""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP associated successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/floating-ips/disassociate,Disassociate Floating IP,"{
+  ""floating_ip_address"": ""string""
+}
+
+Example
+{
+  ""floating_ip_address"": ""172.10.10.213""
+}","{
+  ""data"": {
+    ""address"": ""172.10.10.213""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP disassociated successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/floating-ips/release,Release Floating IP,"{
+  ""floating_ip_address"": ""string""
+}
+
+Example
+{
+  ""floating_ip_address"": ""172.10.10.213""
+}","{
+  ""data"": {
+    ""address"": ""172.10.10.213""
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Floating IP released successfully""
+  },
+  ""error"": null
+}"
+Network,POST,/neutron/floating-ips/release/bulk,Release Multiple Floating IP,"{
+  ""floating_ip_addresses"": [
+    ""string""
+  ]
+}
+
+Example
+{
+  ""floating_ip_addresses"": [
+    ""172.10.10.39"", ""172.10.10.206""
+  ]
+}","{
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Released 2 floating IP(s)""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/loadbalancers,List Loadbalancers,,"{
+  ""data"": [
+    {
+      ""name"": ""aswini_lb"",
+      ""ip_address"": ""192.168.0.56"",
+      ""availability_zone"": ""-"",
+      ""operating_status"": ""Online"",
+      ""provisioning_status"": ""Error"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""86b84ae5-8df3-4f1d-82d2-1c0c2c1c79b6"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-01-08T07:46:04"",
+      ""updated_at"": ""2025-10-26T15:40:42"",
+      ""description"": """",
+      ""network_id"": ""e4197de0-826f-48bb-b96d-22f0622cffc7"",
+      ""subnet_id"": ""09ba5e56-a600-495e-8d34-32b92b85d7fb"",
+      ""port_id"": ""280ddd77-a964-45a7-a8d6-a1b396d8f053"",
+      ""flavor_id"": null,
+      ""provider"": ""amphora"",
+      ""floating_ip"": null
+    },
+    {
+      ""name"": ""test"",
+      ""ip_address"": ""192.168.0.49"",
+      ""availability_zone"": ""-"",
+      ""operating_status"": ""Online"",
+      ""provisioning_status"": ""Error"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""bc1172d7-2fae-48cf-8067-5e7a42f81698"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-01-15T10:40:56"",
+      ""updated_at"": ""2025-10-26T15:40:43"",
+      ""description"": """",
+      ""network_id"": ""e4197de0-826f-48bb-b96d-22f0622cffc7"",
+      ""subnet_id"": ""09ba5e56-a600-495e-8d34-32b92b85d7fb"",
+      ""port_id"": ""6067b566-c74d-47c2-948f-f3f9a00f605d"",
+      ""flavor_id"": null,
+      ""provider"": ""amphora"",
+      ""floating_ip"": null
+    },
+    {
+      ""name"": ""aswini"",
+      ""ip_address"": ""192.168.0.41"",
+      ""availability_zone"": ""-"",
+      ""operating_status"": ""Error"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""438a8a0d-9969-40b9-ae9b-638c70ca2e50"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-26T15:40:10"",
+      ""updated_at"": ""2025-10-26T15:55:35"",
+      ""description"": """",
+      ""network_id"": ""e4197de0-826f-48bb-b96d-22f0622cffc7"",
+      ""subnet_id"": ""09ba5e56-a600-495e-8d34-32b92b85d7fb"",
+      ""port_id"": ""dc313c0c-3d3c-4866-be86-fe863a030fe6"",
+      ""flavor_id"": null,
+      ""provider"": ""amphora"",
+      ""floating_ip"": null
+    }
+  ],
+  ""meta"": {
+    ""total"": 3,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T08:53:43.367037+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Load balancers fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/loadbalancers/{lb_id}/listeners,List Listeners for LB,lb_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""aswini-test"",
+      ""protocol"": ""UDP"",
+      ""protocol_port"": ""80"",
+      ""default_pool"": ""-"",
+      ""operating_status"": ""Online"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""0d952c97-76af-4360-9476-c2c0dbd9c59b"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""description"": """",
+      ""created_at"": ""2025-01-14T16:21:22"",
+      ""updated_at"": ""2025-01-14T16:21:28"",
+      ""connection_limit"": ""Unlimited"",
+      ""insert_headers"": {},
+      ""client_data_timeout"": ""50000"",
+      ""member_connect_timeout"": ""5000"",
+      ""member_data_timeout"": ""50000"",
+      ""tcp_inspect_timeout"": ""0""
+    },
+    {
+      ""name"": ""aswini-test"",
+      ""protocol"": ""TCP"",
+      ""protocol_port"": ""22"",
+      ""default_pool"": ""-"",
+      ""operating_status"": ""Online"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""9834998e-e99c-4f45-bad9-8c7a4f139e1a"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""description"": """",
+      ""created_at"": ""2025-01-14T16:28:49"",
+      ""updated_at"": ""2025-01-14T16:28:58"",
+      ""connection_limit"": ""Unlimited"",
+      ""insert_headers"": {},
+      ""client_data_timeout"": ""40000"",
+      ""member_connect_timeout"": ""50"",
+      ""member_data_timeout"": ""500"",
+      ""tcp_inspect_timeout"": ""0""
+    }
+  ],
+  ""meta"": {
+    ""total"": 2,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T08:54:55.739810+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Listeners fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/loadbalancers/{lb_id}/pools,List Pools for LB,lb_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""21b726b1-e7f4-436b-8ccf-7424ecfbd013"",
+      ""protocol"": ""HTTP"",
+      ""algorithm"": ""ROUND_ROBIN"",
+      ""listeners"": ""81b7e10d-d672-4711-9077-fa21a3b31862"",
+      ""operating_status"": ""Error"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""21b726b1-e7f4-436b-8ccf-7424ecfbd013"",
+      ""description"": """",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-26T15:41:37"",
+      ""updated_at"": ""2025-10-26T15:55:35"",
+      ""session_persistence"": ""None"",
+      ""health_monitor_id"": ""24ef2d58-3eac-4b21-94ac-2f74fa4c6972""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T08:57:23.888418+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Pools fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/pools/{pool_id}/healthmonitor,List Pool Healthmonitor,pool_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""None"",
+      ""id"": ""24ef2d58-3eac-4b21-94ac-2f74fa4c6972"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-26T15:41:45"",
+      ""updated_at"": ""2025-10-26T15:41:46"",
+      ""type"": ""HTTP"",
+      ""delay"": ""5"",
+      ""timeout"": ""5"",
+      ""max_retries"": ""3"",
+      ""max_retries_down"": ""3"",
+      ""http_method"": ""GET"",
+      ""url_path"": ""/"",
+      ""expected_codes"": ""200"",
+      ""admin_state_up"": ""Up""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T11:30:05.043341+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Health monitor fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/pools/{pool_id}/members,List Pool Members,pool_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""raghul-new-net"",
+      ""address"": ""192.168.0.11"",
+      ""protocol_port"": ""8000"",
+      ""weight"": ""1"",
+      ""operating_status"": ""Error"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""de927641-1bd8-4228-b3ae-7ffe354bbb73"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-26T15:41:42"",
+      ""updated_at"": ""2025-10-26T15:55:35"",
+      ""subnet_id"": ""09ba5e56-a600-495e-8d34-32b92b85d7fb"",
+      ""monitor_address"": ""-"",
+      ""monitor_port"": ""-""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T11:31:15.654333+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Pool members fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/listeners/{listener_id}/pools,List Pools for Listeners,listener_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""21b726b1-e7f4-436b-8ccf-7424ecfbd013"",
+      ""protocol"": ""HTTP"",
+      ""algorithm"": ""ROUND_ROBIN"",
+      ""listeners"": ""81b7e10d-d672-4711-9077-fa21a3b31862"",
+      ""operating_status"": ""Error"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""21b726b1-e7f4-436b-8ccf-7424ecfbd013"",
+      ""description"": """",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-26T15:41:37"",
+      ""updated_at"": ""2025-10-26T15:55:35"",
+      ""session_persistence"": ""None"",
+      ""health_monitor_id"": ""24ef2d58-3eac-4b21-94ac-2f74fa4c6972""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T11:32:30.327878+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Pools fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/listeners/{listener_id}/l7policies,List L7 Policies,listener_id(mandatory),"{
+  ""data"": [
+    {
+      ""name"": ""test"",
+      ""action"": ""REJECT"",
+      ""position"": ""1"",
+      ""provisioning_status"": ""Active"",
+      ""operating_status"": ""Online"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""15e0c19e-1e59-4b04-a411-943fe5d4cc2a"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""listener_id"": ""81b7e10d-d672-4711-9077-fa21a3b31862"",
+      ""description"": ""None"",
+      ""created_at"": ""2025-10-27T11:34:03"",
+      ""updated_at"": ""2025-10-27T11:34:05"",
+      ""redirect_pool_id"": ""-"",
+      ""redirect_url"": ""-""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T11:34:06.760408+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""L7 policies fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/l7policies/{policy_id}/rules,List L7 Rules,policy_id(mandatory),"{
+  ""data"": [
+    {
+      ""type"": ""Path"",
+      ""compare_type"": ""Contains"",
+      ""key"": ""-"",
+      ""value"": ""aswini"",
+      ""invert"": ""No"",
+      ""operating_status"": ""Online"",
+      ""provisioning_status"": ""Active"",
+      ""admin_state_up"": ""Up"",
+      ""id"": ""8ff55f4e-33c8-4408-abb3-df50e49a2934"",
+      ""project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""created_at"": ""2025-10-27T11:35:24"",
+      ""updated_at"": ""2025-10-27T11:35:26""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-10-27T11:36:00.259638+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""L7 rules fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/network/summary,Network Summary,,"{
+  ""data"": {
+    ""networks"": 53,
+    ""security_groups"": 58,
+    ""routers"": 6,
+    ""load_balancers"": 4
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Network summary fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/topology/routers/summary,Topo Router Summary,,"{
+  ""data"": [
+    {
+      ""router_id"": ""449192f6-7aeb-42c5-b310-61dfb2e8f9b3"",
+      ""router_name"": ""devrouter1"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 0
+    },
+    {
+      ""router_id"": ""9c206c6b-d627-4059-bae7-c7ee25fffe4c"",
+      ""router_name"": ""develop-router01"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 0
+    },
+    {
+      ""router_id"": ""3b5ec87c-cb27-467c-88d3-b3f60e590fe5"",
+      ""router_name"": ""Dev-Ext-Router"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 1
+    },
+    {
+      ""router_id"": ""a25fde1e-a88e-4237-a3f9-1000ec813d66"",
+      ""router_name"": ""Dev-SRX-Ext-Router"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 1
+    },
+    {
+      ""router_id"": ""ff36b15b-c241-4e29-9896-d8d4d564f7bd"",
+      ""router_name"": ""Dev_FloatIP_Router"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 0
+    },
+    {
+      ""router_id"": ""2eb9f49c-ebd7-4779-9d54-ece2245c02f8"",
+      ""router_name"": ""Dev_Router"",
+      ""status"": ""Active"",
+      ""interfaces_attached"": 1
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Topology router summary fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/topology/networks/unlinked,Topo Unlinked Networks,,"{
+  ""data"": [
+    {
+      ""id"": ""0b76d5d4-24c7-430c-82ae-dad66e867269"",
+      ""name"": ""Netapp-TCSECP-Net"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""dd4d3a12-c76e-436c-9bd2-9de7b2972f90"",
+      ""name"": ""TEST-NW1"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""45079ab3-0527-40fb-ac95-0ed26c110c15"",
+      ""name"": ""Alpha4-L2-NW"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""364c8893-a734-46a0-9a5f-68109a02e976"",
+      ""name"": ""T-NW2"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""4d85011f-c812-4a7b-8619-5b36872636f7"",
+      ""name"": ""Tamtest"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""e92a9a98-3b70-461c-88f8-ddeafd724aea"",
+      ""name"": ""Alpha4-InfraServices"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""29982ddb-82de-482f-a422-77686af998a2"",
+      ""name"": ""FTD-STATE-TEST"",
+      ""status"": ""Active"",
+      ""shared"": true,
+      ""external"": false
+    },
+    {
+      ""id"": ""766682af-f666-4234-825a-b68e420a0767"",
+      ""name"": ""test"",
+      ""status"": ""Down"",
+      ""shared"": false,
+      ""external"": false
+    },
+    {
+      ""id"": ""836ad91f-0db9-4ebb-aec6-85a4c57370dd"",
+      ""name"": ""octavia"",
+      ""status"": ""Active"",
+      ""shared"": false,
+      ""external"": true
+    }...
+    {
+      ""id"": ""5b06cc96-67ce-4082-a182-ecdc57ea472f"",
+      ""name"": ""ovn-magnum-admin-preprod"",
+      ""status"": ""Active"",
+      ""shared"": false,
+      ""external"": true
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Unlinked networks fetched successfully""
+  },
+  ""error"": null
+}"
+Network,GET,/neutron/topology/routers/{router_id}/interfaces,Topo Router Interfaces,router_id(mandatory),"{
+  ""data"": {
+    ""router"": {
+      ""id"": ""a25fde1e-a88e-4237-a3f9-1000ec813d66"",
+      ""name"": ""Dev-SRX-Ext-Router"",
+      ""status"": ""Active"",
+      ""external_gateway_network"": null
+    },
+    ""interfaces"": [
+      {
+        ""port_id"": ""3fcf8b64-9a67-45c7-8031-5cf8e4096616"",
+        ""network_id"": ""6aacce12-3e4b-44cf-b5c4-27b50ad4503b"",
+        ""network_name"": ""Dev-Ext-Routed-VN"",
+        ""fixed_ips"": [
+          ""192.168.11.9""
+        ]
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Router interfaces fetched successfully""
+  },
+  ""error"": null
+}"

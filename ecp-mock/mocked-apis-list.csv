@@ -1,0 +1,241 @@
+S.No.,Module,Method,Endpoint,Description
+1,Auth,POST,/auth/login,Login
+2,Auth,GET,/auth/projects,List Projects
+3,Auth,POST,/auth/scope,Scope
+4,Auth,GET,/auth/me,Me
+5,Auth,POST,/auth/logout,Logout
+6,Auth,GET,/auth/policy-check,Policy Check
+7,Compute,POST,/nova/servers,List Servers
+8,Compute,GET,/nova/servers/:server_id,Server Detail
+9,Compute,GET,/nova/servers/:server_id/interfaces,List Server Interfaces
+10,Compute,GET,/nova/servers/:server_id/console-log,Server Console Log
+11,Compute,GET,/nova/servers/:server_id/console,Server Console Novnc
+12,Compute,GET,/nova/servers/:server_id/action-log,Server Action Log
+13,Compute,GET,/nova/availability_zones,List Availability Zones
+14,Compute,GET,/keypairs/keypairs,List Keypairs
+15,Compute,GET,/keypairs/:keypair_name,Keypair Detail
+16,Compute,POST,/keypairs/create_keypair,Create Keypair
+17,Compute,DELETE,/keypairs/:name,Delete Keypair
+18,Compute,GET,/server_group/server_groups,List Server Groups
+19,Compute,GET,/server_group/:group_id,List Instance Members
+20,Compute,GET,/server_group/policy,List Server Group Policy
+21,Compute,POST,/server_group/create_servergroup,Create Server Group
+22,Compute,DELETE,/server-groups/:server_group_id,Delete Server Group
+23,Compute,GET,/glance/images,List Images
+24,Compute,GET,/glance/:image_id,Image Detail
+25,Compute,GET,/glance/images/os_type_summary,Os Type Summary
+26,Compute,GET,/flavors/flavors,List Flavors
+27,Storage,POST,/cinder/volumes,List Volumes
+28,Storage,GET,/cinder/volumes/:volume_id,Volume Detail
+29,Storage,DELETE,/cinder/volumes/:volume_id,Delete Volume
+30,Storage,GET,/cinder/volume_type,List Volume Types
+31,Storage,GET,/cinder/disk-formats,List Disk Formats
+32,Storage,GET,/cinder/volume_summary,Volume Summary
+33,Storage,GET,/cinder/snapshot_summary,Snapshot Summary
+34,Storage,POST,/cinder/create_volume,Create Volume
+35,Storage,POST,/cinder/volumes/:volume_id/edit,Edit Volume
+36,Storage,POST,/cinder/volumes/:volume_id/extend,Extend Volume
+37,Storage,GET,/cinder/volumes/:volume_id/attachments,Get Attachments
+38,Storage,GET,/cinder/volumes/:volume_id/attachable-servers,Get Attachable Servers
+38,Storage,POST,/cinder/volumes/:volume_id/attachments,Attach Volume
+39,Storage,DELETE,/cinder/volumes/:volume_id/attachments,Detach Volume
+40,Storage,POST,/cinder/volumes/:volume_id/actions/create_snapshot,Create Snapshot
+41,Storage,POST,/cinder/volumes/:volume_id/actions/retype,Retype Volume
+42,Storage,POST,/cinder/volumes/:volume_id/actions/upload_image,Upload Volume to Image
+43,Storage,POST,/cinder/volumes/:volume_id/metadata,Update Metadata
+44,Storage,POST,/cinder/volumes/actions/bulk_delete,Delete Multiple Volume
+45,Storage,GET,/cinder/volume_snapshots,List Snapshots
+46,Storage,GET,/cinder/volume_snapshots/:snapshot_id,Snapshot Detail
+47,Storage,DELETE,/cinder/volume_snapshots/:snapshot_id,Delete Snapshot
+48,Storage,POST,/cinder/volume_snapshots/:snapshot_id/edit,Edit Snapshot
+49,Storage,POST,/cinder/volume_snapshots/:snapshot_id/metadata,Update Snapshot Metadata
+50,Storage,POST,/cinder/volume_snapshots/delete_snapshots,Delete Multiple Snapshot
+51,Storage,GET,/cinder/containers,List Containers
+52,Storage,GET,/cinder/containers/:container,Container Details
+53,Storage,DELETE,/cinder/containers/:container,Delete Container
+54,Storage,POST,/cinder/container/create_container,Create Container
+55,Storage,POST,/cinder/containers/:container/folders,Create Folder
+56,Storage,POST,/cinder/containers/:container/upload,Upload File
+57,Storage,DELETE,/cinder/containers/:container/objects/:name,Delete Objects
+58,Storage,POST,/cinder/containers/:container/objects:delete,Delete Multiple Objects
+59,Storage,POST,/cinder/containers/:container/objects/:name/edit,Edit File
+60,Storage,POST,/cinder/containers/:container/objects/:name/copy,Copy File
+61,Storage,GET,/cinder/containers/:container/objects/:name/download,Download File
+62,Storage,GET,/cinder/object_store/summary,Object Store Summary
+63,Storage,GET,/cinder/groups,List Groups
+64,Storage,GET,/cinder/groups/:group_id,Group Detail
+65,Storage,DELETE,/cinder/groups/:group_id,Delete Group
+66,Storage,GET,/cinder/group_types,List Group Types
+67,Storage,POST,/cinder/groups/create_group,Create Group
+68,Storage,POST,/cinder/groups/:group_id/create_group_snapshot,Create Group Snapshot
+69,Storage,POST,/cinder/groups/:group_id/edit_group,Edit Group
+70,Storage,POST,/cinder/groups/clone_group,Clone Group
+71,Storage,POST,/cinder/groups/:group_id/manage_volumes,Manage Group Volumes
+72,Storage,POST,/cinder/groups/:group_id/remove_all_volumes,Remove All Volumes From Group
+73,Storage,GET,/cinder/group_snapshots,List Group Snapshots
+74,Storage,GET,/cinder/group_snapshots/:group_snapshot_id,Group Snapshot Detail
+75,Storage,DELETE,/cinder/group_snapshots/:group_snapshot_id,Delete Group Snapshot
+76,Storage,POST,/cinder/group_snapshots/create_group,Create Group from Snapshot
+77,Cluster,GET,/clusters/clusters,List Clusters
+78,Cluster,GET,/clusters/cluster/:cluster_id,Cluster Detail
+79,Cluster,DELETE,/clusters/cluster/:cluster_id,Delete Cluster
+80,Cluster,POST,/clusters/create_cluster,Create Cluster
+81,Cluster,POST,/clusters/:cluster_id/upgrade,Cluster Upgrade
+82,Cluster,POST,/clusters/:cluster_id/resize,Resize Cluster
+83,Cluster,GET,/clusters/:cluster_id/show_certificate,Show Certificate
+84,Cluster,POST,/clusters/:cluster_id/sign_certificate,Sign Certificate
+85,Cluster,POST,/clusters/cluster/delete,Delete Multiple Cluster
+86,Cluster,GET,/clusters/templates/cluster_templates,List Cluster Templates
+87,Cluster,POST,/clusters/templates/cluster_templates,Create Cluster Template
+88,Cluster,GET,/clusters/templates/cluster_templates/:template_id,Cluster Template Detail
+89,Cluster,DELETE,/clusters/templates/cluster_templates/:template_id,Delete Cluster Template
+90,Cluster,POST,/clusters/templates/cluster_templates/:template_id,Update Cluster Template
+91,Cluster,GET,/clusters/templates/choices,List Magnum Choices
+92,Cluster,POST,/clusters/cluster_templates/delete,Delete Multiple Cluster Template
+93,Cluster,GET,/clusters/clusters/summary,Cluster Summary
+94,Cluster,GET,/clusters/clusters/images,List Fedora Images for Cluster Templates
+95,Network,GET,/neutron/networks,List Networks
+96,Network,GET,/neutron/networks/:network_id,Network Detail
+97,Network,GET,/neutron/subnets/:network_id,List Subnet for Network
+98,Network,GET,/neutron/subnets/:subnet_id/detail,Subnet Detail
+99,Network,GET,/neutron/ports/:network_id,List Port for Network
+100,Network,GET,/neutron/ports/:port_id/detail,Port Detail
+101,Network,POST,/neutron/create_port,Create Port
+102,Network,POST,/neutron/edit_port/:port_id,Edit Port
+103,Network,POST,/neutron/port/allowed_address_pair,Add Allowed Address Pair
+104,Network,POST,/neutron/port/allowed_address_pair/delete,Delete Allowed Address Pair
+105,Network,POST,/neutron/port/allowed_address_pair/bulk_delete,Delete Multiple Allowed Address Pair
+106,Network,DELETE,/neutron/port/:port_id,Delete Port
+107,Network,POST,/neutron/ports/delete,Delete Multiple Ports
+108,Network,GET,/neutron/router,List Routers
+109,Network,GET,/neutron/router/:router_id/detail,Router Detail
+110,Network,GET,/neutron/router/:router_id/interfaces,Interface Detail for Router
+111,Network,GET,/neutron/security-groups,List Security Group
+112,Network,GET,/neutron/security-groups/:sg_id/rules,List Security Group Rule of SG
+113,Network,GET,/neutron/floating-ips,List Floating IP
+114,Network,GET,/neutron/floating-ips/associate/ports,List Ports Associated
+115,Network,GET,/neutron/floating-ips/pools,List External Network Pools
+116,Network,POST,/neutron/floating-ips/allocate,Allocate Floating IP
+117,Network,POST,/neutron/floating-ips/associate,Associate Floating IP
+118,Network,POST,/neutron/floating-ips/disassociate,Disassociate Floating IP
+119,Network,POST,/neutron/floating-ips/release,Release Floating IP
+120,Network,POST,/neutron/floating-ips/release/bulk,Release Multiple Floating IP
+121,Network,GET,/neutron/loadbalancers,List Loadbalancers
+122,Network,GET,/neutron/loadbalancers/:lb_id/listeners,List Listeners for LB
+123,Network,GET,/neutron/loadbalancers/:lb_id/pools,List Pools for LB
+124,Network,GET,/neutron/pools/:pool_id/healthmonitor,List Pool Healthmonitor
+125,Network,GET,/neutron/pools/:pool_id/members,List Pool Members
+126,Network,GET,/neutron/listeners/:listener_id/pools,List Pools for Listeners
+127,Network,GET,/neutron/listeners/:listener_id/l7policies,List L7 Policies
+128,Network,GET,/neutron/l7policies/:policy_id/rules,List L7 Rules
+129,Orchestration,GET,/orchestration/stacks,List Stacks
+130,Orchestration,GET,/orchestration/stacks/:stack_id,Stack Detail
+131,Orchestration,GET,/orchestration/stacks/:stack_id/resources,List Stack Resources
+132,Orchestration,GET,/orchestration/stacks/:stack_name/:stack_id/resources/:resource_name,Get Stack Resource Detail
+133,Orchestration,GET,/orchestration/stacks/:stack_id/events,List Stack Events
+134,Orchestration,GET,/orchestration/stacks/:stack_id/template,Show Stack Template
+135,Orchestration,GET,/orchestration/resource_types,List Resource Types
+136,Orchestration,GET,/orchestration/resource_types/:type_name,Get Resource Type Detail
+137,Orchestration,GET,/orchestration/template_versions,List Template Versions
+138,Orchestration,GET,/orchestration/template_versions/:version,Get Template Version Detail
+139,Orchestration,POST,/orchestration/stacks,Launch Stack
+140,Orchestration,POST,/orchestration/stacks/validate,Validate Stack
+141,Orchestration,POST,/orchestration/stacks/preview,Preview Stack
+142,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/check,Check Stack
+143,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/suspend,Suspend Stack
+144,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/resume,Resume Stack
+145,Orchestration,DELETE,/orchestration/stacks/:stack_name/:stack_id,Delete Stack
+146,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id,Change Stack Template
+147,Orchestration,POST,/orchestration/stacks/delete,Delete Multiple Stack
+148,Share,GET,/shares,List Shares
+149,Share,GET,/shares/:share_id,Get Share Detail
+150,Share,GET,/shares/:share_id/rules,List Share Access Rules
+151,Share,GET,/shares/snapshots/share_snapshots,List Share Snapshots
+152,Share,GET,/shares/snapshots/:snapshot_id,Get Share Snapshot Detail
+153,Share,GET,/shares/networks/share_networks,List Share Networks
+154,Share,GET,/shares/networks/:share_network_id,Get Share Network Detail
+155,Share,GET,/shares/security/security_services,List Security Services
+156,Share,GET,/shares/security/:security_service_id,Get Security Service Detail
+157,Share,GET,/shares/groups/share_groups,List Share Groups
+158,Share,GET,/shares/groups/share_groups/:share_group_id,Get Share Group Detail
+159,Share,GET,/shares/group_snapshots/share_group_snapshots,List Group Snapshots
+160,Share,GET,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Get Share Group Snapshot Detail
+161,Share,POST,/shares,Create Share
+162,Share,POST,/shares/:share_id/rules,Add Rule
+163,Share,DELETE,/shares/:share_id/rules/:rule_id,Delete Share Rule
+164,Share,POST,/shares/:share_id/rules/delete,Delete Multiple Rules
+165,Share,GET,/shares/shares/availability_zones,List Availability Zone
+166,Share,POST,/shares/:share_id,Edit Share
+167,Share,POST,/shares/:share_id/extend,Extend Share
+168,Share,POST,/shares/:share_id/snapshots,Create Share Snapshot From Share
+169,Share,POST,/shares/:share_id/metadata,Edit Share Metadata
+170,Share,DELETE,/shares/:share_id,Delete Share
+171,Share,POST,/shares/shares/delete,Delete Multiple Share
+172,Share,GET,/shares/rules/choices,Get Share Rule Choices
+173,Share,GET,/shares/shares/share_types,List Share Types
+174,Share,GET,/shares/shares/protocols,Get Share Protocols Choices
+175,Share,POST,/shares/snapshots/:snapshot_id/edit,Edit Share Snapshot
+176,Share,POST,/shares/snapshots/share_snapshots/create_share,Create Share From Snapshot
+177,Share,DELETE,/shares/snapshots/:snapshot_id,Delete Share Snapshot
+178,Share,POST,/shares/snapshots/share_snapshots/delete,Delete Multiple Share Snapshots
+179,Share,POST,/shares/networks/share_networks,Create Share Network
+180,Share,POST,/shares/networks/share_networks/:share_network_id,Update Share Network
+181,Share,DELETE,/shares/networks/share_networks/:share_network_id,Delete Share Network
+182,Share,POST,/shares/networks/share_network/delete,Delete Multiple Share Network
+183,Share,POST,/shares/security/security_services,Create Security Service
+184,Share,POST,/shares/security/:security_service_id/edit,Edit Security Service
+185,Share,DELETE,/shares/security/:security_service_id,Delete Security Service
+186,Share,POST,/shares/security/security_services/delete,Delete Multiple Security Services
+187,Share,GET,/shares/security/security_services/types,Get Security Service Types
+188,Share,POST,/shares/groups/share_groups,Create Share Group
+189,Share,GET,/shares/groups/share_group_types,List Share Group Types
+190,Share,GET,/shares/groups/share_group_types/:share_group_type_id/share_types,List Share Types for Group Type
+191,Share,POST,/shares/group_snapshots/share_group_snapshots,Create Group Snapshot from Share
+192,Share,POST,/shares/groups/share_groups/:share_group_id,Update Group
+193,Share,DELETE,/shares/groups/share_groups/:share_group_id,Delete Share Group
+194,Share,POST,/shares/share_groups/delete,Delete Multiple Share Groups
+195,Share,POST,/shares/group_snapshots/share_group_snapshots/create_share_group,Create Share Group From Share Group Snapshot
+196,Share,POST,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Update Group Snapshot
+197,Share,DELETE,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Delete Group Snapshot
+198,Share,POST,/shares/share_group_snapshots/delete,Delete Multiple Group Snapshots
+199,Auth,POST,/auth/touch,Touch session
+200,Health,GET,/healthz,Health check
+201,Health,GET,/health/redis,Health check
+202,Compute,DELETE,/nova/servers/:server_id,Delete Server
+203,Compute,GET,/nova/choices,List Nova Choices
+204,Compute,GET,/nova/compute_summary,Compute Summary
+205,Compute,GET,/nova/servers/:server_id/actions/menu,Server Actions Menu
+206,Compute,POST,/nova/servers/:server_id/actions,Server Actions
+207,Compute,DELETE,/glance/:image_id,Delete Image
+208,Compute,GET,/glance/images/boot-assets,List Boot Assets
+209,Compute,GET,/glance/images/choices,List Glance Choices
+210,Compute,POST,/glance/:image_id/edit,Edit Image
+211,Compute,POST,/glance/:image_id/metadata,Update Image Metadata
+212,Compute,POST,/glance/create_image,Create Image
+213,Compute,POST,/glance/images/delete,Multiple Delete Images
+214,Compute,POST,/flavors/impact,Flavor Impact (Quota)
+215,Compute,POST,/keypairs/bulk-delete,Multiple Delete Keypair
+216,Compute,POST,/server-groups/bulk-delete,Delete Multiple Server Group
+217,Compute,POST,/nova/create_server,Create Server
+218,Compute,POST,/nova/servers/delete,Delete Multiple Servers
+219,Orchestration,POST,/orchestration/stacks/actions/bulk,Bulk Stack Actions
+220,Share,POST,/shares/:share_id/revert,Revert Share to Snapshot
+221,Auth,POST,/auth/touch,Touch session
+222,Health,GET,/healthz,Health check
+223,Health,GET,/health/redis,Health check
+224,Identity,GET,/identity/rc-file,Download RC File
+225,Compute,GET,/glance/images/os_type,List Images with OS Type
+226,Identity,POST,/identity/change-password,Change Password
+227,Compute,GET,/nova/network/ports,List Ports for Instance
+228,Identity,GET,/identity/credentials,Get Identity Credentials
+229,Identity,GET,/identity/api-access,API Access
+230,Share,GET,/shares/:share_id/snapshots,List Snapshots for Share
+231,Compute,GET,/usage/summary,Usage Summary
+232,Compute,GET,/usage/download_csv,Usage Summary CSV
+233,Network,GET,/neutron/network/summary,Network Summary
+234,Identity,GET,/identity/clouds-yaml,Download Cloud Yaml
+235,Network,GET,/neutron/topology/routers/summary,Topo Router Summary
+236,Network,GET,/neutron/topology/networks/unlinked,Topo Unlinked Networks
+237,Network,GET,/neutron/topology/routers/:router_id/interfaces,Topo Router Interfaces
+238,Compute,POST,/nova/servers/actions/bulk,Bulk Actions
+239,Compute,POST,/nova/instances,Get Instances with Filtering and Pagination

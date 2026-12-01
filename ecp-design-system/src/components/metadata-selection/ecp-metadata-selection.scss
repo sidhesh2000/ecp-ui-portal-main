@@ -1,0 +1,17 @@
+.key-field {
+    .MuiInputBase-root {
+        width: 200px;
+    }
+}
+
+.value-field {
+    .MuiInputBase-root {
+        width: 300px;
+    }
+}
+
+.key-value-chip-disabled{
+    &.Mui-disabled{
+        opacity: 1 !important;
+    }
+}

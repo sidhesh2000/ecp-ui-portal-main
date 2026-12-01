@@ -1,0 +1,74 @@
+.create-securityServices-form-container {
+  padding: 8px;
+  .create-securityServices-firstRow-btns {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    //margin-bottom: 32px;
+    margin-top: 32px;
+    .create-securityServices-btn-wrapper {
+      display: flex;
+      gap: 16px;
+      .cancel-btn {
+        // color: #0081a7;
+        // border-color: #0081a7;
+        padding: 4px 32px;
+      }
+      
+      .help-btn {
+        padding: 4px 10px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        .MuiSvgIcon-root {
+          height: 20px;
+        }
+      }
+      .create-btn {
+        
+        width: 11.875rem;
+        height: 2.625rem;
+        background-color: #0081a7;
+        color: #f5f5f5;
+        padding: 4px 32px;
+        &:disabled,
+        &.Mui-disabled {
+          background-color: #bdbdbd; // greyed-out color
+          color: #ffffff;
+          cursor: not-allowed;
+          opacity: 0.7;
+        }
+      }
+
+      .cancel-btn{
+          width: 11.875rem;
+        height: 2.625rem;
+
+      }
+    }
+  }
+  .create-securityServices-form-body {
+    .texField-margin {
+      margin-bottom: 32px;
+    }
+    .texField-margin-small {
+      margin-bottom: 8px;
+    }
+
+    .create-securityServices-right-fields {
+      .ECP-Textfield .MuiInputBase-root {
+        height: 100%;
+      }
+    }
+    .security-servc-type-select {
+      .ECP-Select .MuiInputBase-root {
+        width: 100% !important;
+      }
+    }
+  }
+  .security-services-user-details-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+}

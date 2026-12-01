@@ -1,0 +1,9 @@
+.port-link-highlight {
+    color: #1976d2;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}

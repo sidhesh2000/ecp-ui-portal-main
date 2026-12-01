@@ -1,0 +1,1 @@
+export { default } from './ecp-list-item-text';

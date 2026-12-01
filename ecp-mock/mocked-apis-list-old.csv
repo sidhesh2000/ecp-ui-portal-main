@@ -1,0 +1,202 @@
+S.No.,Module,Method,Endpoint,Description
+1,Auth,POST,/auth/login,User login
+2,Auth,POST,/auth/logout,User logout
+3,Auth,GET,/auth/projects,Get user projects
+4,Auth,POST,/auth/scope,Set project scope
+5,Auth,GET,/auth/me,Get current user info
+6,Auth,POST,/auth/touch,Touch session
+7,Auth,GET,/auth/policy-check,Check user policies
+8,Storage,POST,/cinder/volumes,Storage operation
+9,Storage,GET,/cinder/volumes/:volume_id,Get storage resource details
+10,Storage,GET,/cinder/volume_snapshots,List storage resources
+11,Storage,GET,/cinder/volume_snapshots/:snapshot_id,Get storage resource details
+12,Storage,GET,/cinder/containers,List storage resources
+13,Storage,GET,/cinder/containers/:container,Get storage resource details
+14,Storage,DELETE,/cinder/containers/:container,Delete storage resource
+15,Storage,POST,/cinder/container/create_container,Create storage resource
+16,Storage,POST,/cinder/containers/:container/folders,Storage operation
+17,Storage,POST,/cinder/containers/:container/upload,Storage operation
+18,Storage,DELETE,/cinder/containers/:container/objects/:name,Delete storage resource
+19,Storage,POST,/cinder/containers/:container/objects/:name/edit,Storage operation
+20,Storage,POST,/cinder/containers/:container/objects/:name/copy,Storage operation
+21,Storage,GET,/cinder/containers/:container/objects/:name/download,Get storage resource details
+22,Storage,GET,/cinder/object_store/summary,GET storage endpoint
+23,Storage,GET,/cinder/groups,List storage resources
+24,Storage,GET,/cinder/groups/:group_id,Get storage resource details
+25,Storage,GET,/cinder/group_snapshots,List storage resources
+26,Storage,GET,/cinder/group_snapshots/:group_snapshot_id,Get storage resource details
+27,Storage,GET,/cinder/group_types,List storage resources
+28,Storage,POST,/cinder/groups/create_group,Create storage resource
+29,Storage,POST,/cinder/groups/:group_id/create_group_snapshot,Create storage resource
+30,Storage,POST,/cinder/groups/:group_id/edit_group,Storage operation
+31,Storage,POST,/cinder/groups/clone_group,Storage operation
+32,Storage,POST,/cinder/groups/:group_id/manage_volumes,Storage operation
+33,Storage,POST,/cinder/groups/:group_id/remove_all_volumes,Storage operation
+34,Storage,DELETE,/cinder/groups/:group_id,Delete storage resource
+35,Storage,DELETE,/cinder/group_snapshots/:group_snapshot_id,Delete storage resource
+36,Storage,POST,/cinder/group_snapshots/create_group,Create storage resource
+37,Storage,GET,/cinder/volume_type,List storage resources
+38,Storage,GET,/cinder/volume_summary,List storage resources
+39,Storage,GET,/cinder/snapshot_summary,List storage resources
+40,Storage,GET,/cinder/disk-formats,List storage resources
+41,Storage,POST,/cinder/create_volume,Create storage resource
+42,Storage,POST,/cinder/volumes/:volume_id/edit,Storage operation
+43,Storage,POST,/cinder/volumes/:volume_id/extend,Storage operation
+44,Storage,GET,/cinder/volumes/:volume_id/attachments,Get storage resource details
+45,Storage,POST,/cinder/volumes/:volume_id/attachments,Storage operation
+46,Storage,DELETE,/cinder/volumes/:volume_id/attachments,Delete storage resource
+47,Storage,POST,/cinder/volumes/:volume_id/actions/create_snapshot,Create storage resource
+48,Storage,POST,/cinder/volumes/:volume_id/actions/retype,Storage operation
+49,Storage,POST,/cinder/volumes/:volume_id/actions/upload_image,Storage operation
+50,Storage,POST,/cinder/volumes/:volume_id/metadata,Get current user info
+51,Storage,DELETE,/cinder/volumes/:volume_id,Delete storage resource
+52,Storage,POST,/cinder/volumes/actions/bulk_delete,Delete multiple storage resources
+53,Storage,DELETE,/cinder/volume_snapshots/:snapshot_id,Delete storage resource
+54,Storage,POST,/cinder/volume_snapshots/:snapshot_id/edit,Storage operation
+55,Storage,POST,/cinder/volume_snapshots/:snapshot_id/metadata,Get current user info
+56,Storage,POST,/cinder/volume_snapshots/delete_snapshots,Delete multiple storage resources
+57,Storage,POST,/cinder/containers/:container/objects:delete,Delete multiple storage resources
+58,Cluster,GET,/clusters/clusters,List cluster resources
+59,Cluster,GET,/clusters/cluster/:cluster_id,Get cluster resource details
+60,Cluster,GET,/clusters/templates/cluster_templates,GET cluster endpoint
+61,Cluster,GET,/clusters/templates/cluster_templates/:template_id,Get cluster resource details
+62,Cluster,DELETE,/clusters/cluster/:cluster_id,Delete cluster resource
+63,Cluster,POST,/clusters/create_cluster,Create cluster resource
+64,Cluster,POST,/clusters/:cluster_id/upgrade,Cluster operation
+65,Cluster,POST,/clusters/:cluster_id/resize,Cluster operation
+66,Cluster,POST,/clusters/:cluster_id/show_certificate,Cluster operation
+67,Cluster,POST,/clusters/:cluster_id/sign_certificate,Cluster operation
+68,Cluster,POST,/clusters/clusters/bulk-delete,Delete multiple cluster resources
+69,Cluster,POST,/clusters/templates/cluster_templates,Cluster operation
+70,Cluster,DELETE,/clusters/templates/cluster_templates/:template_id,Delete cluster resource
+71,Cluster,POST,/clusters/templates/cluster_templates/:template_id,Cluster operation
+72,Cluster,GET,/clusters/templates/choices,GET cluster endpoint
+73,Cluster,POST,/clusters/cluster_templates/delete,Delete multiple cluster resources
+74,Cluster,GET,/clusters/clusters/summary,GET cluster endpoint
+75,Cluster,GET,/clusters/clusters/images,GET cluster endpoint
+76,Compute,GET,/glance/images,List compute resources
+77,Compute,GET,/glance/:image_id,List compute resources
+78,Compute,GET,/glance/images/os_type_summary,GET compute endpoint
+79,Health,GET,/healthz,Health check
+80,Health,GET,/health/redis,Health check
+81,Network,GET,/neutron/networks,List network resources
+82,Network,GET,/neutron/networks/:network_id,Get network resource details
+83,Network,GET,/neutron/subnets/:network_id,Get network resource details
+84,Network,GET,/neutron/subnets/:subnet_id/detail,Get network resource details
+85,Network,GET,/neutron/ports/:network_id,Get network resource details
+86,Network,GET,/neutron/ports/:port_id/detail,Get network resource details
+87,Network,GET,/neutron/router,List network resources
+88,Network,GET,/neutron/router/:router_id/detail,Get network resource details
+89,Network,GET,/neutron/router/:router_id/interfaces,Get network resource details
+90,Network,GET,/neutron/security-groups,List network resources
+91,Network,GET,/neutron/security-groups/:sg_id/rules,Get network resource details
+92,Network,GET,/neutron/floating-ips,List network resources
+93,Network,GET,/neutron/loadbalancers,List network resources
+94,Network,GET,/neutron/loadbalancers/:lb_id/listeners,Get network resource details
+95,Network,GET,/neutron/loadbalancers/:lb_id/pools,Get network resource details
+96,Network,GET,/neutron/pools/:pool_id/healthmonitor,Health check
+97,Network,GET,/neutron/pools/:pool_id/members,Get current user info
+98,Network,GET,/neutron/listeners/:listener_id/pools,Get network resource details
+99,Network,GET,/neutron/listeners/:listener_id/l7policies,Get network resource details
+100,Network,GET,/neutron/l7policies/:policy_id/rules,Get network resource details
+101,Network,GET,/neutron/floating-ips/associate/ports,GET network endpoint
+102,Network,GET,/neutron/floating-ips/pools,GET network endpoint
+103,Network,POST,/neutron/floating-ips/allocate,Network operation
+104,Network,POST,/neutron/floating-ips/associate,Network operation
+105,Network,POST,/neutron/floating-ips/disassociate,Network operation
+106,Network,POST,/neutron/floating-ips/release,Network operation
+107,Network,POST,/neutron/floating-ips/release/bulk,Network operation
+108,Network,POST,/neutron/create_port,Create network resource
+109,Network,POST,/neutron/edit_port/:port_id,Network operation
+110,Network,DELETE,/neutron/port/:port_id,Delete network resource
+111,Network,POST,/neutron/ports/delete,Delete multiple network resources
+112,Network,POST,/neutron/port/allowed_address_pair,Network operation
+113,Network,POST,/neutron/port/allowed_address_pair/delete,Delete multiple network resources
+114,Network,POST,/neutron/port/allowed_address_pair/bulk_delete,Delete multiple network resources
+115,Compute,POST,/nova/servers,Compute operation
+116,Compute,GET,/nova/servers/:server_id,Get compute resource details
+117,Compute,GET,/nova/servers/:server_id/interfaces,Get compute resource details
+118,Compute,GET,/nova/servers/:server_id/console-log,Get compute resource details
+119,Compute,GET,/nova/servers/:server_id/console,Get compute resource details
+120,Compute,GET,/nova/servers/:server_id/action-log,Get compute resource details
+121,Compute,GET,/nova/availability_zones,List compute resources
+122,Compute,GET,/flavors/flavors,List compute resources
+123,Compute,GET,/keypairs/keypairs,List compute resources
+124,Compute,GET,/keypairs/:keypair_name,List compute resources
+125,Compute,POST,/keypairs/create_keypair,Create compute resource
+126,Compute,DELETE,/keypairs/:name,Delete compute resource
+127,Compute,GET,/server_group/server_groups,List compute resources
+128,Compute,GET,/server_group/policy,List compute resources
+129,Compute,GET,/server_group/:group_id,List compute resources
+130,Compute,POST,/server_group/create_servergroup,Create compute resource
+131,Compute,DELETE,/server-groups/:server_group_id,Delete compute resource
+132,Orchestration,GET,/orchestration/stacks,List orchestration resources
+133,Orchestration,GET,/orchestration/stacks/:stack_id,Get orchestration resource details
+134,Orchestration,GET,/orchestration/stacks/:stack_id/resources,Get orchestration resource details
+135,Orchestration,GET,/orchestration/stacks/:stack_name/:stack_id/resources/:resource_name,Get orchestration resource details
+136,Orchestration,GET,/orchestration/stacks/:stack_id/events,Get orchestration resource details
+137,Orchestration,GET,/orchestration/stacks/:stack_id/template,Get orchestration resource details
+138,Orchestration,GET,/orchestration/resource_types,List orchestration resources
+139,Orchestration,GET,/orchestration/resource_types/:type_name,Get orchestration resource details
+140,Orchestration,GET,/orchestration/template_versions,List orchestration resources
+141,Orchestration,GET,/orchestration/template_versions/:version,Get orchestration resource details
+142,Orchestration,POST,/orchestration/stacks,Orchestration operation
+143,Orchestration,POST,/orchestration/stacks/validate,Orchestration operation
+144,Orchestration,POST,/orchestration/stacks/preview,Orchestration operation
+145,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/check,Orchestration operation
+146,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/suspend,Orchestration operation
+147,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id/resume,Orchestration operation
+148,Orchestration,DELETE,/orchestration/stacks/:stack_name/:stack_id,Delete orchestration resource
+149,Orchestration,POST,/orchestration/stacks/:stack_name/:stack_id,Orchestration operation
+150,Orchestration,POST,/orchestration/stacks/delete,Delete multiple orchestration resources
+151,Share,GET,/shares,List share resources
+152,Share,GET,/shares/:share_id,List share resources
+153,Share,GET,/shares/:share_id/rules,Get share resource details
+154,Share,GET,/shares/snapshots/share_snapshots,GET share endpoint
+155,Share,GET,/shares/snapshots/:snapshot_id,Get share resource details
+156,Share,GET,/shares/networks/share_networks,GET share endpoint
+157,Share,GET,/shares/networks/:share_network_id,Get share resource details
+158,Share,GET,/shares/security/security_services,GET share endpoint
+159,Share,GET,/shares/security/:security_service_id,Get share resource details
+160,Share,GET,/shares/groups/share_groups,GET share endpoint
+161,Share,GET,/shares/groups/share_groups/:share_group_id,Get share resource details
+162,Share,GET,/shares/group_snapshots/share_group_snapshots,GET share endpoint
+163,Share,GET,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Get share resource details
+164,Share,GET,/shares/shares/share_types,GET share endpoint
+165,Share,POST,/shares,Share operation
+166,Share,DELETE,/shares/:share_id,Delete share resource
+167,Share,POST,/shares/:share_id,Share operation
+168,Share,POST,/shares/:share_id/extend,Share operation
+169,Share,POST,/shares/:share_id/rules,Share operation
+170,Share,DELETE,/shares/:share_id/rules/:rule_id,Delete share resource
+171,Share,POST,/shares/:share_id/rules/delete,Delete multiple share resources
+172,Share,POST,/shares/networks/share_networks,Share operation
+173,Share,POST,/shares/networks/share_networks/:share_network_id,Share operation
+174,Share,DELETE,/shares/networks/share_networks/:share_network_id,Delete share resource
+175,Share,POST,/shares/networks/share_networks/delete,Delete multiple share resources
+176,Share,POST,/shares/security/security_services,Share operation
+177,Share,DELETE,/shares/security/:security_service_id,Delete share resource
+178,Share,POST,/shares/security/:security_service_id/edit,Share operation
+179,Share,POST,/shares/security/security_services/delete,Delete multiple share resources
+180,Share,POST,/shares/groups/share_groups,Share operation
+181,Share,POST,/shares/groups/share_groups/:share_group_id,Share operation
+182,Share,DELETE,/shares/groups/share_groups/:share_group_id,Delete share resource
+183,Share,POST,/shares/share_groups/delete,Delete multiple share resources
+184,Share,GET,/shares/groups/share_group_types,GET share endpoint
+185,Share,GET,/shares/groups/share_group_types/:share_group_type_id/share_types,Get share resource details
+186,Share,POST,/shares/:share_id/snapshots,Share operation
+187,Share,DELETE,/shares/snapshots/:snapshot_id,Delete share resource
+188,Share,POST,/shares/snapshots/:snapshot_id/edit,Share operation
+189,Share,POST,/shares/snapshots/share_snapshots/delete,Delete multiple share resources
+190,Share,POST,/shares/snapshots/share_snapshots/create_share,Create share resource
+191,Share,POST,/shares/group_snapshots/share_group_snapshots,Share operation
+192,Share,POST,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Share operation
+193,Share,DELETE,/shares/group_snapshots/share_group_snapshots/:snapshot_id,Delete share resource
+194,Share,POST,/shares/share_group_snapshots/delete,Delete multiple share resources
+195,Share,POST,/shares/group_snapshots/share_group_snapshots/create_share_group,Create share resource
+196,Share,POST,/shares/shares/delete,Delete multiple share resources
+197,Share,POST,/shares/shares/:share_id/metadata,Get current user info
+198,Share,GET,/shares/rules/choices,GET share endpoint
+199,Share,GET,/shares/shares/protocols,GET share endpoint
+200,Share,GET,/shares/shares/availability_zones,GET share endpoint
+201,Share,GET,/shares/security/security_services/types,GET share endpoint

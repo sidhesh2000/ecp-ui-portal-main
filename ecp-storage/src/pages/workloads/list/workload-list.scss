@@ -1,0 +1,129 @@
+.workload-list {
+  .dashboard-font-value {
+    font-weight: 600;
+    color: var(--primary-color, #1976d2);
+  }
+
+  .dashboard-divider {
+    border-left: 1px solid var(--divider-color, #e0e0e0);
+    margin: 0 16px;
+  }
+
+  .dashboard-divider1 {
+    border-left: 1px solid var(--divider-color, #e0e0e0);
+    margin: 0 16px;
+  }
+
+  .dashboard-divider3 {
+    border-left: 1px solid var(--divider-color, #e0e0e0);
+    margin: 0 16px;
+  }
+
+  .btn-Launch {
+    background-color:  #0081A7 !important;
+    color: white;
+    font-size: 0.76rem !important;
+
+    
+    &:hover {
+      background-color: var(--success-dark, #388e3c);
+    }
+  }
+
+  .workload-snapshots {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    .snapshot-badge {
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 500;
+
+      &.total {
+        background-color: var(--info-light, #e3f2fd);
+        color: var(--info-dark, #0277bd);
+      }
+
+      &.success {
+        background-color: var(--success-light, #e8f5e8);
+        color: var(--success-dark, #2e7d3a);
+      }
+
+      &.error {
+        background-color: var(--error-light, #ffebee);
+        color: var(--error-dark, #c62828);
+      }
+    }
+  }
+
+  .workload-status {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-transform: capitalize;
+
+    &.available {
+      background-color: var(--success-light, #e8f5e8);
+      color: var(--success-dark, #2e7d3a);
+    }
+
+    &.processing {
+      background-color: var(--warning-light, #fff3e0);
+      color: var(--warning-dark, #f57c00);
+    }
+
+    &.error {
+      background-color: var(--error-light, #ffebee);
+      color: var(--error-dark, #c62828);
+    }
+  }
+
+  .scheduler-trust {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-transform: capitalize;
+
+    &.established {
+      background-color: var(--success-light, #e8f5e8);
+      color: var(--success-dark, #2e7d3a);
+    }
+
+    &.disabled {
+      background-color: var(--grey-light, #f5f5f5);
+      color: var(--grey-dark, #616161);
+    }
+  }
+
+  .workload-type {
+    text-transform: capitalize;
+    font-weight: 500;
+  }
+}
+
+// Modal specific styles
+.workload-snapshot-modal {
+  .MuiDialog-paper {
+    min-width: 500px;
+  }
+}
+
+// Alert styles
+.workload-alert {
+  margin-bottom: 16px;
+}
+
+// Responsive styles
+@media (max-width: 768px) {
+  .workload-list {
+    .dashboard-divider,
+    .dashboard-divider1,
+    .dashboard-divider3 {
+      display: none;
+    }
+  }
+}

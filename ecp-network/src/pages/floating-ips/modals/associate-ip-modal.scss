@@ -1,0 +1,14 @@
+.associate-modal-container {
+  & .MuiPaper-root {
+    width: 444px;
+    max-width: 90vw;
+    border-radius: 8px;
+    padding-bottom: 4px;
+  }
+}
+
+.associate-fip-modalBody-container {
+  .ECP-Select .MuiInputBase-root {
+    width: 100% !important;
+  }
+}

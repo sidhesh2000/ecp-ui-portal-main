@@ -1,0 +1,26 @@
+.ECP-Select {
+    .MuiInputBase-root {
+        min-width: 120px !important;
+        //  width: 150px !important;
+
+
+    }
+
+    .Mui-focused {
+        border-color: #0081a7 !important;
+    }
+
+
+    .hover {
+        border-color: #262626 !important;
+    }
+
+    .MuiFormLabel-root {
+        top: -7% !important
+    }
+
+    .MuiInputLabel-shrink {
+        top: 0 !important;
+        background: white !important;
+    }
+}

@@ -1,0 +1,88 @@
+.carousel-demo {
+  .demo-carousel {
+    .ecp-carousel-item {
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+  
+  // Custom styling for the demo page
+  .MuiPaper-root {
+    border-radius: 12px;
+  }
+  
+  .MuiAlert-root {
+    border-radius: 8px;
+    
+    .MuiAlert-message {
+      width: 100%;
+    }
+  }
+  
+  .MuiSlider-root {
+    .MuiSlider-mark {
+      background-color: currentColor;
+    }
+    
+    .MuiSlider-markLabel {
+      font-size: 0.75rem;
+    }
+  }
+  
+  .MuiButton-root {
+    border-radius: 8px;
+    text-transform: none;
+    font-weight: 500;
+  }
+  
+  .MuiFormControlLabel-root {
+    .MuiFormControlLabel-label {
+      font-weight: 500;
+    }
+  }
+  
+  // Responsive adjustments for the demo
+  @media (max-width: 768px) {
+    .MuiContainer-root {
+      padding: 16px 8px;
+    }
+    
+    .MuiBox-root {
+      flex-direction: column;
+      
+      .MuiButton-root {
+        margin: 4px 0;
+        width: 100%;
+      }
+    }
+    
+    .demo-carousel {
+      margin: 0 -8px;
+    }
+  }
+  
+  // Configuration panel styling
+  .MuiFormGroup-root {
+    .MuiBox-root {
+      @media (max-width: 900px) {
+        flex-direction: column;
+        align-items: flex-start;
+        
+        .MuiFormControlLabel-root {
+          margin-bottom: 8px;
+        }
+      }
+    }
+  }
+  
+  // Slider container responsive
+  .MuiBox-root {
+    &:has(.MuiSlider-root) {
+      @media (max-width: 600px) {
+        width: 100% !important;
+        margin-bottom: 16px;
+      }
+    }
+  }
+}

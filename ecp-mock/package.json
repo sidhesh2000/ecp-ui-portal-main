@@ -1,0 +1,20 @@
+{
+  "name": "ecp-mock-ui",
+  "private": false,
+  "version": "1.0.8",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^1.4.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  }
+  ,
+  "scripts": {
+    "start": "node index.js",
+    "compare:mock-swagger": "python data/scripts/compare_mock_vs_swagger.py",
+    "compare:bff-mock": "python data/scripts/compare_bff_vs_mock.py",
+    "fix-bff-csv": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"cd data/scripts; ./fix-bff-csv.ps1 -InputFile '..\\BFF - API List and Schema(API).csv' -OutputFile '..\\normalized-bff-api-list.csv'\""
+  }
+}

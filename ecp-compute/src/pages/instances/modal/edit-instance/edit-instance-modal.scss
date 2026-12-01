@@ -1,0 +1,44 @@
+
+.edit-instance-modal-container {
+  .edit-instance-modal-input-wrap {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 440px; // slightly wider than rebuild to match the mockup feel
+
+    .text-type {
+      margin-bottom: 8px;
+      color: #666;
+      line-height: 1.4;
+    }
+  }
+
+  .button-wrap {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    padding: 0 16px 16px;
+
+    .cancel-btn {
+     // min-width: 120px;
+      color: #003560;
+      border-color: #003560;
+    }
+
+    .update-btn {
+      //min-width: 140px;
+      background-color: #0081A7;
+      color: #FFFFFF;
+
+      &:hover {
+        background-color: #006d8a;
+      }
+
+      &:disabled {
+        background-color: #ccc;
+        color: #999;
+      }
+    }
+  }
+}

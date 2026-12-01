@@ -1,0 +1,11 @@
+.ecp-checkbox {
+    color: #595959 !important;
+
+    &:hover {
+        background-color: #0081A733 !important;
+    }
+
+    &.Mui-checked {
+        color: #0081A7 !important;
+    }
+}

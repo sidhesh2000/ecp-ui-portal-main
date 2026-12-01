@@ -1,0 +1,57 @@
+/* ACCORDION */
+.ecp-accordion {
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1) !important;
+   border-radius: 4px !important;
+
+  .MuiAccordionSummary-root {
+    background-color: #0081A7;
+    color: #fff;
+    border-radius: 4px;
+    min-height: 40px !important;
+    align-items: center;
+
+    &.Mui-expanded {
+      background-color: #004B78;
+      color: #fff;
+      min-height: 40px !important;
+          }
+
+   & .MuiAccordionSummary-content {
+      margin: 0;
+      display: flex;
+      gap:16px;
+      align-items: center;
+    }
+  }
+
+  .ecpExpandIcon {
+    color: #fff;
+  }
+
+  .ecp-accordion-icon {
+    color: #fff;
+    font-size: 24px;
+    
+    // For image icons (SVG/PNG) - make them white
+    &[src] {
+      filter: brightness(0) invert(1); // Converts black to white
+    }
+    
+    // Ensure SVG icons inherit the color
+    svg {
+      color: #fff;
+      fill: currentColor;
+    }
+  }
+
+  .accordionTitle {
+    font-size:16px ;
+    font-weight: 400;
+    letter-spacing: 0.5%;
+  }
+
+  .accordionDetails {
+    background-color: #fff;
+    border-radius: 4px;
+     }
+}

@@ -1,0 +1,177 @@
+.keypair-form-container {
+  display: flex;
+  flex-direction: column;
+  
+
+//   .keypair-fields {
+//     display: flex;
+//     justify-content: space-between;
+//    // align-items: flex-start; 
+//    // flex-wrap: nowrap;
+    
+//           .keyPair_field {
+//            width:'61%'
+//           }
+
+
+//             .keyPair_type {
+//               width:'37.2%'
+//             }
+
+//         .keypair-actions {
+//             display: flex;
+//             justify-content: space-between;
+           
+//             align-self: flex-start;
+//           }
+
+//                 .keyPair_field,
+// .keyPair_type {
+//   .MuiOutlinedInput-root {
+//     border-radius: 4px;       
+//     overflow: hidden;          
+//   }
+
+//   .MuiOutlinedInput-notchedOutline {
+//     border-radius: 4px;       
+//   }
+// }
+
+//       .MuiInputBase-root {
+//         height: 40px;
+//         width: 100%; 
+//         border-radius:4px;
+//       }
+    
+
+  
+
+//     .submit-btn {
+//           background-color: #007c91;
+//           text-transform: none;
+//           color: #fff;
+
+//           &:disabled,
+//           &.Mui-disabled {
+//             background-color: #bdbdbd !important; // greyed-out color
+//             color: #ffffff !important;           
+//             cursor: not-allowed;
+//             opacity: 0.7;           
+//           }
+//         }
+
+//     .cancel-btn {
+//       text-transform: none;
+//       color:#003560;
+//       border-color: #00356080;
+//     }
+
+//      .submit-btn,
+//   .cancel-btn {
+//    // flex: 0 0 auto;   
+//    // min-width: 120px; 
+//     height: 42px;
+//     margin-bottom: 4px;
+//     border-radius: 4px;
+//     text-transform: none;
+//   }
+//   }
+
+  .createBtn {
+  background-color: #0081a7 !important;
+  color: #f5f5f5;
+  font-weight: 600;
+  // width: 11.875rem;
+  // height: 2.625rem;
+
+  &:disabled,
+  &.Mui-disabled {
+    background-color: #bdbdbd !important;
+    color: #ffffff !important;
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+}
+
+.cancelBtn {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #003560 !important;
+  border-color: #00356080;
+  // width: 11.875rem;
+  // height: 2.625rem;
+}
+
+  .import-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .upload-box {
+      
+      border-radius: 4px;
+      padding: 24px 16px;
+     // width:565px;
+      text-align: center;
+      color: #555;
+      cursor: pointer;
+      border: 1px dashed rgba(0, 0, 0, 0.12);
+      background-color: #fafafa;
+      transition: all 0.2s ease;
+
+    &:hover {
+      border-color: #1976d2;
+      background-color: rgba(25, 118, 210, 0.04);
+    }
+
+      .upload-icon {
+        font-size: 32px;
+        color: #007c91;
+      }
+
+      .upload-text {
+        margin-top: 8px;
+      }
+
+      .upload-caption {
+        color: rgba(0, 0, 0, 0.6);
+      }
+
+      .file-input {
+        display: none;
+      }
+    }
+
+    .public_key {
+      flex: 1;
+      .MuiInputBase-root {
+        height: 200px;
+       // width: 644px;
+        align-items: stretch;
+
+        .MuiInputBase-input {
+          height: 100% !important;
+          overflow: auto !important;
+          resize: none;
+          line-height: 1.4;
+        }
+
+        textarea {
+          min-height: 180px;
+        }
+      }
+    }
+
+
+    .keypair-file-uploader{
+      .MuiBox-root{
+        margin-top: 0px;
+      }
+    }
+  }
+
+  .MuiInputLabel-root {
+    top: 2% !important;
+    color: #8C8C8C;
+  }
+}

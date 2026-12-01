@@ -1,0 +1,50 @@
+.search-result-accordian {
+  .ecp-accordion .MuiAccordionSummary-root {
+    color: #003560;
+    background-color: #fff;
+    border: 1px solid #003560;
+    border-radius: 4px;
+    min-height: 40px !important;
+    align-items: center;
+  }
+  .ecp-accordion .ecpExpandIcon {
+    color: #003560;
+  }
+  .ecp-accordion {
+    margin-bottom: 12px;
+
+    .MuiAccordionSummary-content::after {
+      content: "";
+      margin-left: 24px;
+    }
+  }
+  .ecp-accordion.Mui-expanded .MuiAccordionSummary-root {
+    color: #fff;
+    background-color: #004b78;
+    .ecpExpandIcon {
+      color: #fff;
+      background-color: #004b78;
+    }
+  }
+  .accordionTitle {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-weight: 400;
+    white-space: pre;
+    tab-size: 12;
+  }
+}
+.collapse-expand-btnGroup {
+  display: flex;
+  gap: 16px;
+  .collapse-expand-btn {
+    width: 218px;
+    border: 1px solid #00356080;
+    color: #003560;
+  }
+  .btn-images{
+    width: 16px;
+    height: 24px;
+  }
+}

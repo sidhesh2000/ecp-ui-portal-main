@@ -1,0 +1,24 @@
+// Type declarations for Node.js globals
+declare const require: any;
+declare const process: any;
+
+/**
+ * Return a numeric port read from environment variable `envVarName` if present
+ * and numeric, otherwise return the provided fallback value.
+ */
+export function getPortFromEnvOrFallback(envVarName: string, fallback: number): number {
+  try {
+    if (process && process.env && process.env[envVarName]) {
+      const p = parseInt(process.env[envVarName], 10);
+      if (!Number.isNaN(p) && p > 0) return p;
+    }
+  } catch (e) {
+    // ignore and fall back
+  }
+  return fallback;
+}
+
+// Port configuration for all services with environment variable support
+export const ports = {
+  'ecp-store': getPortFromEnvOrFallback('ECP_STORE_PORT', 6060)
+}

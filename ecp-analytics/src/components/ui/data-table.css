@@ -1,0 +1,172 @@
+/* DataTable component styles - shared across app */
+.data-table-wrapper {
+  /* table-specific variables allow theme overrides */
+  background: var(--table-bg, var(--card-bg, #ffffff));
+  border: 1px solid var(--table-border, var(--card-border, #e6e6e6));
+  color: var(--table-text, var(--text-color, #111827));
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0.75rem 0.75rem 0.5rem 0.75rem;
+  box-shadow: var(--table-box-shadow, 0 6px 18px rgba(2,6,23,0.04));
+}
+
+/* Top toolbar layout: left content (search/page-size) and right pagination */
+.data-table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.data-table-toolbar .table-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.data-table-toolbar .table-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Make the top pagination compact so it fits the toolbar */
+.data-table-toolbar .table-pagination .btn {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+}
+.data-table-toolbar .page-numbers { display: inline-flex; gap: 0.25rem; align-items: center; }
+
+/* Make table layout clean: no full-row background, subtle row separators */
+.modern-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px; /* small vertical gap to separate rows */
+}
+.modern-table thead th {
+  background: transparent;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  font-weight: 700;
+  color: var(--table-header, var(--table-text, #111827)); /* header color follows theme */
+  vertical-align: middle;
+}
+
+/* Make DataTable header follow theme variables (use stronger selector) */
+.data-table-wrapper .modern-table thead th {
+  color: var(--table-header, var(--table-text, #0f1724));
+  background: var(--table-header-bg, rgba(2,6,23,0.02));
+}
+
+/* Improved header visuals: slight tint and rounded top corners */
+.modern-table thead tr th {
+  background: var(--table-header-bg, rgba(2,6,23,0.02));
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* Improved header visuals: slight tint and rounded top corners */
+.modern-table th {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+.modern-table thead tr th:first-child { border-top-left-radius: 0; }
+.modern-table thead tr th:last-child { border-top-right-radius: 0; }
+.modern-table thead tr th:hover {
+  background: var(--table-header-hover, rgba(59,130,246,0.04));
+}
+
+/* Show a small chevron to indicate sortability (when not active) */
+.modern-table thead th .sort-indicator { opacity: 0.6; margin-left: 6px; }
+.modern-table thead th:hover .sort-indicator { opacity: 1; }
+.modern-table tbody tr {
+  background: transparent; /* rows remain transparent so the boxed wrapper defines the card */
+}
+.modern-table tbody td {
+  padding: 0.6rem 0.75rem;
+  background: transparent;
+  vertical-align: middle;
+  color: var(--table-text, var(--text-color));
+  border: none;
+}
+
+/* Sortable header cues */
+.data-table-wrapper thead th {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.15s ease;
+}
+.data-table-wrapper thead th:hover {
+  /* keep header text color stable; only change background on hover */
+  color: var(--table-header, var(--table-text, #0f1724));
+}
+.data-table-wrapper .sort-indicator {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+.data-table-wrapper .sort-indicator.asc { transform: translateY(-1px); }
+.data-table-wrapper .sort-indicator.desc { transform: translateY(1px); }
+
+/* Improve the "Show Entries" control UI */
+.table-pagination-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--text-muted);
+}
+.table-pagination-controls select {
+  margin: 0 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--input-border, #cbd5e1);
+  background: var(--input-bg, #fff);
+  color: var(--table-text, var(--text-color));
+}
+.table-search input[type="search"] {
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--input-border, #cbd5e1);
+  min-width: 220px;
+  background: var(--input-bg, #fff);
+  color: var(--table-text, var(--text-color));
+}
+
+/* Small responsive tweak so the table card feels compact on small screens */
+@media (max-width: 768px) {
+  .data-table-wrapper { padding: 0.5rem; }
+  .table-search input[type="search"] { min-width: 140px; }
+}
+
+/* Chip/badge styles for session ID and event type columns (migrated from analytics.css)
+   Applied here so DataTable renders chips consistently across pages */
+.session-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: #fef3c7;
+  color: #92400e;
+  display: inline-block;
+  max-width: 20ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.event-type-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+.event-type-page_view { background: #dbeafe; color: #1d4ed8; }
+.event-type-click { background: #d1fae5; color: #047857; }
+.event-type-login { background: #fef3c7; color: #d97706; }
+.event-type-interaction { background: #ede9fe; color: #7c3aed; }
+

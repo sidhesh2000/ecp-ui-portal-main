@@ -1,0 +1,431 @@
+/* SCOPE ONLY FOR THIS PAGE */
+.volume-dashboard-wrapper {
+
+  width: 100%;
+
+  .pageTitle {
+    color: var(--text-primary, rgba(0, 0, 0, 0.87));
+    /* Heading/H4 */
+    font-family: Poppins;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: capitalize;
+    margin-left: 2vw;
+  }
+
+  .volumeDashboardMini .MuiGrid-root .MuiGrid-container .MuiGrid-direction-xs-row {
+   // min-height: 6vw;
+    display: flex;
+    align-items: center;
+  }
+
+  .dashboard-item {
+    color: var(--text-primary, rgba(0, 0, 0, 0.87));
+    -webkit-text-stroke-color: #F5F5F5;
+    font-family: Poppins;
+    font-style: normal;
+    line-height: normal;
+    letter-spacing: 0.024px;
+    text-transform: capitalize;
+    // width: 90px;
+    margin: 0 10px;
+    font-size: 1.1vw !important;
+    font-weight: 400 !important;
+    // display: flex;
+    align-items: center;
+  }
+
+
+  .breadcrumb {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 1rem;
+    /* converted 16px to rem */
+    line-height: 1.1;
+    letter-spacing: 0.5%;
+    text-transform: capitalize;
+    margin-left: 2.2vw !important;
+    margin-top: 1vw;
+  }
+
+  .dashboard-Instances {
+    width: 6.4vw;
+    height: 6vh;
+    font-size: 1.2vw !important;
+    line-height: 1.1vw !important;
+  }
+
+
+
+  /* VALUE styling (same as compute page) */
+  .dashboard-font-value {
+    color: var(--Dark-Text, #262626);
+    text-align: center;
+    font-family: Poppins;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.12px;
+    text-transform: capitalize;
+    margin: 0 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.7rem !important;
+    /* converted 2.7vw to rem */
+    width: 4rem;
+    /* converted 4vw to rem */
+    height: 6vh !important;
+    /* kept as vh */
+  }
+
+  /* LABEL styling (same as compute page) */
+  .ecp-mini-dashboard-title,
+  .dashboard-label {
+    font-family: Poppins;
+    font-size: 1.2rem !important;
+    /* converted 1.2vw to rem */
+    font-weight: 400;
+    line-height: 1.1rem !important;
+    /* converted 1.1vw to rem */
+    letter-spacing: 0.5%;
+    text-transform: capitalize;
+    width: 5rem;
+    /* converted 5vw to rem */
+    height: 1.9vh;
+    /* kept as vh */
+    display: flex;
+    align-items: center;
+  }
+
+  /* Title width/height (same as InstancesDashboard) */
+  .ecp-mini-dashboard-title {
+    width: 6.4rem;
+    /* converted 6.4vw to rem */
+    height: 5vh;
+    /* kept as vh */
+  }
+
+  .volume-group-form-container {
+    width: 100%;
+
+
+    //Accordion
+    .volume-group-accordion {
+      border-radius: 4px;
+      margin-bottom: 24px;
+      background-color: #0081A7;
+      color: white;
+      transition: background-color 0.3s ease;
+    }
+
+
+    /* ACCORDION */
+
+    .accordion-title {
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+    }
+
+    .MuiAccordion-heading .MuiButtonBase-root {
+      min-height: 40px !important;
+    }
+
+    .expand-icon {
+      color: #fff;
+    }
+
+    .add-icon {
+      margin-right: 8px;
+      font-size: 16px;
+      color: '#004B78';
+    }
+
+    .volume-group-accordion .accordion-header {
+      background-color: #0081A7;
+      border-radius: 4px;
+      font-weight: 600;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+    }
+
+    .volume-group-accordion .MuiAccordionSummary-content {
+      margin: 0 !important;
+      align-items: center;
+    }
+
+    .volume-group-accordion .MuiAccordionSummary-expandIconWrapper {
+      color: white;
+    }
+
+    .volume-group-accordion.expanded {
+      background-color: #004b78;
+    }
+
+    .volume-group-accordion.expanded .accordion-header {
+      background-color: #004b78;
+    }
+
+    .volume-group-accordion .accordion-details {
+      background-color: #f9f9f9;
+      color: #000;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .warning-box-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0px !important;
+      min-height: 40px;
+    }
+
+
+    .MuiButtonBase-root .MuiSvgIcon-root .MuiSvgIcon-fontSizeMedium .css-q7mezt {
+      font-size: 16px !important;
+    }
+
+    .MuiButtonBase-root .MuiButton-icon .MuiButton-startIcon .MuiButton-iconSizeMedium {
+      display: inherit;
+      margin-right: 2px;
+      margin-left: 2px;
+      font-size: 16px !important;
+    }
+
+    // .warning{
+    //   visibility: visible;
+    //   height:50px;
+    // }
+
+
+    .form-buttons {
+      display: flex;
+      // gap: 16px;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .create-btn {
+      // background-color: #78b4c7 !important;
+
+      // color: white !important;
+      // text-transform: uppercase;
+      // font-weight: 600;
+      // width: 6rem !important;
+      // height: 2.625rem;
+      background-color: #007c91;
+      text-transform: none;
+      color: #fff;
+      text-transform: uppercase;
+      font-weight: 600;
+      width: 11.875rem;
+      height: 2.625rem;
+
+      &:disabled,
+      &.Mui-disabled {
+        background-color: #bdbdbd !important; // greyed-out color
+        color: #ffffff !important;
+        cursor: not-allowed;
+        opacity: 0.7;
+      }
+    }
+
+    .create-btn:hover {
+      background-color: #1565c0 !important;
+    }
+
+    .create-btn.disabled,
+    .create-btn:disabled {
+      background-color: #b0b0b0 !important;
+      color: white !important;
+      cursor: not-allowed !important;
+    }
+
+    .cancel-btn {
+      text-transform: uppercase;
+      font-weight: 600;
+      color: #003560;
+      border-color: #00356080;
+      width: 11.875rem;
+      height: 2.625rem;
+    }
+
+    .cancel-btn:hover {
+      border-color: #0076ce;
+      color: #0076ce;
+    }
+
+    .MuiSvgIcon-root .MuiSvgIcon-fontSizeMedium {
+      font-size: 16px;
+      padding-left: 2px;
+    }
+
+    .help-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+      height: 2.625rem;
+      font-weight: 600;
+      color: #0076ce;
+      gap: 1px;
+      width: 70px !important;
+    }
+
+    // .help-btn .MuiButton-startIcon {
+    //     width: 90px;
+    //     gap: 2px; /* Adjust space between the icon and text */
+    // }
+
+    .help-btn:hover {
+      background-color: #f0f0f0;
+      /* Optional: Add hover effect */
+    }
+
+    .css-1ygddt1 {
+      display: inherit;
+      margin-right: 3px;
+      margin-left: 0px;
+      font-size: 9px;
+    }
+
+    .form-section {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+    }
+
+
+    .Desc_volume_box .description-box .MuiInputBase-root {
+      height: 7rem;
+    }
+
+    // .MuiButtonBase-root .MuiIconButton-root .MuiIconButton-sizeMedium .MuiAutocomplete-clearIndicator{
+    //   width:16px
+    // }
+
+    .accordion-details .MuiButtonBase-root {
+      min-width: 18.5% !important;
+      margin-right: 10px;
+    }
+
+    .accordion-details .MuiButtonBase-root .create-btn,
+    .accordion-details .MuiButtonBase-root .create-btn,
+    .accordion-details .MuiButtonBase-root .create-btn {
+      width: 28.5% !important;
+    }
+
+    .MuiButton-icon .MuiSvgIcon-root .MuiSvgIcon-fontSizeMedium .css-q7mezt {
+      font-size: 14px !important;
+      padding: 2px;
+    }
+
+    // .Mui-focused .MuiAutocomplete-clearIndicator .accordion-details .MuiButtonBase-root {
+    //     width: 0px !important;
+    // }
+
+    .volume-dashboard-wrapper .volume-group-form-container .volume-group-accordion .accordion-details {
+      margin-bottom: 3px;
+    }
+
+
+    .MuiOutlinedInput-root .MuiAutocomplete-endAdornment {
+      right: 9px;
+    }
+
+    .volume-type-box .MuiAutocomplete-root .MuiInputBase-root {
+      height: 7rem;
+    }
+
+    .equal-width-fields {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      width: 50%;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 20px;
+
+      >div {
+        flex: 1;
+      }
+    }
+
+    .Desc_volume_box {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+    }
+
+    .volume_box_act{
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      margin-top: 32px;
+    }
+
+    
+    .vol_footer_txt {
+        width: 70%;
+        align-items: center;
+        display: flex;
+      //  margin-top: 32px;
+      }
+
+       .vol_footer-btns{
+        width: 30%;
+      //  margin-top: 32px;
+       justify-content: flex-end;
+    }
+
+    .description-box {
+      width: 50%;
+      margin-bottom: 20px;
+
+    }
+
+    .volume-type-box {
+      width: 50%;
+      margin-bottom: 10px;
+      height: 4rem;
+    }
+
+    .equal-width-fields .MuiTextField-root,
+    .equal-width-fields .MuiFormControl-root {
+      width: 48%;
+      /* Distribute equally */
+    }
+
+
+    .MuiSelect-select.vol_Type {
+      width: 48%;
+    }
+
+
+    .equal-width-fields .MuiFormControl-root {
+      /* Make sure Volume Type is also full width */
+      width: 48%;
+      flex-grow: 1;
+    }
+
+    .expand-more-icon {
+      color: white;
+    }
+
+    .footerText {
+      color: #8C8C8C;
+      font-size: 12px;
+      font-family: Poppins !important;
+    }
+  }
+
+}

@@ -1,0 +1,201 @@
+@import '@fontsource/roboto/index.css';
+
+.overview-container {
+  width: 100%;
+  max-width: 1392px;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif !important;
+}
+
+.overview-detail-container {
+  // .subPanel{
+  //   padding-top: 10px;
+  // }
+  .css-v6c8m7 {
+    padding-top: 0px;
+  }
+  .css-19midj6 {
+    padding-top: 0px;
+}
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.left-header {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.overview-breadcrumb {
+  font-size: 14px;
+  color: #6b7280;
+  margin-left: 0;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.instance-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111827;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.action-btn-wrapper {
+  margin-right: 24px;
+}
+
+.action-btn {
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+
+.main-tabs {
+  border-right: 1px solid #e0e0e0;
+  min-width: 243px;
+
+  .MuiTab-root {
+   font-family: 'Roboto', sans-serif !important;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.4px;
+    color: #444;
+    padding: 8px 16px;
+    align-items: flex-start;
+    justify-content: space-around;
+
+    &:hover {
+      background-color: #f7f9fb;
+      color: #0081A7;
+    }
+
+    &.Mui-selected {
+      color: #0081A7;
+      background-color: #f3f6fc;
+      border-left: 3px solid #0081A7;
+    }
+  }
+
+  .MuiTabs-indicator {
+    display: none;
+    /* Hide default MUI indicator */
+  }
+}
+
+/* === RIGHT SIDE CONTENT === */
+.tab-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* === SUB TABS (INSIDE OVERVIEW) === */
+.subtabs-container {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.sub-tabs {
+  border-right: 1px solid #eee;
+  min-width: 243px;
+
+  .MuiTab-root {
+    font-family: 'Roboto', sans-serif !important;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.4px;
+    color: #555;
+    padding: 6px 12px;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    &:hover {
+      background-color: #f7f9fb;
+      color: #0081A7;
+    }
+
+    &.Mui-selected {
+      background-color: #f3f6fc;
+      color: #0081A7;
+      border-left: 3px solid #0081A7;
+    }
+  }
+
+  .MuiTabs-indicator {
+    display: none;
+  }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Roboto", sans-serif !important;
+  font-size: 14px;
+  color: #2b2b2b;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+
+  tbody tr {
+    border-bottom: 1px solid #e6e6e6;
+  }
+
+  td {
+    padding: 3px 10px;
+    vertical-align: middle;
+  }
+
+  // Left column (labels)
+  td:first-child {
+    text-align: left;
+    font-weight: 600;
+    color: #4f4f4f;
+    text-transform: capitalize;
+  }
+
+  // Right column (values)
+  td:last-child {
+    text-align: left;
+    color: #000;
+    font-weight: 400;
+    word-break: break-word;
+  }
+
+  // Subtle hover effect
+  tr:hover {
+    background-color: #fafafa;
+  }
+}
+
+
+/* === HEADER (for Interface tab etc.) === */
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+
+  h6 {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+
+}

@@ -1,0 +1,526 @@
+.snapshot-management-page {
+    .snapshot-container {
+        padding: 1rem !important;
+        display: flex;
+        flex-direction: column;
+        // gap: 1rem;
+    }
+
+    // Action buttons
+    .create-snapshot-button {
+        border-color: #00356080 !important;
+        color: #003560 !important;
+
+        &:hover {
+            border-color: #00356080 !important;
+            background-color: rgba(0, 53, 96, 0.04) !important;
+        }
+    }
+
+    .delete-snapshots-button {
+        .MuiButton-startIcon {
+            margin-right: 8px !important;
+        }
+
+        &.enabled {
+            border-color: rgba(216, 28, 53, 0.5) !important;
+            color: #D81C35 !important;
+
+            .MuiMuiIcon-root {
+                color: #D81C35 !important;
+            }
+
+            &:hover {
+                border-color: rgba(216, 28, 53, 0.7) !important;
+            }
+        }
+
+        &.disabled {
+            border-color: rgba(128, 128, 128, 0.5) !important;
+            color: rgba(128, 128, 128, 0.7) !important;
+
+            .MuiMuiIcon-root {
+                color: rgba(128, 128, 128, 0.7) !important;
+            }
+
+            &:hover {
+                border-color: rgba(128, 128, 128, 0.5) !important;
+            }
+
+            &.Mui-disabled {
+                border-color: rgba(128, 128, 128, 0.3) !important;
+                color: rgba(128, 128, 128, 0.5) !important;
+            }
+        }
+    }
+
+    // Dialog styles
+    .dialog-container {
+        .MuiPaper-root {
+            width: 500px;
+            max-width: 90vw;
+            border-radius: 8px;
+            padding-bottom: 6px;
+        }
+    }
+
+    .dialog-body {
+        display: flex;
+        flex-direction: column;
+        padding-top: 16px;
+    }
+
+    .dialog-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: flex-end;
+        padding: 16px 24px;
+    }
+
+    .dialog-cancel-button {
+        display: flex;
+        align-items: center;
+        background-color: white !important;
+        color: #003560 !important;
+        font-weight: 500 !important;
+        font-size: 0.8rem !important;
+        padding: 4px 10px !important;
+    }
+
+    .dialog-primary-button {
+        display: flex;
+        align-items: center;
+        font-weight: 500 !important;
+        font-size: 0.8rem !important;
+        padding: 4px 10px !important;
+        background: #0081A7 !important;
+    }
+
+    // Delete dialog styles
+    .snapshot-delete-dialog-content,
+    .snapshot-bulk-delete-dialog-content,
+    .snapshot-final-bulk-delete-dialog-content {
+        .delete-dialog-text {
+            margin-bottom: 8px;
+
+            .danger-text {
+                color: #D81C35;
+            }
+        }
+    }
+
+    .snapshot-delete-dialog-input,
+    .snapshot-bulk-delete-dialog-input {
+        margin-top: 16px;
+
+        .dialog-text-field {
+            width: 100%;
+        }
+    }
+
+    .final-delete-dialog {
+        margin: 0;
+
+        .MuiPaper-root {
+            width: 30.08vw;
+        }
+    }
+
+    .final-delete-dialog-content {
+        padding: 1.25rem 1.5rem;
+        height: 34.8%;
+        gap: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .final-cancel-button {
+        height: 48.387% !important;
+        width: 16.67% !important;
+        background-color: white !important;
+        color: #003560 !important;
+        font-weight: 500 !important;
+        font-size: 0.8rem !important;
+        padding: 0.5rem 1rem !important;
+    }
+
+    .delete-button {
+        background-color: #D81C35 !important;
+        color: white !important;
+
+        &:hover {
+            background-color: #B71C1C !important;
+        }
+    }
+
+    .continue-button {
+        &.disabled {
+            opacity: 0.5;
+        }
+
+        &.enabled {
+            opacity: 1;
+        }
+    }
+}
+
+// Global styles for Mount Dialog (MUI dialogs render outside parent scope)
+.mount-dialog-help-text,
+.MuiTypography-root.mount-dialog-help-text {
+    font-weight: 400 !important;
+    color: #8C8C8C !important;
+    font-size: 14px !important;
+    margin-bottom: 16px !important;
+    line-height: 1.4 !important;
+}
+
+.mount-dialog-instances-label,
+.MuiTypography-root.mount-dialog-instances-label {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    margin-bottom: 12px !important;
+    color: #000000 !important;
+    line-height: 1.5 !important;
+}
+
+.mount-dialog-checkboxes {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    width: 100% !important;
+}
+
+.instance-checkbox-label {
+    display: flex !important;
+    align-items: center !important;
+    cursor: pointer !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    input[type="checkbox"] {
+        margin-right: 8px !important;
+        margin-left: 0 !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        flex-shrink: 0 !important;
+        width: auto !important;
+        height: auto !important;
+    }
+
+    .instance-name-text,
+    .MuiTypography-root.instance-name-text {
+        font-size: 14px !important;
+        color: #000000 !important;
+        font-weight: 400 !important;
+        line-height: 1.4 !important;
+        flex: 1 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+    }
+}
+.oneclick-dialog-container{
+    .MuiDialogTitle-root{
+     padding-left: 24px;
+     padding-right: 24px;   
+    }
+    .MuiDialogContent-root{
+        gap: 10px;
+        padding: 0 24px;
+        padding-top: 5px !important;
+    }
+    .MuiDialogActions-root{
+        padding: 16px 24px;
+        display: flex;
+        gap: 8px;
+        .dialog-actions{
+            display: flex;
+            gap: 8px;
+            .dialog-cancel-button{
+                display: flex;
+        align-items: center;
+
+                padding: 4px 10px;
+                height: 30px;
+                color:#003560;
+                font-weight:500;
+                border: 1px solid #00356080;
+            }
+            .dialog-primary-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                background: #0081A7;
+                color: #FFFFFF;
+            }
+        }
+    }
+}
+.inplace-dialog-container{
+    .MuiDialogTitle-root{
+     padding-left: 24px;
+     padding-right: 24px;   
+    }
+    .MuiDialogContent-root{
+        gap: 10px;
+        padding: 0 24px;
+        padding-top: 5px !important;
+        .dialog-body{
+            display: flex;
+            flex-direction: column;
+            max-height: 50vh;      
+            overflow: hidden; 
+            .inplace-body-accordions{
+                flex: 1;              
+                overflow-y: auto;    
+                padding-right: 8px; 
+            }
+            }
+        .ecp-accordion{
+            
+  box-shadow:
+    0px 4px 5px -2px #00000033,
+    0px 7px 10px 1px #00000024,
+    0px 2px 16px 1px #0000001F;
+        }
+        .ecp-accordion .MuiAccordionSummary-root {
+            color: #003560;
+            background-color: #fff;
+            border: 1px solid #003560;
+            text-transform: capitalize;
+            border-radius: 4px;
+            min-height: 40px !important;
+            align-items: center;
+           
+            .ecp-accordion .ecpExpandIcon {
+            color: #003560;
+                }
+            
+
+}
+    .ecp-accordion .ecpExpandIcon {
+    color: #003560;
+}
+
+    // When accordion is expanded, change icon color to white
+    .ecp-accordion.Mui-expanded .MuiAccordionSummary-root
+    // .ecpExpandIcon
+     {
+        color: #fff;
+        background-color: #003560;
+        .ecpExpandIcon{
+        color: #fff;
+        background-color: #003560;            
+        }
+    }
+    }
+    .MuiDialogActions-root{
+        padding: 16px 24px;
+        display: flex;
+        gap: 8px;
+        .dialog-actions{
+            display: flex;
+            gap: 8px;
+            .dialog-cancel-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                color:#003560;
+                font-weight:500;
+                border: 1px solid #00356080;
+            }
+            .dialog-primary-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                background: #0081A7;
+                color: #FFFFFF;
+            }
+        }
+    }
+}
+.selective-dialog-container{
+    .MuiDialogTitle-root{
+     padding-left: 24px;
+     padding-right: 24px;   
+    }
+    .MuiDialogContent-root{
+        gap: 10px;
+        padding: 0 24px;
+        padding-top: 5px !important;
+        .dialog-body{
+            display: flex;
+            flex-direction: column;
+            max-height: 62vh;      
+            overflow: hidden; 
+            .selective-body-accordions{
+                    flex: 1;              
+                    overflow-y: auto;    
+                    padding-right: 8px;  
+                }
+            }
+        .snapshotslectheading {
+            font-size: 16px;
+            padding-top: 16px;
+            padding-bottom: 16px;
+        }
+        .ecp-accordion{
+            
+  box-shadow:
+    0px 4px 5px -2px #00000033,
+    0px 7px 10px 1px #00000024,
+    0px 2px 16px 1px #0000001F;
+        }
+        .ecp-accordion .MuiAccordionSummary-root {
+            color: #003560;
+            background-color: #fff;
+            border: 1px solid #003560;
+            text-transform: capitalize;
+            border-radius: 4px;
+            min-height: 40px !important;
+            align-items: center;
+            .ecp-accordion .ecpExpandIcon {
+            color: #003560;
+                }
+
+}
+    .ecp-accordion .ecpExpandIcon {
+    color: #003560;
+}
+
+    // When accordion is expanded, change icon color to white
+    .ecp-accordion.Mui-expanded .MuiAccordionSummary-root{
+        color: #fff;
+        background-color: #003560;
+        .ecpExpandIcon{
+        color: #fff;
+        background-color: #003560;            
+        }
+    }
+    
+
+    }
+    .MuiDialogActions-root{
+        padding: 16px 24px;
+        display: flex;
+        gap: 8px;
+        .dialog-actions{
+            display: flex;
+            gap: 8px;
+            .dialog-cancel-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                color:#003560;
+                font-weight:500;
+                border: 1px solid #00356080;
+            }
+            .dialog-primary-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                background: #0081A7;
+                color: #FFFFFF;
+            }
+        }
+    }
+}
+.createsnapshot-dialog-container{
+    .MuiDialogContent-root{
+        padding: 0 24px;
+        padding-top: 5px !important;
+    }
+    .dialog-actions{
+            display: flex;
+            gap: 8px;
+            padding: 16px 24px;
+                .dialog-cancel-button{
+                    display: flex;
+                    align-items: center;
+                    padding: 4px 10px;
+                    height: 30px;
+                    color:#003560;
+                    font-weight:500;
+                    border: 1px solid #00356080;
+                }
+                .dialog-primary-button{
+                    display: flex;
+                    align-items: center;
+                    padding: 4px 10px;
+                    height: 30px;
+                    background: #0081A7;
+                    color: #FFFFFF;
+                }
+    }
+}
+.mount-dialog-container{
+    .MuiDialogTitle-root{
+     padding-left: 24px;
+     padding-right: 24px;   
+    }
+    .MuiDialogContent-root{
+        gap: 10px;
+        padding: 0 24px;
+        padding-top: 5px !important;
+            .dialog-body{
+                display: flex;
+                flex-direction: column;
+                max-height: 40vh;      
+                overflow: hidden; 
+            .mount-dialog-checkboxes{
+                    flex: 1;              
+                    overflow-y: auto;    
+                    padding-right: 8px;
+                    box-sizing: border-box;  
+                }
+            }
+    }
+    .MuiDialogActions-root{
+        padding: 16px 24px;
+        display: flex;
+        gap: 8px;
+        .dialog-actions{
+            display: flex;
+            gap: 8px;
+            .dialog-cancel-button{
+                display: flex;
+        align-items: center;
+
+                padding: 4px 10px;
+                height: 30px;
+                color:#003560;
+                font-weight:500;
+                border: 1px solid #00356080;
+            }
+            .dialog-primary-button{
+                display: flex;
+                align-items: center;
+                padding: 4px 10px;
+                height: 30px;
+                background: #0081A7;
+                color: #FFFFFF;
+            }
+        }
+    }
+}
+.textfield-snapshotlist{
+    .Mui-focused {
+        border: #0081A7;
+    }
+}
+.textfield-snapshotlist1{
+    margin-top: 5px !important;
+}
+.bkpdlt-dialog-text-field{
+    width: 100%;
+    margin-bottom: 0 !important;
+}

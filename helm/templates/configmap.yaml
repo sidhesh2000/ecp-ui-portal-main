@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Values.config.name }}
+data:
+  config.js: |
+    window.appConfig = {
+    {{- range $key, $value := .Values.appEnv }}
+      {{ $key }}: "{{ $value }}",
+    {{- end }}
+    };

@@ -1,0 +1,697 @@
+Module,Method,Endpoint,Description,Parameters,Response
+Orchestration,GET,/orchestration/stacks,List Stacks,,"{
+  ""data"": [
+    {
+      ""stack_name"": ""aswini-k8s-3pg5lw64rtdz"",
+      ""id"": ""870f9be6-6478-4dc5-bda3-e4d781137607"",
+      ""created"": ""1 minute"",
+      ""updated"": ""Never"",
+      ""status"": ""CREATE_FAILED""
+    }
+  ],
+  ""meta"": {
+    ""total"": 1,
+    ""cache"": {
+      ""last_updated"": ""2025-11-13T11:50:12.397340+00:00""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stacks fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/stacks/{stack_id},Stack Detail,stack_id(mandatory),"{
+  ""data"": [
+    {
+      ""core"": {
+        ""name"": ""aswini-k8s-3pg5lw64rtdz"",
+        ""id"": ""870f9be6-6478-4dc5-bda3-e4d781137607"",
+        ""description"": ""This template will boot a Kubernetes cluster with one or more minions (as specified by the number_of_minions parameter, which defaults to 1).\n"",
+        ""status"": ""CREATE_FAILED"",
+        ""status_reason"": ""Resource CREATE failed: BadRequest: resources.kube_masters.resources[0].resources.kube_node_volume: Availability zone 'zone2' is invalid. (HTTP 400) (Request-ID: req-900a760c-d19b-4283-9abb-6857da842f4f)"",
+        ""created"": ""2 minutes"",
+        ""last_updated"": ""Never""
+      },
+      ""outputs"": {
+        ""values"": {
+          ""kube_minions_private"": null,
+          ""kube_minions"": null,
+          ""registry_address"": ""localhost:5000"",
+          ""kube_masters_private"": [
+            null
+          ],
+          ""kube_masters"": [
+            null
+          ],
+          ""api_address"": """"
+        }
+      },
+      ""parameters"": {
+        ""values"": {
+          ""OS::stack_id"": ""870f9be6-6478-4dc5-bda3-e4d781137607"",
+          ""OS::project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+          ""OS::stack_name"": ""aswini-k8s-3pg5lw64rtdz"",
+        }...
+      },
+      ""launch"": {
+        ""timeout_display"": ""60 Minutes"",
+        ""rollback_enabled"": false
+      }
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stack detail fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/stacks/{stack_id}/resources,List Stack Resources,stack_id(mandatory),"{
+  ""data"": [
+    {
+      ""stack_resource"": ""secgroup_rule_udp_kube_minion"",
+      ""resource"": ""e52d3faa-ce33-461a-a3c6-8acfd6d4046c"",
+      ""stack_resource_type"": ""OS::Neutron::SecurityGroupRule"",
+      ""required_by"": [],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""kube_cluster_deploy"",
+      ""resource"": ""8ac302fb-5bf6-4acc-aebe-82e2e440ae2e"",
+      ""stack_resource_type"": ""OS::Heat::SoftwareDeployment"",
+      ""required_by"": [],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""kube_cluster_config"",
+      ""resource"": ""732f6c5f-c184-4c7f-b2b4-9995c68510e5"",
+      ""stack_resource_type"": ""OS::Heat::SoftwareConfig"",
+      ""required_by"": [
+        ""kube_cluster_deploy""
+      ],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""api_address_floating_switch"",
+      ""resource"": ""754260e2-e4f2-4343-bc1c-96a0fdd1629b"",
+      ""stack_resource_type"": ""Magnum::FloatingIPAddressSwitcher"",
+      ""required_by"": [],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""kube_minions"",
+      ""resource"": ""ee71d812-6dd4-4b7d-8ac4-b21047ee7d47"",
+      ""stack_resource_type"": ""OS::Heat::ResourceGroup"",
+      ""required_by"": [],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""etcd_address_lb_switch"",
+      ""resource"": ""a0f38e0a-3e09-4826-bc2e-d4f38838ce4f"",
+      ""stack_resource_type"": ""Magnum::ApiGatewaySwitcher"",
+      ""required_by"": [
+        ""kube_minions""
+      ],
+      ""date_updated"": ""2 days, 37 minutes"",
+      ""status"": ""Create Complete"",
+      ""status_reason"": ""state changed""
+    }....
+  ],
+  ""meta"": {
+    ""total"": 16
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stack resources fetched Successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/stacks/{stack_name}/{stack_id}/resources/{resource_name},Get Stack Resource Detail,"stack_id(mandatory)
+stack_name(mandatory)
+resource_name(mandatory)","{
+  ""data"": {
+    ""stack_resource_id"": ""my_volume_attachment"",
+    ""resource_id"": ""1b3d33aa-b871-4adf-8c64-42fa9772713e"",
+    ""stack_resource_type"": ""OS::Cinder::VolumeAttachment"",
+    ""description"": """",
+    ""status"": ""Create Complete"",
+    ""status_reason"": ""state changed"",
+    ""last_updated"": ""2 months, 3 weeks"",
+    ""resource_metadata"": {}
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stack resource detail fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/stacks/{stack_id}/events,List Stack Events,stack_id(mandatory),"{
+  ""data"": [
+    {
+      ""stack_resource"": ""aswini-test-hy3e5xw5w2kp"",
+      ""resource"": ""f47b7cc4-e347-44d7-9c0d-f2a7a4b91ae0"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check Complete"",
+      ""status_reason"": ""Stack CHECK completed successfully. 'CHECK' not fully supported (see resources)""
+    },
+    {
+      ""stack_resource"": ""kube_minions"",
+      ""resource"": ""4a5e5dc6-21a0-43b8-99d5-83b94ce8db9f"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""api_address_floating_switch"",
+      ""resource"": ""29807600-bd44-44cd-b0d9-2e8090916314"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check Complete"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""kube_cluster_deploy"",
+      ""resource"": ""fb0a3617-9303-48cb-8d7e-9d225a43c699"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check Complete"",
+      ""status_reason"": ""CHECK not supported for OS::Heat::SoftwareDeployment""
+    },
+    {
+      ""stack_resource"": ""kube_minions"",
+      ""resource"": ""4a5e5dc6-21a0-43b8-99d5-83b94ce8db9f"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check In Progress"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""api_address_floating_switch"",
+      ""resource"": ""29807600-bd44-44cd-b0d9-2e8090916314"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check In Progress"",
+      ""status_reason"": ""state changed""
+    },
+    {
+      ""stack_resource"": ""etcd_address_lb_switch"",
+      ""resource"": ""0ab7dd9c-37eb-494c-af51-13553ccd3c3b"",
+      ""time_since"": ""3 days, 23 hours"",
+      ""status"": ""Check Complete"",
+      ""status_reason"": ""state changed""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 61
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stack events fetched Successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/stacks/{stack_id}/template,Show Stack Template,stack_id(mandatory)," {
+  ""data"": {
+      ""template"": ""heat_template_version: queens\ndescription: 'This template will boot a Kubernetes cluster with one or more minions\n  (as specified by the number_of_minions parameter, which defaults to 1).\n\n  '\nconditions:\n  create_cluster_resources:\n    equals:\n    - get_param: is_cluster_stack\n    - true\n  is_master:\n    and:\n    - equals:\n      - get_param: master_role\n      - master\n    - equals:\n      - get_param: worker_role\n      - ''\n  is_worker:\n    not:\n      equals:\n      - get_param: worker_role\n      - ''\n  master_only:\n    or:\n    - create_cluster_resources\n    - is_master\n  worker_only:\n    or:\n    - create_cluster_resources\n  ......
+},
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Stack template fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/resource_types,List Resource Types,,"{
+  ""data"": [
+    {
+      ""type"": ""AWS::AutoScaling::AutoScalingGroup""
+    },
+    {
+      ""type"": ""AWS::AutoScaling::LaunchConfiguration""
+    },
+    {
+      ""type"": ""AWS::AutoScaling::ScalingPolicy""
+    },
+    {
+      ""type"": ""AWS::CloudFormation::Stack""
+    }....
+  ],
+  ""meta"": {
+    ""total"": 235
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Resource Type fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/resource_types/{type_name},Get Resource Type Detail,type_name(mandatory),"{
+  ""data"": {
+    ""type"": ""AWS::AutoScaling::AutoScalingGroup"",
+    ""attributes"": ""InstanceList:\n  description: A comma-delimited list of server ip addresses. (Heat extension).\n  type: string\nshow:\n  description: Detailed information about resource.\n  type: map\n"",
+    ""properties"": ""AvailabilityZones:\n  type: list\n  description: Not Implemented.\n  required: true\n  update_allowed: false\n  immutable: false\nLaunchConfigurationName:\n  type: string\n  description: The reference to a LaunchConfiguration resource.\n  required: false\n  update_allowed: true\n  immutable: false\nInstanceId:\n  ...
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Resource Type detail fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/template_versions,List Template Versions,,"{
+  ""data"": [
+    {
+      ""version"": ""AWSTemplateFormatVersion.2010-09-09"",
+      ""type"": ""CFN""
+    },
+    {
+      ""version"": ""HeatTemplateFormatVersion.2012-12-12"",
+      ""type"": ""CFN""
+    },
+    {
+      ""version"": ""heat_template_version.2013-05-23"",
+      ""type"": ""HOT""
+    }...
+  ],
+  ""meta"": {
+    ""total"": 12
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Template version fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,GET,/orchestration/template_versions/{version},Get Template Version Detail,version(mandatory),"{
+  ""data"": {
+    ""version"": ""AWSTemplateFormatVersion.2010-09-09"",
+    ""type"": null,
+    ""functions"": [
+      {
+        ""function"": ""Fn::FindInMap"",
+        ""description"": ""A function for resolving keys in the template mappings.""
+      },
+      {
+        ""function"": ""Fn::GetAZs"",
+        ""description"": ""A function for retrieving the availability zones.""
+      },
+      {
+        ""function"": ""Ref"",
+        ""description"": ""A function for resolving parameters or resource references.""
+      },      
+      {
+        ""function"": ""Fn::Join"",
+        ""description"": ""A function for joining strings.""
+      }...
+    ]
+  },
+  ""meta"": {
+    ""total"": 12
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Template version detail fetched successfully""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks,Launch Stack,"{
+  ""template_source"": ""file"",
+  ""stack_name"": ""test-stack"",
+  ""rollback_on_failure"": false,
+  ""timeout_mins"": 60,
+  ""template_file"": ""test-stack.yml"",
+  ""template_data"": """",
+  ""template_url"": """",
+  ""environment_source"": """",
+  ""environment_file"": """",
+  ""environment_data"": """",
+  ""parameters"": {
+    ""test"": ""env"",
+    ""test1"": ""env1""
+  },
+  ""user_password"": ""password""(horizon)
+}","{
+  ""data"": {
+    ""id"": ""39d514b8-b5fb-4f5f-be20-a5c8cb276413""
+  },
+  ""status"": {
+    ""code"": 201,
+    ""message"": ""Stack creation started""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/validate,Validate Stack,"{
+  ""template_source"": ""file"",
+  ""template_file"": ""test-stack.yml"",
+  ""template_data"": """",
+  ""template_url"": """",
+  ""environment_source"": """",
+  ""environment_file"": """",
+  ""environment_data"": """"
+}","{
+  ""data"": {
+    ""description"": ""No description"",
+    ""parameters"": [
+      {
+        ""name"": ""key_name"",
+        ""label"": ""key_name"",
+        ""type"": ""string"",
+        ""description"": """",
+    +A4:F4    ""default"": null,
+        ""hidden"": false,
+        ""required"": true,
+        ""constraints"": []
+      },
+      {
+        ""name"": ""network_id"",
+        ""label"": ""network_id"",
+        ""type"": ""string"",
+        ""description"": """",
+        ""default"": null,
+        ""hidden"": false,
+        ""required"": true,
+        ""constraints"": []
+      },
+      {
+        ""name"": ""security_group"",
+        ""label"": ""security_group"",
+        ""type"": ""string"",
+        ""description"": """",
+        ""default"": null,
+        ""hidden"": false,
+        ""required"": true,
+        ""constraints"": []
+      }
+    ],
+    ""reauth"": {
+      ""required"": true,
+      ""label"": ""Password for user \""1404562\""""
+    }
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Validated""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/preview,Preview Stack,"{
+  ""template_source"": ""file"",
+  ""stack_name"": ""test-stack1"",
+  ""rollback_on_failure"": false,
+  ""timeout_mins"": 60,
+  ""template_file"": ""test.yml"",
+  ""template_url"": ""string"",
+  ""template_data"": ""string"",
+  ""environment_source"": """",
+  ""environment_file"": """",
+  ""environment_data"": ""string"",
+  ""parameters"": {},
+  ""user_password"": ""password""(horizon)
+}","{
+  ""data"": {
+    ""stack"": {
+      ""stack_name"": ""test-stack1"",
+      ""id"": ""None"",
+      ""creation_time"": ""2025-12-17T06:53:46Z"",
+      ""updated_time"": null,
+      ""deletion_time"": null,
+      ""notification_topics"": [],
+      ""description"": ""Minimal test stack without parameters or keypair"",
+      ""template_description"": ""Minimal test stack without parameters or keypair"",
+      ""capabilities"": [],
+      ""disable_rollback"": true,
+      ""timeout_mins"": 60,
+      ""stack_owner"": ""1404562"",
+      ""parent"": null,
+      ""stack_user_project_id"": null,
+      ""tags"": null,
+      ""outputs"": []
+    },
+    ""parameters"": {
+      ""OS::stack_id"": ""None"",
+      ""OS::project_id"": ""3ea98598593745f58de5fc60755bcdf2"",
+      ""OS::stack_name"": ""test-stack1""
+    },
+    ""links"": [
+      {
+        ""href"": ""https://heat.tcsecp.com:8004/v1/3ea98598593745f58de5fc60755bcdf2/stacks/test-stack1/None"",
+        ""rel"": ""self""
+      }
+    ],
+    ""resources"": [
+      {
+        ""updated_time"": null,
+        ""creation_time"": null,
+        ""resource_name"": ""test_server"",
+        ""physical_resource_id"": """",
+        ""resource_action"": ""INIT"",
+        ""resource_status"": ""COMPLETE"",
+        ""resource_status_reason"": """",
+        ""resource_type"": ""OS::Nova::Server"",
+        ""resource_identity"": {
+          ""tenant"": ""3ea98598593745f58de5fc60755bcdf2"",
+          ""stack_name"": ""test-stack1"",
+          ""stack_id"": ""None"",
+          ""path"": ""/resources/test_server""
+        },
+        ""stack_identity"": {
+          ""tenant"": ""3ea98598593745f58de5fc60755bcdf2"",
+          ""stack_name"": ""test-stack1"",
+          ""stack_id"": ""None"",
+          ""path"": """"
+        },
+        ""stack_name"": ""test-stack1"",
+        ""required_by"": [],
+        ""description"": """",
+        ""metadata"": {},
+        ""attributes"": {
+          ""accessIPv4"": null,
+          ""instance_name"": null,
+          ""accessIPv6"": null,
+          ""console_urls"": null,
+          ""name"": null,
+          ""os_collect_config"": null,
+          ""tags"": null,
+          ""networks"": null,
+          ""first_address"": null,
+          ""addresses"": null
+        },
+        ""properties"": {
+          ""name"": ""test-server-no-params"",
+          ""image"": ""b0c68c5c-ac3c-4256-9207-6e3ebc80e2ee"",
+          ""block_device_mapping"": null,
+          ""block_device_mapping_v2"": null,
+          ""flavor"": ""m1.tiny"",
+          ""flavor_update_policy"": ""RESIZE"",
+          ""image_update_policy"": ""REBUILD"",
+          ""key_name"": null,
+          ""admin_user"": null,
+          ""availability_zone"": null,
+          ""security_groups"": [],
+          ""networks"": [
+            {
+              ""uuid"": null,
+              ""network"": ""e4197de0-826f-48bb-b96d-22f0622cffc7"",
+              ""allocate_network"": null,
+              ""fixed_ip"": null,
+              ""port"": null,
+              ""port_extra_properties"": null,
+              ""subnet"": null,
+              ""floating_ip"": null,
+              ""tag"": null
+            }
+          ],
+          ""scheduler_hints"": null,
+          ""metadata"": {},
+          ""user_data_format"": ""HEAT_CFNTOOLS"",
+          ""software_config_transport"": ""POLL_SERVER_CFN"",
+          ""user_data_update_policy"": ""REPLACE"",
+          ""user_data"": """",
+          ""reservation_id"": null,
+          ""config_drive"": null,
+          ""diskConfig"": null,
+          ""personality"": {},
+          ""admin_pass"": null,
+          ""tags"": null,
+          ""deployment_swift_data"": {
+            ""container"": null,
+            ""object"": null
+          }
+        }
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Preview generated""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/{stack_name}/{stack_id}/check,Check Stack,"stack_id(mandatory)
+stack_name(mandatory)
+","{
+  ""data"": {
+    ""stack_name"": ""test-stack"",
+    ""stack_id"": ""39d514b8-b5fb-4f5f-be20-a5c8cb276413"",
+    ""action"": ""check""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Check requested""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/{stack_name}/{stack_id}/suspend,Suspend Stack,"stack_id(mandatory)
+stack_name(mandatory)","{
+  ""data"": {
+    ""stack_name"": ""test-stack"",
+    ""stack_id"": ""39d514b8-b5fb-4f5f-be20-a5c8cb276413"",
+    ""action"": ""suspend""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Suspend requested""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/{stack_name}/{stack_id}/resume,Resume Stack,"stack_id(mandatory)
+stack_name(mandatory)","{
+  ""data"": {
+    ""stack_name"": ""test-stack"",
+    ""stack_id"": ""39d514b8-b5fb-4f5f-be20-a5c8cb276413"",
+    ""action"": ""resume""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Resume requested""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/actions/bulk,Bulk Stack Actions,"action: check, suspend, resume
+
+{
+  ""action"": ""check"",
+  ""items"": [
+    {
+      ""stack_name"": ""string"",
+      ""stack_id"": ""string""
+    }
+  ]
+}
+
+Example:
+{
+  ""action"": ""check"",
+  ""items"": [
+    {
+      ""stack_name"": ""aswini"",
+      ""stack_id"": ""b2403cbf-c5e1-414c-b78c-d37c2777c594""
+    },
+    {
+      ""stack_name"": ""test"",
+      ""stack_id"": ""689feeb1-14aa-4456-8808-5b71109a170f""
+    }
+  ]
+}","{
+  ""data"": {
+    ""action"": ""check"",
+    ""requested"": 2,
+    ""success"": 2,
+    ""failed"": 0,
+    ""results"": [
+      {
+        ""stack_name"": ""aswini"",
+        ""stack_id"": ""b2403cbf-c5e1-414c-b78c-d37c2777c594"",
+        ""action"": ""check"",
+        ""ok"": true,
+        ""status_code"": 202,
+        ""message"": ""Check requested"",
+        ""error"": null
+      },
+      {
+        ""stack_name"": ""test"",
+        ""stack_id"": ""689feeb1-14aa-4456-8808-5b71109a170f"",
+        ""action"": ""check"",
+        ""ok"": true,
+        ""status_code"": 202,
+        ""message"": ""Check requested"",
+        ""error"": null
+      }
+    ]
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Bulk 'check' requested for 2 stack(s)""
+  },
+  ""error"": null
+}"
+Orchestration,DELETE,/orchestration/stacks/{stack_name}/{stack_id},Delete Stack,"stack_id(mandatory)
+stack_name(mandatory)","{
+  ""data"": {
+    ""stack_name"": ""test-stack"",
+    ""stack_id"": ""39d514b8-b5fb-4f5f-be20-a5c8cb276413""
+  },
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Delete requested""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/{stack_name}/{stack_id},Change Stack Template,"stack_id(mandatory)
+stack_name(mandatory)","{
+  ""data"": {
+    ""stack_name"": ""test1"",
+    ""stack_id"": ""c84e1985-02b2-480e-b199-cf7eaf9953e8""
+},
+  ""status"": {
+    ""code"": 202,
+    ""message"": ""Stack update started""
+  },
+  ""error"": null
+}"
+Orchestration,POST,/orchestration/stacks/delete,Delete Multiple Stack,"{
+  ""items"": [
+    {
+      ""stack_name"": ""string"",
+      ""stack_id"": ""string""
+    }
+  ]
+}
+
+Example:
+{
+  ""items"": [
+    {
+      ""stack_name"": ""test1"",
+      ""stack_id"": ""15d752f5-bb29-444b-acf8-2cbb2623d226""
+    },
+    {
+      ""stack_name"": ""aswini-test"",
+      ""stack_id"": ""a84c73ab-b337-42c0-8167-5efbfeffc7eb""
+    }
+  ]
+}","{
+  ""data"": [
+    {
+      ""stack_name"": ""test1"",
+      ""stack_id"": ""15d752f5-bb29-444b-acf8-2cbb2623d226"",
+      ""status"": ""DELETING"",
+      ""error"": null
+    },
+    {
+      ""stack_name"": ""aswini-test"",
+      ""stack_id"": ""a84c73ab-b337-42c0-8167-5efbfeffc7eb"",
+      ""status"": ""DELETING"",
+      ""error"": null
+    }
+  ],
+  ""status"": {
+    ""code"": 200,
+    ""message"": ""Bulk delete requested (success=2, failed=0)""
+  },
+  ""error"": null
+}"

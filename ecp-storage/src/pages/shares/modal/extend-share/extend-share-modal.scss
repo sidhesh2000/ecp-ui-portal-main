@@ -1,0 +1,53 @@
+.extended-popup {
+    .MuiDialog-paper {
+        width: 26vw;
+        max-width: 26vw;
+        border-radius: 4px;
+    }
+
+    .MuiDialogTitle-root .MuiTypography-root {
+        font-weight: 500;
+        font-size: 1.25rem;
+    }
+}
+
+.button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 16px;
+
+    .extendBtn {
+        background-color: #0081a7;
+        color: #ffffff;
+
+        &:disabled,
+        &.Mui-disabled {
+            background-color: #bdbdbd !important; // greyed-out color
+            color: #ffffff !important;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+    }
+
+    .cancelBtn {
+        color: #003560 !important;
+        border-color: #00356080;
+    }
+}
+
+.graph-card {
+    margin-bottom: 16px;
+    padding: 16px;
+    overflow: hidden;
+    background-color: #fafafa;
+
+    .graph-title {
+        font-weight: 500;
+        font-size: 14px;
+    }
+}
+
+.top-text {
+    color: #8C8C8C;
+}

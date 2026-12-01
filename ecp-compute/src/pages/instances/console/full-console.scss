@@ -1,0 +1,19 @@
+.full-console-page {
+  padding: 1.5rem;
+  background-color: #121212;
+  color: white;
+  // min-height: 100vh;
+}
+
+.full-console-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.full-console-screen {
+  border-radius: 12px;
+  // overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,234 @@
+.backup-details-container {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.backup-details-tabs {
+  height: 100%;
+  
+  .MuiTab-root {
+    min-width: auto;
+    padding: 8px 16px;
+    text-transform: none;
+    font-weight: 500;
+    
+    &.Mui-selected {
+      background-color: rgba(11, 111, 226, 0.08);
+      border-left: 3px solid #0B6FE2;
+    }
+  }
+}
+
+.backup-subtabs {
+  .MuiTab-root {
+    font-size: 14px;
+    min-height: 40px;
+    
+    &.Mui-selected {
+      background-color: rgba(11, 111, 226, 0.04);
+      border-left: 2px solid #0B6FE2;
+    }
+  }
+}
+
+.instance-nested-tabs {
+  .MuiTab-root {
+    font-size: 14px;
+    min-height: 36px;
+    padding: 6px 12px;
+    
+    &.Mui-selected {
+      background-color: transparent !important;
+      border-left: none !important;
+      font-weight: 500;
+    }
+    
+    &:hover {
+      background-color: rgba(11, 111, 226, 0.02);
+    }
+  }
+}
+
+// Accordion styling specific to backup details screen
+.backup-details-accordions {
+.ecp-accordion .MuiAccordionSummary-root {
+    color: #003560;
+    background-color: #fff;
+    border: 1px solid #003560;
+    text-transform: capitalize;
+    border-radius: 4px;
+    min-height: 40px !important;
+    align-items: center;
+    .ecp-accordion .ecpExpandIcon {
+    color: #003560;
+}
+
+}
+    .ecp-accordion .ecpExpandIcon {
+    color: #003560;
+}
+
+    // When accordion is expanded, change icon color to white
+    .ecp-accordion.Mui-expanded .MuiAccordionSummary-root{
+        color: #fff;
+        background-color: #003560;
+        .ecpExpandIcon{
+        color: #fff;
+        background-color: #003560;            
+        }
+    }
+    // Table styling inside backup details accordions - scoped to backup details page only
+    .backup-details-table-container {
+        // overflow-x: auto;
+        max-width: 100%;
+        
+        .MuiTable-root {
+            min-width: unset;
+            table-layout: auto;
+            
+            .MuiTableHead-root {
+                .MuiTableCell-head {
+                    padding: 8px 12px;
+                    font-weight: 600;
+                    font-size: 0.875rem;
+                    white-space: nowrap;
+                  
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                }
+            }
+            
+            .MuiTableBody-root {
+                .MuiTableRow-root {
+                    .MuiTableCell-body {
+                        padding: 8px 12px;
+                        font-size: 0.8rem;
+                       
+                        overflow: hidden;
+                        text-overflow: ellipsis;
+                        white-space: nowrap;
+                        
+                        &:hover {
+                            overflow: visible;
+                            white-space: normal;
+                            word-wrap: break-word;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Specific column width controls for different table types - backup details specific
+    .backup-details-security-groups-table {
+        .MuiTable-root {
+            min-width: unset;
+        }
+       
+    }
+
+    .backup-details-flavours-table {
+        .MuiTable-root {
+            min-width: unset;
+        }
+       
+    }
+
+    .backup-details-network-info-table {
+        .MuiTable-root {
+            min-width: unset;
+        }
+        
+    }
+
+    .backup-details-volumes-table {
+         .MuiTable-root {
+            min-width: unset;
+        }
+    }
+}
+
+.backup-details-content {
+  padding: 16px;
+  height: 100%;
+  // overflow-y: auto;
+}
+
+.backup-section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.backup-info-grid {
+  .MuiGrid-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.backup-status {
+  &.available {
+    color: #4caf50;
+    font-weight: 500;
+  }
+  
+  &.creating {
+    color: #ff9800;
+    font-weight: 500;
+  }
+  
+  &.error {
+    color: #f44336;
+    font-weight: 500;
+  }
+}
+
+.backup-restore-section {
+  .restore-placeholder {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    
+    .restore-icon {
+      font-size: 48px;
+      color: #ccc;
+      margin-bottom: 16px;
+    }
+    
+    .restore-title {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    
+    .restore-description {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+  }
+}
+
+.detail-row {
+  display: flex;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  
+  &:last-child {
+    border-bottom: none;
+  }
+  
+  .detail-label {
+    font-weight: 500;
+    color: #555;
+    min-width: 150px;
+    flex-shrink: 0;
+  }
+  
+  .detail-value {
+    color: #333;
+    word-break: break-word;
+  }
+}

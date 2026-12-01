@@ -1,0 +1,84 @@
+/* edit-volume.scss */
+
+.volume-actions-popup {
+  .MuiDialog-paper {
+    width: 26vw;
+    max-width: 26vw;
+    border-radius: 4px;
+  }
+  .MuiDialogTitle-root .MuiTypography-root {
+    font-weight: 500 ;
+    font-size: 1.25rem ;
+  }
+}
+.button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 16px;
+  .createdBtn {
+    background-color: #0081a7;
+    color: #ffffff;
+    &:disabled,
+    &.Mui-disabled {
+      background-color: #bdbdbd !important; // greyed-out color
+      color: #ffffff !important;
+      cursor: not-allowed;
+      opacity: 0.7;
+    }
+    &.force {
+      background-color: #DBB707;
+    }
+  }
+  .cancelBtn {
+    color: #003560 !important;
+    border-color: #00356080;
+  }
+}
+.graph-card {
+  margin-bottom: 16px;
+  padding: 8px 8px !important;
+  overflow: hidden;  
+  background-color: #FAFAFA;
+  .graph-title {
+    font-weight: 400;
+    font-size: 24px;
+  }
+}
+.top-text {
+  color: #8c8c8c;
+}
+
+.create-snapshot-graph-card {
+  margin-bottom: 5px;
+  padding: 12px 12px 0px 12px;
+  overflow: hidden;  
+  background: #FAFAFA;
+  .graph-title {
+    font-weight: 400 ;
+    font-size: 1.25rem ;
+    margin-bottom: 10px;
+  }
+}
+.text-field-width {
+  // margin: 0px !important;
+  width: 100%;
+  min-width: 100%;
+
+  .MuiInputBase-root {
+    min-width: 100%;
+    width: 100% !important;
+  }
+}
+.cancelBtn {
+  color: #003560 !important;
+  border-color: #00356080;
+}
+.create-volume-snpshot-alert{
+  color: #7A6001;
+  border: 1px solid #DBB707;
+
+  &.MuiAlert-root .MuiAlert-icon{
+    color: #DBB707 !important;
+  }
+}

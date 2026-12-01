@@ -1,0 +1,139 @@
+.formtextfield {
+  margin: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  .MuiInputBase-root {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+}
+
+.ShareNetwork-dltcnfrm-dialog {
+  margin: 0;
+  .MuiPaper-root {
+    width: 31vw;
+  }
+  .MuiInputBase-root {
+    width: 100%;
+  }
+  .ShareNetworklist-dltcnfrm-dialogbody {
+    padding: 1rem 0;
+    height: 41.02%;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    .dltcnfrm-dialog-typography {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.15;
+      line-height: 100%;
+      color: #000000;
+    }
+  }
+  .dltcnfrm-dialog-textfieldbox {
+//padding: 0 1.5rem 0.75rem 0;
+    height: 19.23%;
+  }
+  .dltcnfrm-dialog-textfield {
+    width: 100%;
+    margin: 0;
+  }
+  .ShareNetwork-dltcnfrm-dialog-cancel-btn {
+    // height: 48% !important;
+    // width: 17%;
+    background-color: white !important;
+    color: #003560;
+    font-weight: 500 !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+  .ShareNetwork-dltcnfrm-dialog-continue-btn {
+    // height: 48% !important;
+    // width: 21% !important;
+
+    color: #f5f5f5;
+    font-weight: 500 !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+}
+
+.ShareNetwork-dlt-dialog {
+  margin: 0;
+  .MuiPaper-root {
+    width: 30.08vw;
+  }
+  .ShareNetwork-dlt-dialogbody {
+    padding: 1.25rem 0;
+    height: 34.8%;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    .ShareNetwork-dlt-dialogbody-typography {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.15;
+      line-height: 100%;
+      color: #000000;
+    }
+  }
+  .ShareNetwork-dlt-dialog-cancel-btn {
+    // height: 48.387% !important;
+    // width: 16.67%;
+    background-color: white !important;
+    color: #003560;
+    font-weight: 500 !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+  .ShareNetwork-dlt-dialog-dlt-btn {
+    // height: 48.387% !important;
+    // width: 14.86%;
+    background: #d81c35;
+    color: #f5f5f5;
+    font-weight: 500 !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+}
+.sharenetwork-bulk-delete-confirmation-dialog {
+  .MuiPaper-root {
+    width: 30.8vw;
+  }
+  .MuiDialogContent-root {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .sharenetwork-bulk-delete-dialog-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .delete-dialog-input {
+    padding: 0;
+    .dialog-text-field {
+      margin: 0;
+    }
+  }
+}
+
+.Shrntwrk-final-delete-dialog {
+  .MuiPaper-root {
+    width: 30.8vw;
+  }
+  .MuiDialogContent-root {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .final-delete-dialog-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0;
+  }
+  .delete-button {
+    background-color: #d81c35 !important;
+  }
+}
