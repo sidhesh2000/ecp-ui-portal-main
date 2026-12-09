@@ -219,6 +219,7 @@ export default function AwxJobHistoryList() {
   const [confirmDeleteText, setConfirmDeleteText] = useState("");
   const [stdoutJob, setStdoutJob] = useState<any | null>(null);
   const [eventsJob, setEventsJob] = useState<any | null>(null);
+  const [copied, setCopied] = useState(false);
 
   // ---------- Mini dashboard ----------
   // Counts are derived from the loaded jobs (not the filtered table rows),
@@ -556,6 +557,17 @@ export default function AwxJobHistoryList() {
     stdout: evt.stdout || "-",
   }));
 
+  const handleCopy = () => {
+        navigator.clipboard?.writeText(jobStdout?.stdout || "")
+            .then(() => {
+                setCopied(true);
+
+                setTimeout(() => {
+                    setCopied(false);
+                }, 2000);
+            });
+    };
+
   return (
     <ECPBox sx={{ width: "100%" }}>
       {/* Breadcrumb */}
@@ -662,8 +674,11 @@ export default function AwxJobHistoryList() {
                       <ECPButton
                         variant="text"
                         icon={<IconSm iconName="copy" />}
-                        label="COPY"
-                        onClick={() => navigator.clipboard?.writeText(jobStdout?.stdout || "")}
+                        // label="COPY"
+                        // onClick={() => navigator.clipboard?.writeText(jobStdout?.stdout || "")}
+
+                        label={copied ? "COPIED" : "COPY"}
+                         onClick={handleCopy}
                       />
                     </ECPBox>
                     <ECPBox

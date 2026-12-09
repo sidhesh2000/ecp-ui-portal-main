@@ -15,6 +15,9 @@ import {
   ECPTextField,
   ECPTypography,
   ECPSelect,
+  ECPMuiIcon,
+  ECPPasswordInput,
+  ECPInput
 } from "ecp-design-system";
 import {
   Utils,
@@ -418,45 +421,54 @@ export default function AwxCredentialsList() {
                 </ECPGrid>
 
                 <ECPGrid size={3}>
-                  <ECPTextField
-                    label="Password"
-                    placeholder="Enter password"
-                    type="password"
-                    variant="outlined"
-                    size="small"
-                    fullWidth
-                    value={password}
-                    onChange={(e: any) => setPassword(e.target.value)}
+                  <ECPPasswordInput 
+                  label="Password"
+                  placeholder="Enter password"
+                  type="password"
+                  variant="outlined"
+                  size="small"
+                  fullWidth
+                  value={password}
+                  onChange={(e: any) => setPassword(e.target.value)}
                   />
                 </ECPGrid>
 
-                <ECPGrid size={3}>
-                  <ECPTextField
-                    label="SSH Private Key"
-                    placeholder="Enter SSH private key"
-                    variant="outlined"
-                    size="small"
-                    fullWidth
-                    multiline
-                    rows={2}
-                    value={sshKeyData}
-                    onChange={(e: any) => setSshKeyData(e.target.value)}
-                  />
-                </ECPGrid>
+                {/* SSH Fields - Separate Row */}
+                <ECPGrid size={12}>
+                <ECPGrid container spacing={2}>
 
-                <ECPGrid size={3}>
-                  <ECPTextField
-                    label="Signed SSH Certificate"
-                    placeholder="Enter signed SSH certificate"
-                    variant="outlined"
-                    size="small"
-                    fullWidth
-                    multiline
-                    rows={2}
-                    value={sshKeySign}
-                    onChange={(e: any) => setSshKeySign(e.target.value)}
-                  />
-                </ECPGrid>
+                    {/* SSH Private Key */}
+                    <ECPGrid size={3}>
+                      <ECPInput
+                        label="SSH Private Key"
+                        placeholder="Enter SSH private key"
+                        variant="outlined"
+                        size="small"
+                        fullWidth
+                        multiline
+                        rows={2}
+                        value={sshKeyData}
+                        onChange={(e: any) => setSshKeyData(e.target.value)}
+                      />
+                    </ECPGrid>
+
+                  {/* Signed SSH Certificate */}
+                  <ECPGrid size={3}>
+                    <ECPInput
+                      label="Signed SSH Certificate"
+                      placeholder="Enter signed SSH certificate"
+                      variant="outlined"
+                      size="small"
+                      fullWidth
+                      multiline
+                      rows={2}
+                      value={sshKeySign}
+                      onChange={(e: any) => setSshKeySign(e.target.value)}
+                    />
+                  </ECPGrid>
+
+               </ECPGrid>
+              </ECPGrid>
 
                 <ECPGrid size={3}>
                   <ECPTextField
